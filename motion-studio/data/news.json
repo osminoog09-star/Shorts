@@ -1,12 +1,39 @@
 {
   "status": "success",
-  "updated_at": "2026-11-28T15:30:23.945952Z",
-  "last_attempt_at": "2026-11-28T15:30:23.945952Z",
+  "updated_at": "2026-11-28T23:40:43.608870Z",
+  "last_attempt_at": "2026-11-28T23:40:43.608870Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "61ee60a9181a882f78",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-28T20:45:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "bac1777f48c1ef94d6",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-11-28T18:54:58Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c4b167f7f806b55c9b",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-28T17:46:47Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "86dc88a31c8f86eeef",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -698,33 +725,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-11-24T16:02:37Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "66f282829dbe563653",
-      "title": "Homo erectus lived in the rainforest alongside Denisovans",
-      "url": "https://arstechnica.com/science/2026/11/homo-erectus-lived-in-the-rainforest-alongside-denisovans/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T16:01:19Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "352ca41f41cfcf5a0a",
-      "title": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
-      "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T15:51:07Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1881b895e965b0335c",
-      "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-      "url": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T14:56:50Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
