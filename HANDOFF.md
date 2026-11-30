@@ -1,3 +1,9 @@
+# 30.11 · Claude · Правила роста длинных по разбору x4WjpbuKNh4
+
+- Разбор: `reports/research/references/x4WjpbuKNh4/` (FRAMES_ONLY + субтитры, звук не слушали). Видео — советы «нет показов» (длина, первые 30 с, CTR, одна ниша, не копировать).
+- Правила: `skills/m1lash-studio/references/longform-growth-rules.md`, короткий пункт в AGENTS §9, урок в m1lash-studio §7. Смену почты/покупку канала не берём.
+- Открытый вопрос Денису: канал смешивает рубрики (кино, скетчи, мультики, игры) — сужать ли, решать через grill-me.
+
 # 30.11 · Claude · Новый ПК-конвейер: студия в Desktop\youtube, голос живее, 2 мультика на плагине 2d-video, первый уже на YouTube
 
 - Раскладка: репо `C:\Users\osmin\Desktop\youtube`, данные в `C:\M1lash` (CLAUDE.md). Скилы на Windows — `scripts/pc/fix_skill_links.ps1` после clone/pull. Старые ролики на ПК удалены по просьбе Дениса (голос и образцы сохранены в `C:\M1lash\private`).
