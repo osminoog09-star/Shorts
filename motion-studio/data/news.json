@@ -1,12 +1,66 @@
 {
   "status": "success",
-  "updated_at": "2026-11-29T15:32:12.399473Z",
-  "last_attempt_at": "2026-11-29T15:32:12.399473Z",
+  "updated_at": "2026-11-30T00:13:49.070906Z",
+  "last_attempt_at": "2026-11-30T00:13:49.070906Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "ae1e2b094076044ef8",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-29T21:54:57Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "512e6210ed674ab4cd",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-11-29T21:43:48Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "112d25bcea387f34c2",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-29T21:29:31Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "2ebc18f56ead699c1a",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-11-29T20:17:39Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "3a0384b0c40edf597e",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-29T18:23:27Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6b99468b971a3e02de",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-29T15:36:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "61ee60a9181a882f78",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -671,60 +725,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-11-24T16:46:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9b7f0538ab9342259f",
-      "title": "Jensen Huang deepfakes are the hot new AI slop",
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-24T16:30:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8f94c03d42bb8a390e",
-      "title": "No more heated seat subscriptions for cars in New York from 2027",
-      "url": "https://arstechnica.com/cars/2026/11/new-york-says-no-more-subscriptions-for-in-car-features-or-does-it/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T16:20:37Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d153a6cb5c99a964a2",
-      "title": "NASA may get $2 billion boost as White House seeks to accelerate Artemis",
-      "url": "https://arstechnica.com/space/2026/11/nasa-may-get-2-billion-boost-as-white-house-seeks-to-accelerate-artemis/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T16:12:46Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b6f91c10121e3db79f",
-      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T16:10:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1bfb90103b3c1d8e3d",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-24T16:09:23Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "22cc1bf342d89ca2fd",
-      "title": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T16:02:37Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
