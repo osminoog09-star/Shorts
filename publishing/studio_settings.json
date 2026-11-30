@@ -18,13 +18,13 @@
   "claude_daily_cap": 4,
   "local_model": "auto",
   "auto_replies": true,
-  "updated": "2026-11-06T18:25:00+02:00",
-  "updated_by": "Claude по решению Дениса (агенты ПК отменены)",
+  "updated": "2026-11-30T15:00:00+02:00",
+  "updated_by": "Claude по решению Дениса 30.11 (игры на паузе, полное управление каналом)",
   "gaming": {
-    "enabled": true,
+    "enabled": false,
     "folder": "C:\\M1lash\\Игры",
     "series_slot": "вс 15:00",
-    "shorts_from_games": true,
+    "shorts_from_games": false,
     "streams": true,
     "guides": true
   },
