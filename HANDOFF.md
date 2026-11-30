@@ -1,3 +1,11 @@
+# 30.11 · Claude · Новый ПК-конвейер: студия в Desktop\youtube, голос живее, 2 мультика на плагине 2d-video, первый уже на YouTube
+
+- Раскладка: репо `C:\Users\osmin\Desktop\youtube`, данные в `C:\M1lash` (CLAUDE.md). Скилы на Windows — `scripts/pc/fix_skill_links.ps1` после clone/pull. Старые ролики на ПК удалены по просьбе Дениса (голос и образцы сохранены в `C:\M1lash\private`).
+- Голос: монотонность из-за спокойного образца; Денис выбрал вариант C (temperature 0.9, top_p 0.95) — `tools/voice/inference_profile.json`, замер `tools/voice/prosody_stats.py`. Тексты для эмоциональных образцов — `C:\M1lash\private\voice_ref_emotions\*.txt` (WAV ждём от Дениса).
+- Мультики: плагин Дениса 2d-video (проверен, локальный) — студия `2d-video/` (не в git), скилы make-2d-video/new-video/video-styles/render-video/video-sound. Локальные правки движка: субтитры не смешивают фразы, брови angry/worried. Проекты `2d-video/projects/domofon`, `proverka` видны в VideoSpawner.
+- YouTube (через Chrome Дениса): плейлист «Мультики M1lash»; «Домофон» i2qeBhqMIag опубликован 30.11; «Проверка прописки» gcp9uKUJxcI — 01.12 20:00. Сетка мультиков: 1 в день, 20:00 (AGENTS §5). Квитанции `publishing/receipts/mult_*.json`.
+- Разборы: `reports/research/references/2fdg_ty3_ao`, `YyUP_hSovOg` (полные транскрипты чужих видео в git не кладём).
+
 # 23.11 · Claude · Wardogs-3 «Очень эмоциональный игрок»: серия + 6 Shorts залиты PRIVATE без даты
 
 - Материал: все записи OBS `Вардокс` 19–23.11 (~20 ч). Разговоры — ночь 22→23.11; убийства Дениса (60 шт., OCR ленты наград) — со всех дней. Серия 12:15, главы: Разминка · «Я не пилот» · Заходит Бист · «Я научусь» · Лучшее за неделю.
