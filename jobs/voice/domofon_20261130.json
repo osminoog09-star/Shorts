@@ -1,0 +1,42 @@
+{
+  "job_id": "domofon_20261130",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Открывай! Это я!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Минус двадцать пять! Какая шапка?!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Минус 25. Какая шапка?"
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "Я тут живу! Десять лет!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Я тут живу 10 лет.",
+        "Я тут живу. 10 лет."
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "Да вот же они, светофоры!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l5",
+      "text": "А пылесоса ты пустил?!",
+      "rate": 1.0,
+      "asr_text_aliases": []
+    }
+  ]
+}

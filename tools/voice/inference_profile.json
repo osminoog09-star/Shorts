@@ -1,0 +1,9 @@
+{
+  "note": "Denis approved variant C on 30.11.2026 (A/B: temp 0.55 / 0.75 / 0.9 on 4 emotional lines, ASR passed). Overrides private params.json inference without touching its pinned SHA. Per-job override: \"inference\" in jobs/voice/<id>.json.",
+  "approved_by": "denis",
+  "approved_at": "2026-11-30",
+  "inference": {
+    "temperature": 0.9,
+    "top_p": 0.95
+  }
+}

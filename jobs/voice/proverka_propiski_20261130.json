@@ -1,0 +1,12 @@
+{
+  "job_id": "proverka_propiski_20261130",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l1", "text": "Я просто спросил у нейросети рецепт блинов.", "rate": 1.04, "asr_text_aliases": []},
+    {"id": "l2", "text": "В смысле подозрительный?! Я на кухне стою!", "rate": 1.04, "asr_text_aliases": []},
+    {"id": "l3", "text": "Ну… я голландец. Саратовский.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "l4", "text": "Ладно. Хоть чай попью.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "l5", "text": "Да вы издеваетесь!", "rate": 1.04, "asr_text_aliases": []}
+  ]
+}

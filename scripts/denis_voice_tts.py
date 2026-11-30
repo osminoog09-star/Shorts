@@ -125,6 +125,26 @@ def encode_rate(src: Path, dst: Path, rate: float) -> None:
     src.unlink(missing_ok=True)
 
 
+PROFILE = Path(__file__).resolve().parents[1] / "tools" / "voice" / "inference_profile.json"
+TUNABLE = {"temperature": (0.3, 1.2), "top_p": (0.5, 1.0), "repetition_penalty": (1.0, 1.3)}
+
+
+def inference_args(params: dict, job: Path) -> dict:
+    """Private params.json (SHA-pinned) → repo profile (owner-approved) → per-job "inference" override."""
+    args = dict(params.get("inference", {}))
+    layers = []
+    if PROFILE.is_file():
+        layers.append(json.loads(PROFILE.read_text(encoding="utf-8")).get("inference", {}))
+    layers.append(json.loads(job.read_text(encoding="utf-8")).get("inference", {}))
+    for layer in layers:
+        for k, v in layer.items():
+            lo_hi = TUNABLE.get(k)
+            if lo_hi is None or isinstance(v, bool) or not isinstance(v, (int, float)) or not lo_hi[0] <= v <= lo_hi[1]:
+                raise VoiceError(f"NO-GO: inference override {k}={v!r} not allowed")
+            args[k] = float(v)
+    return args
+
+
 def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
     job_id, lines, params = check_inputs(assets, job, model_dir)
     for k, v in {"ORT_DISABLE_TELEMETRY": "1", "HF_HUB_DISABLE_TELEMETRY": "1",
@@ -160,11 +180,12 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
     out_audio = output / "audio"
     out_audio.mkdir(parents=True, exist_ok=True)
     utterances = []
+    args = inference_args(params, job)
+    print("INFERENCE temperature=", args.get("temperature"), "top_p=", args.get("top_p"), flush=True)
     for i, u in enumerate(lines):
         _thermal_guard(u["id"])
         print("SYNTHESIZE", u["id"], "length_chars", len(u["text"]), flush=True)
         torch.manual_seed(733 + i)
-        args = params.get("inference", {})
         try:
             audio, sample_rate = model.generate_voice_clone(
                 text=u["text"], language="Russian", voice_clone_prompt=prompt,

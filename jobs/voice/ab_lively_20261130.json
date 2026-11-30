@@ -1,0 +1,11 @@
+{
+  "job_id": "ab_lively_20261130",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "e1_surprise", "text": "Стоп. Подожди. Это что, мой холодильник сам заказал пиццу?!", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "e2_annoyed", "text": "Я тебя пять раз просил! Пять! А ты опять выключил свет посреди фильма.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "e3_joke", "text": "Нейросеть сказала, что я гений. Правда, потом добавила: для своего возраста.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "e4_question", "text": "А ты бы доверил роботу свою кредитку? Пиши в комментах, только честно.", "rate": 1.0, "asr_text_aliases": []}
+  ]
+}
