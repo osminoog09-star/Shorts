@@ -1,12 +1,210 @@
 {
   "status": "success",
-  "updated_at": "2026-11-30T00:13:49.070906Z",
-  "last_attempt_at": "2026-11-30T00:13:49.070906Z",
+  "updated_at": "2026-11-30T19:10:44.017714Z",
+  "last_attempt_at": "2026-11-30T19:10:44.017714Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "34e9c5ea11bba37d3d",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T18:28:09Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8bbb45059d6c13aa35",
+      "title": "The Star Wars: Starfighter teaser is finally here",
+      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T18:18:28Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6ff7b9f457cbee13da",
+      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T17:39:34Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "86a440ff410756a139",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T17:22:08Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b991b765853a170dcc",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T17:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "60eb46be189f059d61",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T16:44:41Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "366854a8fa4a9e72ef",
+      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T16:31:39Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b7511ee8d3fbc98d40",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-11-30T16:16:57Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "54c0abd8cb00682711",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T16:15:45Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "03f5a2031dd52d2c1d",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T15:59:45Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8c4623b15ddfa23aa2",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T15:45:19Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b4044ef81a9ea897e2",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-11-30T15:15:41Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "e84826799faf6e6f5d",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-11-30T15:10:04Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "fa8f94516a7e5965c4",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T15:05:53Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d56ac25a47498a7902",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-11-30T15:03:11Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4c348f00339ee95b74",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T14:40:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5b43472e4ef28bd1de",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T14:23:06Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "47b335b0ec6b5a994f",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T14:11:43Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6855631a00d3def1ff",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-11-30T13:47:50Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "137e9670a5492dbfd8",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-11-30T13:14:30Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1c93269788296ab463",
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-11-30T12:00:18Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8d9145221ffc47cf27",
+      "title": "A new model helps AI and humans team up effectively",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "category": "ai",
+      "source": "MIT AI",
+      "published_at": "2026-11-30T05:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "ae1e2b094076044ef8",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -527,204 +725,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-11-24T21:33:29Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a18f6caa7fc18d5b78",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T21:32:38Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9fd8a5bde39c37e278",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T21:19:52Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d85898925b10dda15c",
-      "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
-      "url": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-11-24T21:14:36Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ecbc64e7d02a7a4428",
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-11-24T21:04:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d0e234682f9b6d75ce",
-      "title": "What's going on with the Riemann hypothesis?",
-      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T20:34:53Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "555529a69b5d605cd2",
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-24T20:02:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ba433feb62053ad4b9",
-      "title": "Back-to-back measles deaths is our new reality; US tally now at 14",
-      "url": "https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T20:00:18Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "15de07f0ce6e60833b",
-      "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-      "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-11-24T19:30:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5257e4b96b7100c003",
-      "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-11-24T19:09:16Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "949a815f425dc11c13",
-      "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-      "url": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T18:47:57Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b68502d162ee9e06f7",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T18:30:42Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "48f2a5e1206d5c0661",
-      "title": "Amazon discovers Falcon 9 and Ariane 6 can deliver when nobody else can",
-      "url": "https://arstechnica.com/space/2026/11/amazon-surges-launches-with-rival-spacex-after-ula-fails-to-deliver/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T18:30:36Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "131a5534762c7eb512",
-      "title": "How brewers can protect beers from smoke-tainted hops",
-      "url": "https://arstechnica.com/science/2026/11/how-brewers-can-protect-beers-from-smoke-tainted-hops/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T18:18:37Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ee49075fab924212ef",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-24T18:15:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "84a94c9fa6cddfa049",
-      "title": "Kalshi makes “difficult decision” to halt Utah trading after losing court fights",
-      "url": "https://arstechnica.com/tech-policy/2026/11/kalshi-makes-difficult-decision-to-halt-utah-trading-after-losing-court-fights/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T18:03:58Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a15f266d5fa6e5a5fe",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T18:02:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "e612b5415dc5213a76",
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T17:34:34Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "09e62d6e11167de49a",
-      "title": "Tidal will start banning AI-generated music next month",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-24T17:17:09Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "08a6094b9f24b3f937",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T17:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "372f138a352563b509",
-      "title": "Porsche 718 Boxster prototype drive: This electric roadster is real",
-      "url": "https://arstechnica.com/cars/2026/11/fake-gears-and-real-911-dna-driving-porsches-electric-718-boxster/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-24T16:58:20Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7e146f3772423b4d38",
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "url": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-11-24T16:51:27Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "022f717aafc7a3a3d2",
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-24T16:46:00Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
