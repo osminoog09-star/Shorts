@@ -1,0 +1,33 @@
+{
+  "job_id": "girl_main",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Почему гирлянда горит только красным?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Платить за мигание?! Ну уж нет.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "Вот! Как у бабушки. Бесплатно!",
+      "rate": 1.0,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "Даже бабушкины?!",
+      "rate": 1.0,
+      "asr_text_aliases": [
+        "Даже бабушкины."
+      ]
+    }
+  ]
+}
