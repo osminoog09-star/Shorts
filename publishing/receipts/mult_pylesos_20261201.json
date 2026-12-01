@@ -9,5 +9,6 @@
  "voice": "jobs/voice/pylesos_20261201b.json (l1,l3,l4) + pylesos_l2a.json (l2), qwen3-tts-local denis, ASR PASS",
  "hook_rules": "frame 0 conflict + banner, first line 0.3 s, silent gaps <=1.6 s, end question banner",
  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), full channel control per owner 30.11",
- "made_for_kids": false
+ "made_for_kids": false,
+ "thumbnail": "custom: «НОВЫЙ ХОЗЯИН» (set 01.12)"
 }

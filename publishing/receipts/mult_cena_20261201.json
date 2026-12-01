@@ -1,0 +1,14 @@
+{
+ "youtube_id": "SdzHKFVkWh4",
+ "url": "https://youtube.com/shorts/SdzHKFVkWh4",
+ "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-04T20:00:00+02:00",
+ "playlist": "Мультики M1lash",
+ "thumbnail": "custom: «ПРИТВОРИЛСЯ БЕДНЫМ» (2d-video/projects/thumbs, concept B of 3)",
+ "source": "2d-video/projects/cena (final C:/M1lash/Готово/2026-12-01_2d/Цена_для_тебя.mp4, 20.6 s, -14.4 LUFS, check.py 0 fail, decode OK)",
+ "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
+ "facts": "theme of personalised prices: news.ru 18.11.2026, deita.ru 30.11.2026, bfm.ru; gags and prices fictional (stated in description)",
+ "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), full channel control per owner 30.11",
+ "made_for_kids": false
+}

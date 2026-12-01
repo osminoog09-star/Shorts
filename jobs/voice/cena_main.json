@@ -1,0 +1,27 @@
+{
+  "job_id": "cena_main",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Почему у меня дороже?! Это же одни и те же наушники!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Я платёжеспособный?! Ну, сейчас.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Я платежеспособный? Ну, сейчас."
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "А можно я снова буду богатым?",
+      "rate": 1.0,
+      "asr_text_aliases": []
+    }
+  ]
+}

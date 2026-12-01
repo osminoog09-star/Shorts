@@ -1,0 +1,16 @@
+{
+  "job_id": "cena_l3",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l3",
+      "text": "Девятьсот девяносто! Беру!",
+      "rate": 1.0,
+      "asr_text_aliases": [
+        "990! Беру!",
+        "990. Беру."
+      ]
+    }
+  ]
+}
