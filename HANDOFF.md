@@ -1,3 +1,10 @@
+# 01.12 · Claude · Мультик «Будь добрым просто так» (гибрид) → 05.12 20:00
+
+- Новый стиль «гибрид» (выбор Дениса 01.12): фоны нарисованы локальной SDXL (`tools/style_test/sdxl_plates_dobro.py`, ассеты в `2d-video/projects/dobro/assets`), люди — кодовый риг с чернильным контуром (`projects/dobro/scenes/rig/person.js`). Разбор донора kIDylTl-toc — `reports/research/references/kIDylTl-toc/reference_audit.md`.
+- v3 (мои правки: быстрый хук, крупнее герои, парк и пиццерия, наезд в финале): `C:\M1lash\Готово6-11-30_2d\dobro_2d_v3_hybrid.mp4`, 31 с, −14.1 LUFS, check.py 0 fail.
+- YouTube hMfZGcJgr7o, «Мультики M1lash», 05.12 20:00 (04.12 занят «Ценой для тебя»). Квитанция `publishing/receipts/mult_dobro_20261201.json`.
+- Слот 05.12 занят → «Гирлянда по подписке» из `tasks/mult_ideas.md` сдвигается на 06.12. TODO: закреп-вопрос под hMfZGcJgr7o после 05.12 20:00.
+
 # 01.12 · Claude · «Цена для тебя» → 04.12 20:00 + обложки трём мультикам
 
 - SdzHKFVkWh4, «Мультики M1lash», 04.12 20:00, своя обложка. Обложки поставлены также C5wotTRprz0 и 5WfFJ3zjuuk. Файлы обложек — `C:\M1lash\Готово6-12-01_2d	humb_*.jpg`, сцены — `2d-video/projects/thumbs`.
