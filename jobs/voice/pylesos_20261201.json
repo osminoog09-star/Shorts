@@ -1,0 +1,11 @@
+{
+  "job_id": "pylesos_20261201",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l1", "text": "Пылесос сменил код от двери. Мой пылесос!", "rate": 1.04, "asr_text_aliases": []},
+    {"id": "l2", "text": "Двенадцать щёток?! Это мои деньги!", "rate": 1.04, "asr_text_aliases": []},
+    {"id": "l3", "text": "Ладно. Пусти меня. Пожалуйста.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "l4", "text": "Кота?! Ты пустил кота?!", "rate": 1.04, "asr_text_aliases": []}
+  ]
+}

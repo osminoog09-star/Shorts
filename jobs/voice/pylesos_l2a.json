@@ -1,0 +1,8 @@
+{
+  "job_id": "pylesos_l2a",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l2", "text": "Двенадцать щёток?! Это мои деньги!", "rate": 1.0, "asr_text_aliases": ["Двенадцать щеток. Это мои деньги.", "12 щёток. Это мои деньги.", "12 щеток. С моей карты."]}
+  ]
+}

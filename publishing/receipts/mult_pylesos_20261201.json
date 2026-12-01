@@ -1,0 +1,13 @@
+{
+ "youtube_id": "C5wotTRprz0",
+ "url": "https://youtube.com/shorts/C5wotTRprz0",
+ "title": "Пылесос сменил код от двери. И пустил кота 💀 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-03T20:00:00+02:00",
+ "playlist": "Мультики M1lash",
+ "source": "2d-video/projects/pylesos (final C:/M1lash/Готово/2026-12-01_2d/Пылесос_теперь_главный.mp4, 20.5 s, -14.8 LUFS, check.py 0 fail, decode OK; upload copy 2800k 7.7 MB)",
+ "voice": "jobs/voice/pylesos_20261201b.json (l1,l3,l4) + pylesos_l2a.json (l2), qwen3-tts-local denis, ASR PASS",
+ "hook_rules": "frame 0 conflict + banner, first line 0.3 s, silent gaps <=1.6 s, end question banner",
+ "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), full channel control per owner 30.11",
+ "made_for_kids": false
+}
