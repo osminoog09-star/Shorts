@@ -1,3 +1,9 @@
+# 01.12 · Claude · Мультик «Подумал вслух» → YouTube 02.12 20:00
+
+- Проект `2d-video/projects/vsluh` (не в git), голос `jobs/voice/vsluh_20261130.json` (ASR 4/4), финал `C:\M1lash\Готово6-12-01_2d\Подумал_вслух.mp4` (22,6 с, check.py PASS, decode OK).
+- YouTube 5WfFJ3zjuuk, плейлист «Мультики M1lash», запланирован 02.12 20:00 (квитанция `publishing/receipts/mult_vsluh_20261201.json`).
+- Следующий свободный слот мультика — 03.12 20:00. Проект `dobro` (без голоса, v1 от 30.11) не опубликован — чей и готов ли, не проверено.
+
 # 30.11 · Claude · Полное управление каналом, игры на паузе, план монетизации
 
 - Решение Дениса записано в AGENTS §0; `studio_settings.json`: gaming выключен, autonomy full.

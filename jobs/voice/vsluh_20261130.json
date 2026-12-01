@@ -1,0 +1,11 @@
+{
+  "job_id": "vsluh_20261130",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l1", "text": "Так… надо бы похудеть.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "l2", "text": "Эй! Я же просто подумал вслух!", "rate": 1.04, "asr_text_aliases": []},
+    {"id": "l3", "text": "Ладно. Хочу миллион долларов.", "rate": 1.0, "asr_text_aliases": []},
+    {"id": "l4", "text": "Ну конечно.", "rate": 1.0, "asr_text_aliases": []}
+  ]
+}
