@@ -26,6 +26,8 @@ HyperFrames CLI ставится отдельно (`npx hyperframes …`, см. 
 | 09 | Humanizer | humanizer | blader/humanizer | убирает признаки «нейросетевого» текста: описания, сценарии, посты |
 | 10 | Marketing Skills (6 из 52) | mkt-social, mkt-video, mkt-content-strategy, mkt-copywriting, mkt-marketing-ideas, mkt-marketing-psychology | coreyhaines31/marketingskills | заголовки, хуки, контент-план, психология удержания. Остальные 46 (SaaS/продажи) не ставили |
 
+| 11 | High-CTR Thumbnail Designer | high-ctr-youtube-thumbnail-designer | вставка Дениса 01.12.2026 (references/* дописаны Claude, оригиналов не было) | обложки: 3 разных концепта → оценка → бриф → генерация → проверка на мобильном размере; без кликбейта и выдуманных цифр |
+
 Правило: тексты для зрителя (названия, описания, сценарии) после написания прогонять через humanizer; разбор референса — через watch, выводы — в m1lash-reference-analysis.
 
 ### Дополнение 30.10: Marketing Skills — все 52
