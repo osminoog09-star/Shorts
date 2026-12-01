@@ -27,6 +27,7 @@ HyperFrames CLI ставится отдельно (`npx hyperframes …`, см. 
 | 10 | Marketing Skills (6 из 52) | mkt-social, mkt-video, mkt-content-strategy, mkt-copywriting, mkt-marketing-ideas, mkt-marketing-psychology | coreyhaines31/marketingskills | заголовки, хуки, контент-план, психология удержания. Остальные 46 (SaaS/продажи) не ставили |
 
 | 11 | High-CTR Thumbnail Designer | high-ctr-youtube-thumbnail-designer | вставка Дениса 01.12.2026 (references/* дописаны Claude, оригиналов не было) | обложки: 3 разных концепта → оценка → бриф → генерация → проверка на мобильном размере; без кликбейта и выдуманных цифр |
+| 12 | Clip farm (Whop Content Rewards) | clip-farm | архив Дениса 01.12.2026 (автор t.me/arkentikov, условия Whop от 17.11.2026) | нарезка клипов под платные кампании Whop для Instagram m1lash93: рейтинг кампаний → правила → исходники → моменты (Whisper) → рендер 9:16 → проверка. Whop агент не открывает, публикует Денис сам. Папка фермы — `C:\M1lash\Работа\clip-farm` (не в git) |
 
 Правило: тексты для зрителя (названия, описания, сценарии) после написания прогонять через humanizer; разбор референса — через watch, выводы — в m1lash-reference-analysis.
 

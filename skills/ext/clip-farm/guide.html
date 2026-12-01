@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Клиппинг-ферма</title>
+<style>
+@page{size:A4;margin:16mm}body{font:13.5px/1.55 "Segoe UI",Arial;color:#16201b;margin:0}h1{font-size:34px;margin:0 0 4px}h2{font-size:20px;margin:26px 0 8px;color:#14804a;break-after:avoid}
+pre{background:#101615;color:#d9ffe8;padding:12px 14px;border-radius:10px;white-space:pre-wrap;font:12px/1.5 Consolas,monospace;break-inside:avoid}
+table{border-collapse:collapse;width:100%;break-inside:avoid}td,th{border:1px solid #cfdad4;padding:6px 9px;text-align:left;vertical-align:top}th{background:#e8f6ee}.w{background:#fff4e0;border-left:5px solid #e0a030;padding:9px 13px;border-radius:6px;break-inside:avoid}code{background:#eef3f0;padding:1px 5px;border-radius:4px}li{margin:3px 0}
+</style>
+<h1>Клиппинг-ферма clip-farm</h1><p>Гайд к скиллу: от списка кампаний до готового клипа. Проверено в Claude Code на Windows. В Codex и Antigravity формат скилла тот же, но автор там его не запускал.</p>
+<h2>1. Что нужно</h2><ul><li>Claude Code, Codex или Antigravity.</li><li>Python 3.11+ и FFmpeg. Если их нет, агент предложит поставить.</li><li>Аккаунт на Whop, 18+, один на человека.</li><li>Аккаунт в TikTok, YouTube или Instagram, который подходит под нишу кампании.</li></ul>
+<h2>2. Установка</h2><p>Положи папку <code>clip-farm</code> целиком:</p>
+<table><tr><th>Агент</th><th>В проект</th><th>Для всех проектов</th></tr><tr><td>Claude Code</td><td><code>.claude/skills/clip-farm</code></td><td><code>~/.claude/skills/clip-farm</code></td></tr><tr><td>Codex</td><td><code>.agents/skills/clip-farm</code></td><td><code>~/.agents/skills/clip-farm</code></td></tr><tr><td>Antigravity</td><td><code>.agents/skills/clip-farm</code></td><td><code>~/.gemini/config/skills/clip-farm</code></td></tr></table>
+<p>Создай пустую папку <code>farm</code>, открой её в агенте и напиши:</p><pre>По скиллу clip-farm: проверь, что всё установлено, и создай папки фермы. Перед установкой спроси меня.</pre>
+<h2>3. Станция 1: найти кампанию</h2><p>Открой кампании на сайте сам, скопируй список и требования в файлы в <code>inbox</code>.</p><div class="w"><b>Не давай агенту ходить по Whop.</b> Условия сайта запрещают автоматический сбор данных без письменного разрешения.</div>
+<pre>Разбери inbox, заполни campaigns.json, измерь спрос у маленьких каналов за 14 дней и покажи рейтинг. Чего не знаешь, так и напиши.</pre>
+<p>Как считает: <code>просмотры ÷ 1000 × ставка × 0,9</code>, только если клип прошёл минимум, и не больше потолка.</p>
+<h2>4. Станция 2: конвейер под кампанию</h2><pre>Беру кампанию N. Собери под неё конвейер: rules.json, sources.json, style.json. Покажи и жди моего «да».</pre>
+<h2>5. Станция 3: исходники</h2><pre>Найди свежие записи на разрешённых источниках, отсей неподходящие даты, покажи список с длиной. Скачивай только то, что я выберу, кусками.</pre>
+<h2>6. Станция 4: моменты</h2><pre>Запусти moments.py, потом оцени кандидатов по промпту из скилла. Покажи, что выбросил и почему. Посмотри по одному кадру на каждый момент: лицо может быть не в кадре.</pre>
+<h2>7. Станция 5 и 6: монтаж и контроль</h2><pre>Смонтируй picks.json, запусти check.py, потом свежим взглядом посмотри каждый sheet.jpg и верни неудачные на правку.</pre>
+<table><tr><th>Что сломалось у автора</th><th>Как исправлено</th></tr><tr><td>Обрезано лицо</td><td>Рамки <code>face</code> и <code>screen</code> по кадру, проверка на стоп-кадре</td></tr><tr><td>Стример переключил камеру посреди клипа</td><td>Поле <code>scenes</code> меняет раскладку с нужной секунды</td></tr><tr><td>Whisper ослышался в имени</td><td>Словарь <code>fixes</code> в style.json</td></tr><tr><td>Заголовок лёг на глаза</td><td>При камере на весь кадр плашка уходит наверх</td></tr></table>
+<h2>8. Станция 7: ты</h2><ol><li>Посмотри клип целиком.</li><li>Выложи сам. Если бриф требует, пометка рекламы в начале видео.</li><li>Отправь ссылку в кампанию в течение 30 минут. Один пост, одна кампания.</li><li>Вечером запиши просмотры и решение в <code>results.csv</code>:</li></ol><pre>Прочитай results.csv и добавь в style.md по одному правилу на каждый урок. После 20 клипов скажи честно, стоит ли продолжать.</pre>
+<h2>9. За что банят и не платят</h2><ul><li>Купленные просмотры: бан навсегда.</li><li>Исходник не из списка или не за те даты.</li><li>Нет обязательного хэштега или пометки, нарушен язык или запрет на нейросети.</li><li>Опоздал с отправкой.</li><li>Клип не дотянул до минимума.</li></ul>
+<p>Комиссия 10% с выплат за просмотры, расчёт примерно через 10 дней (7 дней подсчёт и 3 дня проверка). Условия от 17 ноября 2026, они меняются: перечитай перед стартом. Доход не гарантирован.</p>
+<p>Больше про Claude и автоматизацию: <b>t.me/arkentikov</b></p></html>
