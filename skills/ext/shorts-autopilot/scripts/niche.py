@@ -8,6 +8,7 @@ for url in sys.argv[1:]:
     r = subprocess.run(['yt-dlp', '-J', '--no-warnings', '--flat-playlist', '--playlist-end', '150', url.rstrip('/') + '/shorts'], capture_output=True, text=True, encoding='utf-8')
     try:
         j = json.loads(r.stdout)
+        assert isinstance(j, dict)
     except Exception:
         print('cannot read', url)
         continue
