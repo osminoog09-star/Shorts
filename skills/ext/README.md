@@ -62,3 +62,5 @@ PersonaLive, OpenHands, MuMuAINovel — скрипты в `scripts/pc/`, стр�
 - **Hallmark** (Nutlope/hallmark) — дублирует taste-skill, impeccable, frontend-design, ui-ux-pro-max; генерация картинок только через платный Together AI (`TOGETHER_API_KEY`), есть установщик хуков.
 - **«Onyx» = senlindesign/taste-skill** — подпись и ссылка на картинке не совпадают. По ссылке — скил разбора дизайна сайта по URL (460 звёзд, **без лицензии**, конфликт имени с нашим taste-skill). Настоящий Onyx (onyx-dot-app/onyx) — платформа чата с базами знаний на Docker, не скил.
 - **Last 30 Days** (mvanhorn/last30days-skill) — дублирует Agent Reach (Reddit/X/YouTube уже читаем). Мастер настройки сам ставит CLI и просит читать куки браузера; TikTok/Instagram — только с платным ScrapeCreators.
+
+| 13 | Shorts-автопилот | shorts-autopilot | архив Дениса 02.12.2026 (`shorts-autopilot-skill.zip`) | ниша в цифрах (`niche.py`), банк тем с 2 источниками, сценарии с 5 хуками, сборка кодом по агенту на ролик, антиклон (`anticlone.py`). У нас: голос Дениса Qwen3 на ПК, рендер на ПК, заливка штатная — раздел «В студии M1lash» в SKILL.md |
