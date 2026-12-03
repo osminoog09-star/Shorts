@@ -1,7 +1,20 @@
 {
   "start": "2026-11-17",
-  "end": "2026-11-30",
+  "end": "2026-12-02",
   "videos": {
+    "i2qeBhqMIag": {
+      "video": "i2qeBhqMIag",
+      "views": 1511,
+      "engagedViews": 613,
+      "averageViewPercentage": 89.69,
+      "averageViewDuration": 22,
+      "subscribersGained": 1,
+      "subscribersLost": 0,
+      "likes": 10,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 252
+    },
     "I6o9cQgfFAA": {
       "video": "I6o9cQgfFAA",
       "views": 1128,
@@ -17,23 +30,23 @@
     },
     "AtrbxGBNn7M": {
       "video": "AtrbxGBNn7M",
-      "views": 1013,
-      "engagedViews": 546,
-      "averageViewPercentage": 50.56,
+      "views": 1015,
+      "engagedViews": 548,
+      "averageViewPercentage": 50.580000000000005,
       "averageViewDuration": 23,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 5,
       "comments": 0,
       "shares": 0,
-      "estimatedMinutesWatched": 225
+      "estimatedMinutesWatched": 226
     },
     "kE5AwcjUIGs": {
       "video": "kE5AwcjUIGs",
-      "views": 492,
-      "engagedViews": 114,
-      "averageViewPercentage": 37.73,
-      "averageViewDuration": 10,
+      "views": 495,
+      "engagedViews": 118,
+      "averageViewPercentage": 38.17,
+      "averageViewDuration": 11,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 3,
@@ -95,9 +108,9 @@
     },
     "xSzrMYhY270": {
       "video": "xSzrMYhY270",
-      "views": 140,
-      "engagedViews": 57,
-      "averageViewPercentage": 41.53,
+      "views": 137,
+      "engagedViews": 56,
+      "averageViewPercentage": 42.14,
       "averageViewDuration": 22,
       "subscribersGained": 0,
       "subscribersLost": 0,
@@ -288,6 +301,18 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "5WfFJ3zjuuk": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "zWyeANZenW4": {
       "views": null,
       "engagedViews": null,
@@ -336,31 +361,7 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "5WfFJ3zjuuk": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
     "gcp9uKUJxcI": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "i2qeBhqMIag": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -388,9 +389,23 @@
   "unsupported_metrics": [],
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
-  "snapshot_date": "2026-12-02",
-  "fetched_at": "2026-12-02T04:42:15.207024+00:00",
+  "snapshot_date": "2026-12-03",
+  "fetched_at": "2026-12-03T09:12:38.623725+00:00",
   "inventory": [
+    {
+      "video_id": "5WfFJ3zjuuk",
+      "title": "Сказал вслух «надо бы похудеть». Зря 💀 #shorts",
+      "published_at": "2026-12-02T18:00:27Z",
+      "duration": "PT23S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "523",
+        "likeCount": "7",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "zWyeANZenW4",
       "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
@@ -448,28 +463,14 @@
       }
     },
     {
-      "video_id": "5WfFJ3zjuuk",
-      "title": "Сказал вслух «надо бы похудеть». Зря 💀 #shorts",
-      "published_at": "2026-12-01T09:41:23Z",
-      "duration": "PT23S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
       "video_id": "gcp9uKUJxcI",
       "title": "Попросил у нейросети рецепт блинов. Получил бан 💀 #shorts",
       "published_at": "2026-12-01T08:35:24Z",
       "duration": "PT27S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "670",
-        "likeCount": "9",
+        "viewCount": "952",
+        "likeCount": "19",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -482,8 +483,8 @@
       "duration": "PT25S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "2123",
-        "likeCount": "11",
+        "viewCount": "2333",
+        "likeCount": "14",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -813,10 +814,10 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "6003",
+    "viewCount": "7317",
     "subscriberCount": "50",
     "hiddenSubscriberCount": false,
-    "videoCount": "25"
+    "videoCount": "26"
   },
   "recent_daily_views": [
     {
@@ -865,33 +866,44 @@
     },
     {
       "day": "2026-11-28",
-      "views": 657
+      "views": 651
     },
     {
       "day": "2026-11-29",
       "views": 31
+    },
+    {
+      "day": "2026-11-30",
+      "views": 1519
     }
   ],
-  "last_observed_view_day": "2026-11-29",
+  "last_observed_view_day": "2026-11-30",
   "traffic": {
     "start": "2026-11-17",
-    "end": "2026-11-30",
+    "end": "2026-12-02",
     "videos": {
+      "5WfFJ3zjuuk": [],
       "zWyeANZenW4": [],
       "hMfZGcJgr7o": [],
       "SdzHKFVkWh4": [],
       "C5wotTRprz0": [],
-      "5WfFJ3zjuuk": [],
       "gcp9uKUJxcI": [],
-      "i2qeBhqMIag": [],
-      "kE5AwcjUIGs": [
+      "i2qeBhqMIag": [
         {
           "insightTrafficSourceType": "NO_LINK_OTHER",
           "views": 0
         },
         {
+          "insightTrafficSourceType": "NOTIFICATION",
+          "views": 1
+        },
+        {
           "insightTrafficSourceType": "SHORTS",
-          "views": 476
+          "views": 1431
+        },
+        {
+          "insightTrafficSourceType": "SOUND_PAGE",
+          "views": 2
         },
         {
           "insightTrafficSourceType": "YT_CHANNEL",
@@ -903,17 +915,43 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 12
+          "views": 73
+        }
+      ],
+      "kE5AwcjUIGs": [
+        {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 0
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 473
+        },
+        {
+          "insightTrafficSourceType": "YT_CHANNEL",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "YT_OTHER_PAGE",
+          "views": 3
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 18
         }
       ],
       "xSzrMYhY270": [
         {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 0
+        },
+        {
           "insightTrafficSourceType": "SHORTS",
-          "views": 132
+          "views": 130
         },
         {
           "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "views": 2
+          "views": 1
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
@@ -1117,7 +1155,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 19
+          "views": 21
         }
       ],
       "gJD5USTvhmw": [
@@ -1252,11 +1290,11 @@
       ]
     },
     "unsupported_metrics": {
+      "5WfFJ3zjuuk": [],
       "zWyeANZenW4": [],
       "hMfZGcJgr7o": [],
       "SdzHKFVkWh4": [],
       "C5wotTRprz0": [],
-      "5WfFJ3zjuuk": [],
       "gcp9uKUJxcI": [],
       "i2qeBhqMIag": [],
       "kE5AwcjUIGs": [],

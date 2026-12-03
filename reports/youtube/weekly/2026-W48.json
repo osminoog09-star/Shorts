@@ -30,7 +30,7 @@
     },
     "kE5AwcjUIGs": {
       "video": "kE5AwcjUIGs",
-      "views": 492,
+      "views": 489,
       "engagedViews": 114,
       "averageViewPercentage": 37.73,
       "averageViewDuration": 10,
@@ -39,7 +39,7 @@
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "estimatedMinutesWatched": 30
+      "estimatedMinutesWatched": 29
     },
     "G3otK6G2aWk": {
       "video": "G3otK6G2aWk",
@@ -69,9 +69,9 @@
     },
     "xSzrMYhY270": {
       "video": "xSzrMYhY270",
-      "views": 140,
-      "engagedViews": 57,
-      "averageViewPercentage": 41.53,
+      "views": 137,
+      "engagedViews": 56,
+      "averageViewPercentage": 42.14,
       "averageViewDuration": 22,
       "subscribersGained": 0,
       "subscribersLost": 0,
@@ -265,6 +265,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-11-29",
-  "fetched_at": "2026-12-02T04:42:15.207024+00:00",
+  "fetched_at": "2026-12-03T09:12:38.623725+00:00",
   "provisional": true
 }
