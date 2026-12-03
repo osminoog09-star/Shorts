@@ -36,6 +36,25 @@
 
 Запасная: **inca_dance** — стены инков без раствора пережили землетрясение 1650 года, а испанские дома рядом рухнули ([History](https://www.history.com/articles/machu-picchu-construction), [Oxford Earth Sciences](https://www.earth.ox.ac.uk/2019/10/did-earthquakes-strike-machu-picchu/)). «Двери-трапеции против землетрясений» — не подтверждено, не говорить.
 
+## Занятость на русском YouTube (проверка 03.12.2026)
+
+Поиск YouTube «до 4 мин», топ-25, ролики с русским названием по теме. **Занято** — темы с роликами в десятки тысяч просмотров и выше: не снимаем, пока не найдём свой угол.
+
+| Статус | Темы (макс. просмотров русского ролика) |
+|---|---|
+| Занято | tacoma (4,6 млн), ostankino (357 тыс.), akashi (225 тыс.), shinkansen (189 тыс.), millennium_bridge (116 тыс.), falkirk (75 тыс.), pisa (25 роликов, 35 тыс.), shukhov (25 роликов), einstein_fridge (16 тыс.), pont_du_gard (12 тыс.), kremlin_star (9 тыс.) |
+| Свободно | pantheon, maeslant, suurhusen, qeswachaka, burj_ice, big_ben_penny, ice_stupa, vasa (0); sticky_rice (3), opera_sphere, eiffel_sun, hoover_cool (до 250, не по теме); kansai (334), peigneur (392), yakhchal (538), roman_concrete (2,8 тыс.) |
+| Не берём (занято) | бетонные корабли (675 тыс.), бамбуковые леса Гонконга (306 тыс.), авианосец изо льда (7 тыс.), Магдебургский водный мост (8 тыс.), «небоскрёб плавит машины» (18 роликов) |
+
+### Новые свободные темы (источники)
+
+| id | Парадокс | Причина | Источники | Не говорить |
+|---|---|---|---|---|
+| ice_stupa | Ледник строят руками | вода по трубе с гор самотёком, фонтан в мороз, конус мало освещён — тает медленнее | [Wikipedia](https://en.wikipedia.org/wiki/Ice_stupa), [National Geographic](https://www.nationalgeographic.com/magazine/article/one-way-to-fight-climate-change-make-your-own-glaciers-perpetual-feature), [WEF](https://www.weforum.org/stories/climate-action/ice-stupas-mini-artificial-glaciers-are-helping-himalayan-farmers/) | число ступ сейчас (данные устарели) |
+| peigneur | Озеро ушло в дыру за несколько часов | бур пробил соляную шахту, вода растворила соль; канал потёк обратно; никто не погиб | [Wikipedia](https://en.wikipedia.org/wiki/Lake_Peigneur), [64 Parishes](https://64parishes.org/entry/lake-peigneur-drilling-accident), [UPI 1980](https://www.upi.com/Archives/1980/11/21/Salt-company-sues-over-drained-lake-ruined-saltmine/2980343630800/) | кто виноват (не установлено), глубину озера, число рабочих |
+| kansai | Аэропорт тонет — и так задумано | остров на мягкой глине; колонны терминала на домкратах, подкладывают пластины | [Smithsonian](https://www.smithsonianmag.com/air-space-magazine/how-to-save-a-sinking-airport-180968985/), [SCMP](https://www.scmp.com/week-asia/lifestyle-culture/article/3314436/japans-sinking-airport-how-much-lower-can-kansai-international-go), [ICE](https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/kansai-airport) | цифры второго острова (17 м — дата неясна) |
+| vasa | Флагман утонул через двадцать минут | слишком высокий и лёгкий снизу; тест «30 матросов бегают по палубе» остановили и всё равно вышли | [Vasamuseet](https://www.vasamuseet.se/en/vasa-history/disaster), [Britannica](https://www.britannica.com/topic/Vasa-warship) | число погибших (30 из 150 или 450) — без шуток, погибли люди |
+
 ## Отклонено
 
 | Тема | Почему |
@@ -49,4 +68,6 @@
 
 ## Первая пятёрка (разные хуки подряд)
 
-1. falkirk (П) → 2. tacoma (Д) → 3. ostankino (Ч#) → 4. einstein_fridge (Ч) → 5. pisa (М). citicorp снят 03.12: факты спорные.
+~~falkirk → tacoma → ostankino → einstein_fridge → pisa~~ — заняты на русском (03.12).
+
+**Актуальная (03.12):** 1. ice_stupa (П) → 2. peigneur (Д) → 3. kansai (М) → 4. pantheon (Ч#) → 5. big_ben_penny (П). Сценарии — `scripts.md`.

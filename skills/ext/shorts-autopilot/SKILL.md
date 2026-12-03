@@ -43,11 +43,12 @@ description: Ведёт Shorts-канал по шагам: ниша в цифр�
 **Папка канала** — `C:\M1lash\Работа\shorts-autopilot\` (не в git): `STYLE.md`, `topics.md`, `topics.json`, `<id>/script.txt`, `<id>/voice/`, `<id>/<id>.mp4`. Готовое — в `C:\M1lash\Готово\`. WAV/MP4 с голосом Дениса в публичный git не класть (AGENTS §3).
 
 **Шаг 1–2.** `niche.py` и поиск тем — только чтение (yt-dlp с ПК). Факты — ≥2 источника (совпадает с AGENTS §7).
+**Занятость темы на русском (урок 03.12):** перед сценарием — `python skills/ext/shorts-autopilot/scripts/coverage.py "id|запрос по-русски" …`. Если русские Shorts по теме набрали десятки тысяч просмотров — тема занята, не берём без своего угла. Знаменитые темы (Пиза, Такома, Останкино) почти всегда заняты — искать малоизвестные.
 
 **Шаг 3.** Сценарий: числа словами — это ещё и защита для синтеза и Whisper. Тексты для зрителя — через `humanizer`. Шутки не заезженные (AGENTS §7). Первый кадр — событие, без приветствия.
 
 **Шаг 4.1 Озвучка — только голос Дениса** (AGENTS §3), никаких edge-tts/Azure/ElevenLabs-подмен:
-1. `jobs/voice/<id>.json` (образец — любой `jobs/voice/*.json`): `"speaker": "denis"`, `"voice_id": "denis-qwen3tts-reference-v1"`, реплики по одной фразе, `rate` 1.0–1.05.
+1. `jobs/voice/<id>.json` (образец — любой `jobs/voice/*.json`): `"speaker": "denis"`, `"voice_id": "denis-qwen3tts-reference-v1"`, реплики по одной фразе, `rate` 1.0–1.05. **Не больше 8 реплик в одном задании** (иначе `denis_voice_tts.py` даёт NO-GO): длинный сценарий делить на `<id>_a.json` и `<id>_b.json`.
 2. `python scripts/pc/local_jobs.py voice --job jobs/voice/<id>.json --out C:/M1lash/Работа/shorts-autopilot/<id>/voice` — Qwen3-TTS 1.7B ICL на видеокарте, живость из `tools/voice/inference_profile.json`, ASR-проверка текста faster-whisper.
 3. Время слов: брать из длительностей реплик манифеста и раскладывать по словам (Whisper-выравнивание ломалось на числах). Паузы между репликами резать в сборке.
 4. Движок/образец недоступен → задача BLOCKED, сначала `skills/m1lash-studio/references/voice-runtime-preflight.md`. Женский второй голос — только по AGENTS §3а.
