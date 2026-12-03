@@ -1,12 +1,273 @@
 {
   "status": "success",
-  "updated_at": "2026-12-02T02:26:03.767563Z",
-  "last_attempt_at": "2026-12-02T02:26:03.767563Z",
+  "updated_at": "2026-12-03T07:17:23.322949Z",
+  "last_attempt_at": "2026-12-03T07:17:23.322949Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "98225834297b63c087",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-03T02:10:36Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1538b60c307e334b9a",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-03T00:54:35Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0e69dad58498333759",
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T21:59:12Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8f47249cbefc4a269d",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T21:41:40Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "92c8a776335a37becf",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T20:46:53Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "9d8f863aee94bf5bc6",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T20:35:19Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a391007f29d10a7fb4",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-02T20:22:56Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d2fdc11d0eb5e02527",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T19:29:16Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ace6b6732f4a34e3a1",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T19:21:36Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d7a4a1e1febff055c3",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-02T19:01:43Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b26600963a46291eed",
+      "title": "Approach Above Africa",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-02T18:18:09Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "508a5fbc365400700d",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-02T17:55:37Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0a4c3f0a4a6fbfb117",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T17:05:18Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "11c889721f6161ad86",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T17:02:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f171c9b3b361ab4d51",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T16:55:23Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "9332dde5987f832fb2",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T16:32:33Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "cc755601990bba4c70",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T16:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8f76750868ed567a29",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-02T16:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b2e297b851d6969d2b",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T14:35:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "056fa1be8b007179ad",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-02T14:30:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c50385de4d96e5bab0",
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T14:01:21Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "48e73841b742e24868",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T14:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "eb890834b9db8071e7",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T13:01:50Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a175a45f2ee36ad94b",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T13:00:22Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "50927a770eb8309605",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "155d82526fe9c0d345",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-02T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "731707b9a398e77ef1",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-02T12:27:57Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d832e4bfa4fb1034ee",
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-02T12:00:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0834003b9a9c3910ea",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-02T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "019b4423fc9b0bdff1",
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -27,7 +288,7 @@
     },
     {
       "id": "acc3831f20fdf639fd",
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
       "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
       "category": "technology",
       "source": "Ars Technica",
@@ -464,267 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-11-30T18:28:09Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8bbb45059d6c13aa35",
-      "title": "The Star Wars: Starfighter teaser is finally here",
-      "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-30T18:18:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6ff7b9f457cbee13da",
-      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-      "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-30T17:39:34Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "86a440ff410756a139",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-30T17:22:08Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b991b765853a170dcc",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T17:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "60eb46be189f059d61",
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T16:44:41Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "366854a8fa4a9e72ef",
-      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
-      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-30T16:31:39Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b7511ee8d3fbc98d40",
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-11-30T16:16:57Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "54c0abd8cb00682711",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T16:15:45Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "03f5a2031dd52d2c1d",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T15:59:45Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8c4623b15ddfa23aa2",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T15:45:19Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b4044ef81a9ea897e2",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-30T15:15:41Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "e84826799faf6e6f5d",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-30T15:10:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fa8f94516a7e5965c4",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T15:05:53Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d56ac25a47498a7902",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-30T15:03:11Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "4c348f00339ee95b74",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-30T14:40:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5b43472e4ef28bd1de",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T14:23:06Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "47b335b0ec6b5a994f",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T14:11:43Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6855631a00d3def1ff",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-30T13:47:50Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "137e9670a5492dbfd8",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-30T13:14:30Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1c93269788296ab463",
-      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-      "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-30T12:00:18Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8d9145221ffc47cf27",
-      "title": "A new model helps AI and humans team up effectively",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-11-30T05:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ae1e2b094076044ef8",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-29T21:54:57Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "512e6210ed674ab4cd",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-29T21:43:48Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "112d25bcea387f34c2",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-29T21:29:31Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "2ebc18f56ead699c1a",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-11-29T20:17:39Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3a0384b0c40edf597e",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-11-29T18:23:27Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6b99468b971a3e02de",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-29T15:36:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "61ee60a9181a882f78",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-11-28T20:45:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "bac1777f48c1ef94d6",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-11-28T18:54:58Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
