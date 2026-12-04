@@ -10,7 +10,7 @@
     "long_hours": [
       15
     ],
-    "max_shorts_per_day": 2,
+    "max_shorts_per_day": 1,
     "min_gap_hours": 4,
     "min_lead_hours": 2,
     "horizon_days": 3,

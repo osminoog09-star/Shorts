@@ -5,10 +5,9 @@
   "auto_schedule": true,
   "buffer_days": 7,
   "slots": {
-    "kino": "10:00",
-    "sketch": "20:00",
-    "cartoon_sat": "15:00",
-    "cartoon_wed": "15:00"
+    "daily": "20:00",
+    "videos_per_day": 1,
+    "sketch": "20:00"
   },
   "director_cycles": [
     "08:30",
@@ -18,8 +17,8 @@
   "claude_daily_cap": 4,
   "local_model": "auto",
   "auto_replies": true,
-  "updated": "2026-11-30T15:00:00+02:00",
-  "updated_by": "Claude по решению Дениса 30.11 (игры на паузе, полное управление каналом)",
+  "updated": "2026-12-04T15:40:00+02:00",
+  "updated_by": "Claude по решению Дениса 04.12 (1 видео в день, 20:00)",
   "gaming": {
     "enabled": false,
     "folder": "C:\\M1lash\\Игры",
