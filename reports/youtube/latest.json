@@ -327,6 +327,18 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "4dxHfcyz5_U": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "QF2InYD6sig": {
       "views": null,
       "engagedViews": null,
@@ -404,8 +416,22 @@
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
   "snapshot_date": "2026-12-04",
-  "fetched_at": "2026-12-04T15:21:01.650707+00:00",
+  "fetched_at": "2026-12-04T16:06:01.683312+00:00",
   "inventory": [
+    {
+      "video_id": "4dxHfcyz5_U",
+      "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
+      "published_at": "2026-12-04T15:47:29Z",
+      "duration": "PT21S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "QF2InYD6sig",
       "title": "Ледник построили вручную 🧊 #shorts",
@@ -413,7 +439,7 @@
       "duration": "PT44S",
       "privacy": "private",
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "2",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -483,7 +509,7 @@
       "duration": "PT21S",
       "privacy": "private",
       "statistics": {
-        "viewCount": "0",
+        "viewCount": "2",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -914,6 +940,7 @@
     "start": "2026-11-17",
     "end": "2026-12-03",
     "videos": {
+      "4dxHfcyz5_U": [],
       "QF2InYD6sig": [],
       "C5wotTRprz0": [
         {
@@ -1365,6 +1392,7 @@
       ]
     },
     "unsupported_metrics": {
+      "4dxHfcyz5_U": [],
       "QF2InYD6sig": [],
       "C5wotTRprz0": [],
       "5WfFJ3zjuuk": [],
