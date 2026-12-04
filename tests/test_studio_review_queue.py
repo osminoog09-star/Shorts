@@ -108,7 +108,7 @@ class StudioReviewStateTests(unittest.TestCase):
             if q.get("status") != "scheduled":
                 continue  # A confirmed public upload can be marked published.
             expected = dt.datetime.fromisoformat(
-                receipt["publish_at_utc"].replace("Z", "+00:00")
+                (receipt.get("publish_at_utc") or receipt["publish_at"]).replace("Z", "+00:00")
             ).astimezone(ZoneInfo("Europe/Tallinn"))
             actual = dt.datetime.fromisoformat(q["slot"])
             self.assertEqual(expected, actual, receipt_path.name)

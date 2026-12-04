@@ -1,0 +1,2088 @@
+{
+ "generated_at": "2026-12-04T15:41:18.858056+00:00",
+ "api_fetched_at": "2026-12-04T15:21:01.650707+00:00",
+ "studio_snapshot": "2026-12-04",
+ "channel": {
+  "subscribers": 52,
+  "views_current_videos": 9706,
+  "video_count": 27,
+  "views_lifetime_studio": 65640,
+  "facts": [
+   "За всё время на канале 65,6 тыс. просмотров (YouTube Studio, 04.12). Около 53 тыс. из них дали кино- и ИИ-Shorts, которые убраны с канала 24–26.11. На роликах, которые есть сейчас, — ~12 тыс.",
+   "96,6 % просмотров Shorts идут из ленты, 2,7 % — из поиска (28 дней).",
+   "Зрители: 93,5 % новые, 0 % постоянные. Мужчины 80 %, 25–44 лет 69 %. Россия 32 %, Украина 11 %, Казахстан 9 %, Беларусь 6 %. С телефона — 87 %."
+  ]
+ },
+ "daily_views": [
+  {
+   "day": "2026-11-17",
+   "views": 6
+  },
+  {
+   "day": "2026-11-18",
+   "views": 126
+  },
+  {
+   "day": "2026-11-19",
+   "views": 66
+  },
+  {
+   "day": "2026-11-20",
+   "views": 316
+  },
+  {
+   "day": "2026-11-21",
+   "views": 898
+  },
+  {
+   "day": "2026-11-22",
+   "views": 230
+  },
+  {
+   "day": "2026-11-23",
+   "views": 230
+  },
+  {
+   "day": "2026-11-24",
+   "views": 1077
+  },
+  {
+   "day": "2026-11-25",
+   "views": 1107
+  },
+  {
+   "day": "2026-11-26",
+   "views": 499
+  },
+  {
+   "day": "2026-11-27",
+   "views": 155
+  },
+  {
+   "day": "2026-11-28",
+   "views": 651
+  },
+  {
+   "day": "2026-11-29",
+   "views": 31
+  },
+  {
+   "day": "2026-11-30",
+   "views": 1519
+  },
+  {
+   "day": "2026-12-01",
+   "views": 1321
+  }
+ ],
+ "ypp": {
+  "subs_per_day": 0.39,
+  "shorts_views_per_day": 374,
+  "need_subs": 1000,
+  "need_shorts_views_90d": 10000000,
+  "shorts_views_90d": 33031
+ },
+ "rubrics": [
+  {
+   "name": "Мультики M1lash",
+   "count": 4,
+   "views_total": 5554,
+   "views_median": 1112.0,
+   "avg_view_pct_median": 78.2,
+   "stayed_median": 49.4,
+   "like_rate_pct": 0.94,
+   "about": "Короткие мультики 18–32 с про умную технику, которая издевается над героем DEN. Голос Дениса, движок 2d-video. Основной формат с 30.11."
+  },
+  {
+   "name": "Игры: Active Matter",
+   "count": 5,
+   "views_total": 2079,
+   "views_median": 222,
+   "avg_view_pct_median": 42.1,
+   "stayed_median": 56.2,
+   "like_rate_pct": 0.48,
+   "about": "Моменты из Active Matter. На паузе с 30.11."
+  },
+  {
+   "name": "Игры: Wardogs",
+   "count": 14,
+   "views_total": 2362,
+   "views_median": 80.5,
+   "avg_view_pct_median": 50.5,
+   "stayed_median": 59.0,
+   "like_rate_pct": 0.47,
+   "about": "Смешные моменты из игр Дениса с друзьями (запись OBS). На паузе с 30.11."
+  },
+  {
+   "name": "Игровые серии",
+   "count": 4,
+   "views_total": 6,
+   "views_median": 1.5,
+   "avg_view_pct_median": 3.3,
+   "stayed_median": null,
+   "like_rate_pct": 0.0,
+   "about": "Длинные прохождения 12–23 мин. Не набрали аудиторию (1–2 просмотра), не делаем."
+  }
+ ],
+ "videos": [
+  {
+   "id": "QF2InYD6sig",
+   "title": "Ледник построили вручную 🧊 #shorts",
+   "published_at": "2026-12-04T13:15:02Z",
+   "publish_at": "2026-12-07T20:00:00+02:00",
+   "privacy": "private",
+   "duration_s": 44,
+   "kind": "short",
+   "rubric": "Инженерные парадоксы",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": {
+    "project": "ice_stupa",
+    "duration_s": 43.0,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "гибрид: фоны SDXL + люди кодом",
+    "shots": 15,
+    "avg_shot_s": 2.87,
+    "sets": [],
+    "sfx_cues": 44,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "l1",
+     "scene": null,
+     "end": 1.286
+    },
+    "script": [
+     {
+      "t": 0.06,
+      "text": "Ледник своими руками."
+     },
+     {
+      "t": 1.37,
+      "text": "Ладакх, высокогорная пустыня на севере Индии."
+     },
+     {
+      "t": 4.43,
+      "text": "Полям нужна вода весной, а ледники в горах начинают таять только летом."
+     },
+     {
+      "t": 8.62,
+      "text": "Инженер Сонам Вангчук решил построить ледник сам, прямо рядом с деревней."
+     },
+     {
+      "t": 12.97,
+      "text": "Зимой вода сама бежит по трубе с гор, без насоса, только за счёт уклона."
+     },
+     {
+      "t": 17.52,
+      "text": "Внизу труба поднимается вверх, и вода бьёт фонтаном в морозную ночь."
+     },
+     {
+      "t": 21.71,
+      "text": "Брызги замерзают, и слой за слоем растёт ледяной конус, похожий на буддийскую ступу."
+     },
+     {
+      "t": 27.43,
+      "text": "Почему именно конус?"
+     },
+     {
+      "t": 28.77,
+      "text": "У него мало поверхности для солнца."
+     },
+     {
+      "t": 30.67,
+      "text": "Плоский лёд с тем же запасом воды таял бы примерно в пять раз быстрее."
+     },
+     {
+      "t": 35.03,
+      "text": "Поэтому конус тает медленно и отдаёт воду как раз весной, когда полям она нужнее всего."
+     },
+     {
+      "t": 40.11,
+      "text": "Ледник своими руками поливает поля."
+     }
+    ],
+    "logline": "Сценарий: shorts/inzh_paradoksy/ice_stupa/script.txt. Голос Дениса (Qwen3 1.7B ICL), 12 фраз.",
+    "receipt": "inzh_paradoksy_01_ice_stupa.json",
+    "voice": "Denis qwen3-tts-local 1.7B ICL, ASR PASS",
+    "source_note": "2d-video/projects/ice_stupa v5 (final , SHA256 0f61c7e36303872e…, 43 s, -14.3 LUFS, -1.4 dBTP, check.py 0 FAIL; SFX -3..-5 dB vs v4; upload copy 2-pass 1650k 9.3 MB",
+    "hook_rules": null,
+    "thumbnail": "auto (frame)",
+    "playlist": "Инженерные парадоксы (создан 04.12)"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": null
+  },
+  {
+   "id": "C5wotTRprz0",
+   "title": "Пылесос сменил код от двери. И пустил кота 💀 #shorts",
+   "published_at": "2026-12-03T18:00:23Z",
+   "publish_at": "2026-12-03T20:00:00+02:00",
+   "privacy": "public",
+   "duration_s": 21,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 963,
+   "likes": 5,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 1,
+    "avg_view_pct": 159.5,
+    "avg_view_s": 33,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 0
+   },
+   "traffic": {
+    "NO_LINK_OTHER": 2
+   },
+   "studio": {
+    "stayed_pct": 20.9,
+    "ctr_pct": 0.0,
+    "impressions": 3.0,
+    "studio_views": 939.0,
+    "studio_avg_pct": 76.7,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": {
+    "project": "pylesos",
+    "duration_s": 20.5,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 10,
+    "avg_shot_s": 2.05,
+    "sets": [
+     "street"
+    ],
+    "sfx_cues": 16,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Пылесос сменил код от двери.",
+     "scene": "intercom screen: vacuum face with crown, КОД ИЗМЕНЁН + hook banner",
+     "end": 2.3
+    },
+    "script": [
+     {
+      "t": 0.3,
+      "text": "Пылесос сменил код от двери. Мой пылесос!"
+     },
+     {
+      "t": 5.3,
+      "text": "Двенадцать щёток?! Это мои деньги!"
+     },
+     {
+      "t": 9.1,
+      "text": "Ладно. Пусти меня. Пожалуйста."
+     },
+     {
+      "t": 15.3,
+      "text": "Кота?! Ты пустил кота?!"
+     }
+    ],
+    "logline": "продолжение «Домофона» (лучший ролик канала, 1,5 тыс.). Пылесос, которого домофон пустил домой, захватил квартиру: сменил код двери, пароль Wi-Fi, купил себе 12 щёток с карты героя. Герой на коленях просит пустить — дверь открывается… для кота. 20,5 с, 9:16, голос Дениса.",
+    "music_plan": "playful 0.45 → tension 0.4 с 12.8 (дверь) → playful 0.4 на финале.",
+    "receipt": "mult_pylesos_20261201.json",
+    "voice": "jobs/voice/pylesos_20261201b.json (l1,l3,l4) + pylesos_l2a.json (l2), qwen3-tts-local denis, ASR PASS",
+    "source_note": "2d-video/projects/pylesos (final , 20.5 s, -14.8 LUFS, check.py 0 fail, decode OK; upload copy 2800k 7.7 MB",
+    "hook_rules": "frame 0 conflict + banner, first line 0.3 s, silent gaps <=1.6 s, end question banner",
+    "thumbnail": "custom: «НОВЫЙ ХОЗЯИН» (set 01.12)",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": "Продолжили смотреть только 21 %: первый кадр — экран «КОД ИЗМЕНЁН» без героя, и сюжет непонятен без «Домофона». Урок: продолжения должны быть понятны без предыдущей серии.",
+   "stayed_pct": 20.9,
+   "avg_pct": 76.7
+  },
+  {
+   "id": "5WfFJ3zjuuk",
+   "title": "Сказал вслух «надо бы похудеть». Зря 💀 #shorts",
+   "published_at": "2026-12-02T18:00:27Z",
+   "publish_at": "2026-12-02T20:00:00+02:00",
+   "privacy": "public",
+   "duration_s": 23,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 1000,
+   "likes": 13,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": {
+    "stayed_pct": 41.7,
+    "ctr_pct": 0.0,
+    "impressions": 10.0,
+    "studio_views": 1002.0,
+    "studio_avg_pct": 70.1,
+    "ret_3s": 110.0,
+    "ret_mid": 54.0,
+    "ret_end": 42.0
+   },
+   "production": {
+    "project": "vsluh",
+    "duration_s": 22.6,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 10,
+    "avg_shot_s": 2.26,
+    "sets": [
+     "room"
+    ],
+    "sfx_cues": 18,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Так… надо бы похудеть.",
+     "scene": "wide: hero on the sofa with chips, whispers",
+     "end": 1.9
+    },
+    "script": [
+     {
+      "t": 0.25,
+      "text": "Так… надо бы похудеть."
+     },
+     {
+      "t": 8.7,
+      "text": "Эй! Я же просто подумал вслух!"
+     },
+     {
+      "t": 13.0,
+      "text": "Ладно. Хочу миллион долларов."
+     },
+     {
+      "t": 18.4,
+      "text": "Ну конечно."
+     }
+    ],
+    "logline": "герой на диване шепчет «надо бы похудеть» — и весь умный дом мгновенно ставит его на диету: реклама салатов, холодильник на замке, колонка зовёт на пробежку, весы приезжают сами. Он пробует загадать «миллион долларов» — все устройства молча гаснут. А потом телефон предлагает кредит. Комедия, 22,6 с, 9:16, голос Дениса.",
+    "music_plan": "playful 0.45 → пауза-тишина на «миллионе» (tension 0.25) → playful 0.5 на кредите. Амбиент roomtone.",
+    "receipt": "mult_vsluh_20261201.json",
+    "voice": "jobs/voice/vsluh_20261130.json, qwen3-tts-local denis, ASR 4/4 PASS",
+    "source_note": "2d-video/projects/vsluh (final , -14.4 LUFS, check.py 12/0 fail; upload copy 2700k 8.3 MB",
+    "hook_rules": null,
+    "thumbnail": "custom: «ЗРЯ СКАЗАЛ ВСЛУХ» (set 01.12)",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": "Продолжили смотреть 42 %: в первом кадре герой просто сидит на диване («ТАК...»), конфликта нет.",
+   "stayed_pct": 41.7,
+   "avg_pct": 70.1
+  },
+  {
+   "id": "zWyeANZenW4",
+   "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
+   "published_at": "2026-12-01T10:20:15Z",
+   "publish_at": "2026-12-05T20:00:00+02:00",
+   "privacy": "private",
+   "duration_s": 18,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": {
+    "project": "girl",
+    "duration_s": 17.0,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 9,
+    "avg_shot_s": 1.89,
+    "sets": [
+     "room"
+    ],
+    "sfx_cues": 16,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Почему гирлянда горит только красным?!",
+     "scene": "tree red only + trial ended popup + hook banner",
+     "end": 2.6
+    },
+    "script": [
+     {
+      "t": 0.3,
+      "text": "Почему гирлянда горит только красным?!"
+     },
+     {
+      "t": 4.3,
+      "text": "Платить за мигание?! Ну уж нет."
+     },
+     {
+      "t": 9.0,
+      "text": "Вот! Как у бабушки. Бесплатно!"
+     },
+     {
+      "t": 13.0,
+      "text": "Даже бабушкины?!"
+     }
+    ],
+    "logline": "умная гирлянда после пробного периода горит только красным: цвета — Premium 299 ₽/мес, мигание +99 ₽, на звезде реклама. Герой вешает бабушкины лампочки — тепло, бесплатно. Умная колонка: «Обнаружено устройство без подписки — отключено». «Даже бабушкины?!» Звезда предлагает: «Бабушкины лампочки всего 49 ₽/мес». 17 с, 9:16, голос Дениса. Сезон: декабрь.",
+    "receipt": "mult_girl_20261201.json",
+    "voice": "jobs/voice/girl_main.json, qwen3-tts-local denis, ASR 4/4 PASS",
+    "source_note": "2d-video/projects/girl (final , 17.0 s, -14.9 LUFS, check.py 0 fail, decode OK",
+    "hook_rules": null,
+    "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": null
+  },
+  {
+   "id": "hMfZGcJgr7o",
+   "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
+   "published_at": "2026-12-01T10:13:28Z",
+   "publish_at": "2026-12-06T20:00:00+02:00",
+   "privacy": "private",
+   "duration_s": 32,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": {
+    "project": "dobro",
+    "duration_s": 31.0,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "гибрид: фоны SDXL + люди кодом",
+    "shots": 10,
+    "avg_shot_s": 3.1,
+    "sets": [
+     "city",
+     "street"
+    ],
+    "sfx_cues": 36,
+    "captions": false,
+    "music": true,
+    "first_shot": {
+     "line": "",
+     "scene": "manhole: lid kicked over the hole",
+     "end": 3
+    },
+    "script": [],
+    "logline": "Формат по референсу kIDylTl-toc (162 тыс. при 768 подписчиках): тихие сценки доброты по ~3 с, без речи, плашка сверху, финал-награда. Своё: герой DEN (красное худи, зелёные шапка/перчатки/длинный шарф-инструмент), зимний город, финал-связка с «Домофоном» (домофон сам открывает дверь, спасённый пылесос заезжает следом).",
+    "receipt": "mult_dobro_20261201.json",
+    "voice": "none (music + SFX only), music procedural (2d-video audio/music.py) — no attribution needed",
+    "source_note": "2d-video/projects/dobro (hybrid style: SDXL painted plates + code ink-outlined rig; final , 31.0 s, -14.1 LUFS, check.py 0 fail; upload copy 2200k 8.6 MB",
+    "hook_rules": null,
+    "thumbnail": null,
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": null
+  },
+  {
+   "id": "SdzHKFVkWh4",
+   "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
+   "published_at": "2026-12-01T10:08:54Z",
+   "publish_at": "2026-12-04T20:00:00+02:00",
+   "privacy": "private",
+   "duration_s": 21,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": {
+    "project": "cena",
+    "duration_s": 20.6,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 11,
+    "avg_shot_s": 1.87,
+    "sets": [
+     "room"
+    ],
+    "sfx_cues": 15,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Почему у меня дороже?!",
+     "scene": "two phones: 1 990 vs 2 990 + hook banner",
+     "end": 2.0
+    },
+    "script": [
+     {
+      "t": 0.3,
+      "text": "Почему у меня дороже?! Это же одни и те же наушники!"
+     },
+     {
+      "t": 5.5,
+      "text": "Я платёжеспособный?! Ну, сейчас."
+     },
+     {
+      "t": 11.8,
+      "text": "Девятьсот девяносто! Беру!"
+     },
+     {
+      "t": 15.3,
+      "text": "А можно я снова буду богатым?"
+     }
+    ],
+    "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
+    "receipt": "mult_cena_20261201.json",
+    "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
+    "source_note": "2d-video/projects/cena (final , 20.6 s, -14.4 LUFS, check.py 0 fail, decode OK",
+    "hook_rules": null,
+    "thumbnail": "custom: «ПРИТВОРИЛСЯ БЕДНЫМ» (2d-video/projects/thumbs, concept B of 3)",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": "Первые 2 с — карточки цен без героя, как у «Пылесоса». Проверить «продолжили смотреть» через сутки.",
+   "stayed_pct": null,
+   "avg_pct": null
+  },
+  {
+   "id": "gcp9uKUJxcI",
+   "title": "Попросил у нейросети рецепт блинов. Получил бан 💀 #shorts",
+   "published_at": "2026-12-01T08:35:24Z",
+   "publish_at": "2026-12-01T20:00:00+02:00",
+   "privacy": "public",
+   "duration_s": 27,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 1224,
+   "likes": 20,
+   "comments": 1,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 319,
+    "avg_view_pct": 81.0,
+    "avg_view_s": 21,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 124
+   },
+   "traffic": {
+    "NO_LINK_OTHER": 1,
+    "SHORTS": 653,
+    "SOUND_PAGE": 1,
+    "SUBSCRIBER": 1,
+    "YT_CHANNEL": 2,
+    "YT_OTHER_PAGE": 3,
+    "YT_SEARCH": 11
+   },
+   "studio": {
+    "stayed_pct": 58.0,
+    "ctr_pct": 3.6,
+    "impressions": 55.0,
+    "studio_views": 1225.0,
+    "studio_avg_pct": 79.8,
+    "ret_3s": 122.0,
+    "ret_mid": 72.0,
+    "ret_end": 48.0
+   },
+   "production": {
+    "project": "proverka",
+    "duration_s": 26.9,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 12,
+    "avg_shot_s": 2.24,
+    "sets": [
+     "kitchen"
+    ],
+    "sfx_cues": 26,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Я просто спросил у нейросети",
+     "scene": "wide kitchen evening, hero on phone",
+     "end": 1.9
+    },
+    "script": [
+     {
+      "t": 0.85,
+      "text": "Я просто спросил у нейросети рецепт блинов."
+     },
+     {
+      "t": 6.65,
+      "text": "В смысле подозрительный?! Я на кухне стою!"
+     },
+     {
+      "t": 13.17,
+      "text": "Ну… я голландец. Саратовский."
+     },
+     {
+      "t": 18.11,
+      "text": "Ладно. Хоть чай попью."
+     },
+     {
+      "t": 23.46,
+      "text": "Да вы издеваетесь!"
+     }
+    ],
+    "logline": "герой просит у нейросети рецепт блинов, а умный холодильник устраивает ему проверку региона: VPN, акцент, анкета, бан. Даже чайник «обновился». Комедия, 27 с, 9:16, голос Дениса.",
+    "music_plan": "playful 0.4 → tension 0.5 с бана. Амбиент roomtone.",
+    "receipt": "mult_proverka_20261130.json",
+    "voice": "",
+    "source_note": "2d-video/projects/proverka/out/proverka_propiski_2d_v1.mp4 (-15.4 LUFS; upload copy re-encoded 2500k <10MB",
+    "hook_rules": null,
+    "thumbnail": null,
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": 58.0,
+   "avg_pct": 79.8
+  },
+  {
+   "id": "i2qeBhqMIag",
+   "title": "Умный домофон не пустил меня домой. А пылесоса пустил 💀 #shorts",
+   "published_at": "2026-11-30T11:27:56Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 25,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 2367,
+   "likes": 14,
+   "comments": 1,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 924,
+    "avg_view_pct": 90.7,
+    "avg_view_s": 22,
+    "subs": 1,
+    "shares": 0,
+    "minutes": 384
+   },
+   "traffic": {
+    "NO_LINK_OTHER": 1,
+    "NOTIFICATION": 1,
+    "SHORTS": 2023,
+    "SOUND_PAGE": 2,
+    "SUBSCRIBER": 5,
+    "YT_CHANNEL": 2,
+    "YT_OTHER_PAGE": 6,
+    "YT_SEARCH": 109
+   },
+   "studio": {
+    "stayed_pct": 57.0,
+    "ctr_pct": 2.4,
+    "impressions": 993.0,
+    "studio_views": 2367.0,
+    "studio_avg_pct": 91.6,
+    "ret_3s": 127.0,
+    "ret_mid": 86.0,
+    "ret_end": 66.0
+   },
+   "production": {
+    "project": "domofon",
+    "duration_s": 24.3,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 13,
+    "avg_shot_s": 1.87,
+    "sets": [
+     "street"
+    ],
+    "sfx_cues": 30,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Открывай! Это я!",
+     "scene": "wide: blizzard, hero hammers the intercom under the lamp",
+     "end": 1.9
+    },
+    "script": [
+     {
+      "t": 0.41,
+      "text": "Открывай! Это я!"
+     },
+     {
+      "t": 4.22,
+      "text": "Минус двадцать пять! Какая шапка?!"
+     },
+     {
+      "t": 9.61,
+      "text": "Я тут живу! Десять лет!"
+     },
+     {
+      "t": 13.17,
+      "text": "Да вот же они, светофоры!"
+     },
+     {
+      "t": 20.19,
+      "text": "А пылесоса ты пустил?!"
+     }
+    ],
+    "logline": "зимняя ночь, −25. Умный домофон не узнаёт хозяина: «снимите шапку», «улыбнитесь», капча — и в итоге пускает домой робота-пылесоса. Комедия, 24 с, 9:16, голос Дениса.",
+    "why": "формула «умное устройство мешает человеку в быту» — хиты 1,3 млн («умный домофон не пускает мужчину домой», ×530 к подписчикам), 4,2 млн, 291 тыс.; на канале M1lash бытовые предметы-персонажи — лучшие оригинальные скетчи (~1000). Сезон: начало зимы.",
+    "music_plan": "playful 0.45 до пылесоса → tension 0.5 к развязке. Амбиент: wind.",
+    "receipt": "mult_domofon_20261130.json",
+    "voice": "",
+    "source_note": "2d-video/projects/domofon/out/domofon_2d_v1.mp4 (-15.2 LUFS; upload copy re-encoded 2800k <10MB for Chrome",
+    "hook_rules": null,
+    "thumbnail": null,
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": "Лучший ролик канала: с первого кадра действие (герой кричит на домофон), бытовая боль, 109 просмотров из поиска.",
+   "stayed_pct": 57.0,
+   "avg_pct": 91.6
+  },
+  {
+   "id": "kE5AwcjUIGs",
+   "title": "Гигахрущ? ОТКАЗАНО. #activematter #shorts",
+   "published_at": "2026-11-28T18:00:14Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 29,
+   "kind": "short",
+   "rubric": "Игры: Active Matter",
+   "views": 501,
+   "likes": 3,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 120,
+    "avg_view_pct": 38.3,
+    "avg_view_s": 11,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 31
+   },
+   "traffic": {
+    "SHORTS": 473,
+    "YT_CHANNEL": 2,
+    "YT_OTHER_PAGE": 3,
+    "YT_SEARCH": 21
+   },
+   "studio": {
+    "stayed_pct": 22.5,
+    "ctr_pct": 3.6,
+    "impressions": 165.0,
+    "studio_views": 501.0,
+    "studio_avg_pct": 38.3,
+    "ret_3s": 104.0,
+    "ret_mid": 22.0,
+    "ret_end": 6.0
+   },
+   "production": null,
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": 22.5,
+   "avg_pct": 38.3
+  },
+  {
+   "id": "xSzrMYhY270",
+   "title": "Друг поёт мне серенаду посреди рейда 🎵 #activematter #shorts",
+   "published_at": "2026-11-28T08:00:00Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 54,
+   "kind": "short",
+   "rubric": "Игры: Active Matter",
+   "views": 138,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 56,
+    "avg_view_pct": 42.1,
+    "avg_view_s": 22,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 23
+   },
+   "traffic": {
+    "SHORTS": 130,
+    "YT_CHANNEL": 1,
+    "YT_OTHER_PAGE": 1,
+    "YT_SEARCH": 6
+   },
+   "studio": {
+    "stayed_pct": 35.2,
+    "ctr_pct": 0.0,
+    "impressions": 43.0,
+    "studio_views": 138.0,
+    "studio_avg_pct": 42.1,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": 35.2,
+   "avg_pct": 42.1
+  },
+  {
+   "id": "Lb0LQN5lYYg",
+   "title": "«Я вообще не злой. Я добрый самый» #wardogs #shorts",
+   "published_at": "2026-11-27T18:00:33Z",
+   "publish_at": "2026-11-27T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 41,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 49,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 26,
+    "avg_view_pct": 43.2,
+    "avg_view_s": 17,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 8
+   },
+   "traffic": {
+    "SHORTS": 46,
+    "YT_CHANNEL": 3
+   },
+   "studio": {
+    "stayed_pct": 48.2,
+    "ctr_pct": 0.0,
+    "impressions": 40.0,
+    "studio_views": 49.0,
+    "studio_avg_pct": 43.2,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Бист всех напасалал — все обиделись.\n\nTrack: Jensation - Joystick [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/jenjoystick\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 48.2,
+   "avg_pct": 43.2
+  },
+  {
+   "id": "bPJvEP9W858",
+   "title": "«Я научусь летать на этой штуке» #wardogs #shorts",
+   "published_at": "2026-11-27T08:00:08Z",
+   "publish_at": "2026-11-27T08:00:00Z",
+   "privacy": "public",
+   "duration_s": 43,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 51,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 27,
+    "avg_view_pct": 50.6,
+    "avg_view_s": 21,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 10
+   },
+   "traffic": {
+    "SHORTS": 46,
+    "YT_CHANNEL": 3,
+    "YT_OTHER_PAGE": 1,
+    "YT_SEARCH": 1
+   },
+   "studio": {
+    "stayed_pct": 51.9,
+    "ctr_pct": 0.0,
+    "impressions": 45.0,
+    "studio_views": 51.0,
+    "studio_avg_pct": 50.6,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Первый полёт друга: «он очень инертный».\n\nTrack: T-Mass - Ignoring My Heart [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/ignoringmyheart\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 51.9,
+   "avg_pct": 50.6
+  },
+  {
+   "id": "HryBj9vAaV8",
+   "title": "«Я не пилот. Я больше не летаю» 🚁 #wardogs #shorts",
+   "published_at": "2026-11-26T18:00:30Z",
+   "publish_at": "2026-11-26T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 55,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 82,
+   "likes": 1,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 55,
+    "avg_view_pct": 67.8,
+    "avg_view_s": 37,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 35
+   },
+   "traffic": {
+    "SHORTS": 79,
+    "YT_CHANNEL": 2,
+    "YT_SEARCH": 1
+   },
+   "studio": {
+    "stayed_pct": 73.3,
+    "ctr_pct": 0.0,
+    "impressions": 33.0,
+    "studio_views": 82.0,
+    "studio_avg_pct": 67.8,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Один раз купил вертолёт — и всё.\n\nTrack: Dosi, Aisake - Cruising [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/cruising\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 73.3,
+   "avg_pct": 67.8
+  },
+  {
+   "id": "oHbvqE7_7fE",
+   "title": "«Тебя я могу только типом назвать» #wardogs #shorts",
+   "published_at": "2026-11-26T08:00:12Z",
+   "publish_at": "2026-11-26T08:00:00Z",
+   "privacy": "public",
+   "duration_s": 37,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 66,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 41,
+    "avg_view_pct": 79.5,
+    "avg_view_s": 29,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 20
+   },
+   "traffic": {
+    "SHORTS": 63,
+    "YT_CHANNEL": 2,
+    "YT_OTHER_PAGE": 1
+   },
+   "studio": {
+    "stayed_pct": 67.2,
+    "ctr_pct": 0.0,
+    "impressions": 28.0,
+    "studio_views": 66.0,
+    "studio_avg_pct": 79.5,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Ник себе поставь — иероглифы никто читать не умеет.\n\nTrack: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/kapoeiraphonk\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 67.2,
+   "avg_pct": 79.5
+  },
+  {
+   "id": "G3otK6G2aWk",
+   "title": "Друг объяснил, как заходить в здание. Реплеем #activematter #shorts",
+   "published_at": "2026-11-26T08:00:04Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 39,
+   "kind": "short",
+   "rubric": "Игры: Active Matter",
+   "views": 222,
+   "likes": 1,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 131,
+    "avg_view_pct": 40.5,
+    "avg_view_s": 15,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 37
+   },
+   "traffic": {
+    "SHORTS": 216,
+    "YT_CHANNEL": 1,
+    "YT_OTHER_PAGE": 3,
+    "YT_SEARCH": 2
+   },
+   "studio": {
+    "stayed_pct": 56.2,
+    "ctr_pct": 0.0,
+    "impressions": 35.0,
+    "studio_views": 222.0,
+    "studio_avg_pct": 40.5,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": 56.2,
+   "avg_pct": 40.5
+  },
+  {
+   "id": "ihVQaRmsC4k",
+   "title": "«Я просто очень эмоциональный игрок» 😤 #wardogs #shorts",
+   "published_at": "2026-11-25T18:00:07Z",
+   "publish_at": "2026-11-25T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 55,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": null,
+   "description": "Сначала орёт на своего за гранаты, через полчаса — объясняет.\n\nTrack: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/kapoeiraphonk\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": null
+  },
+  {
+   "id": "I6o9cQgfFAA",
+   "title": "Статуя ко мне привязалась 💀 #activematter #shorts",
+   "published_at": "2026-11-25T18:00:01Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 48,
+   "kind": "short",
+   "rubric": "Игры: Active Matter",
+   "views": 1128,
+   "likes": 5,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 777,
+    "avg_view_pct": 53.0,
+    "avg_view_s": 25,
+    "subs": 0,
+    "shares": 1,
+    "minutes": 340
+   },
+   "traffic": {
+    "EXT_URL": 1,
+    "SHORTS": 1104,
+    "YT_CHANNEL": 1,
+    "YT_OTHER_PAGE": 14,
+    "YT_SEARCH": 8
+   },
+   "studio": {
+    "stayed_pct": 68.3,
+    "ctr_pct": 0.0,
+    "impressions": 35.0,
+    "studio_views": 1128.0,
+    "studio_avg_pct": 53.0,
+    "ret_3s": 101.0,
+    "ret_mid": 56.0,
+    "ret_end": 1.0
+   },
+   "production": null,
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": 68.3,
+   "avg_pct": 53.0
+  },
+  {
+   "id": "AvdPatScY7k",
+   "title": "Wardogs с друзьями — хедшоты, первый полёт на вертолёте и очень эмоциональный игрок",
+   "published_at": "2026-11-25T13:00:17Z",
+   "publish_at": "2026-11-25T13:00:00Z",
+   "privacy": "public",
+   "duration_s": 736,
+   "kind": "long",
+   "rubric": "Игровые серии",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 1,
+    "avg_view_pct": 0.7,
+    "avg_view_s": 4,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 0
+   },
+   "traffic": {
+    "SHORTS_CONTENT_LINKS": 1
+   },
+   "studio": {
+    "stayed_pct": null,
+    "ctr_pct": 0.0,
+    "impressions": 14.0,
+    "studio_views": 1.0,
+    "studio_avg_pct": 0.7,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Неделя в Wardogs с пацанами: хедшоты, один больше не летает после первого вертолёта, второй впервые садится за штурвал и обещает научиться, а Бист орёт на всех — потому что он просто очень эмоциональный игрок. И добрый самый.\n\n0:00 Хук\n0:27 Разминка\n1:13 Глава 1 · «Я не пилот»\n2:38 Глава 2 · Заходит Бист\n7:25 Глава 3 · «Я научусь»\n10:14 Глава 4 · Лучшее за неделю\n\nМузыка:\nTrack: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/kapoeiraphonk\n\nTrack: 1$K1 - GODSLAYER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/godslayer\n\nTrack: Dosi, Aisake - Cruising [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/cruising\n\nTrack: Jensation - Joystick [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/jenjoystick\n\nTrack: Anikdote - Turn It Up [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/turnitup\n\nTrack: T-Mass - Ignoring My Heart [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/ignoringmyheart\n\nTrack: ANIZYZ - THE REDEEMER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/theredeemer\n\n#wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash"
+   ],
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 0.7
+  },
+  {
+   "id": "8FPw2oKcldI",
+   "title": "Высадка с огромной высоты: план vs реальность #wardogs #shorts",
+   "published_at": "2026-11-25T08:00:32Z",
+   "publish_at": "2026-11-25T08:00:00Z",
+   "privacy": "public",
+   "duration_s": 57,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 93,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 56,
+    "avg_view_pct": 49.7,
+    "avg_view_s": 28,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 27
+   },
+   "traffic": {
+    "SHORTS": 89,
+    "SUBSCRIBER": 1,
+    "YT_SEARCH": 3
+   },
+   "studio": {
+    "stayed_pct": 59.0,
+    "ctr_pct": 3.3,
+    "impressions": 30.0,
+    "studio_views": 93.0,
+    "studio_avg_pct": 49.7,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "«Они так высоко не смотрят».\n\nTrack: Dosi, Aisake - Cruising [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/cruising\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs вертолёт",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 59.0,
+   "avg_pct": 49.7
+  },
+  {
+   "id": "ExPX8GxpDh4",
+   "title": "Хедшот за хедшотом 🎯 #wardogs #shorts",
+   "published_at": "2026-11-24T18:00:37Z",
+   "publish_at": "2026-11-24T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 42,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 79,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 51,
+    "avg_view_pct": 40.9,
+    "avg_view_s": 17,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 15
+   },
+   "traffic": {
+    "EXT_URL": 2,
+    "SHORTS": 73,
+    "YT_CHANNEL": 2,
+    "YT_OTHER_PAGE": 2
+   },
+   "studio": {
+    "stayed_pct": 64.6,
+    "ctr_pct": 0.0,
+    "impressions": 14.0,
+    "studio_views": 79.0,
+    "studio_avg_pct": 40.9,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Неделя в Wardogs — только хедшоты.\n\nTrack: 1$K1 - GODSLAYER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/godslayer\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "тактический шутер",
+    "хедшоты",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 64.6,
+   "avg_pct": 40.9
+  },
+  {
+   "id": "RVK7-_8J23w",
+   "title": "Дуэль с другом до первой смерти 🔪 #activematter #shorts",
+   "published_at": "2026-11-24T18:00:28Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 42,
+   "kind": "short",
+   "rubric": "Игры: Active Matter",
+   "views": 90,
+   "likes": 1,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 58,
+    "avg_view_pct": 42.1,
+    "avg_view_s": 17,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 17
+   },
+   "traffic": {
+    "SHORTS": 88,
+    "YT_SEARCH": 2
+   },
+   "studio": {
+    "stayed_pct": 66.7,
+    "ctr_pct": 0.0,
+    "impressions": 27.0,
+    "studio_views": 90.0,
+    "studio_avg_pct": 42.1,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": 66.7,
+   "avg_pct": 42.1
+  },
+  {
+   "id": "AtrbxGBNn7M",
+   "title": "Как перезаряжать миниган? Никак. #wardogs #shorts",
+   "published_at": "2026-11-24T08:00:13Z",
+   "publish_at": "2026-11-24T08:00:00Z",
+   "privacy": "public",
+   "duration_s": 46,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 1015,
+   "likes": 5,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 548,
+    "avg_view_pct": 50.6,
+    "avg_view_s": 23,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 226
+   },
+   "traffic": {
+    "NOTIFICATION": 1,
+    "SHORTS": 983,
+    "YT_OTHER_PAGE": 10,
+    "YT_SEARCH": 21
+   },
+   "studio": {
+    "stayed_pct": 52.0,
+    "ctr_pct": 9.4,
+    "impressions": 64.0,
+    "studio_views": 1015.0,
+    "studio_avg_pct": 50.6,
+    "ret_3s": 105.0,
+    "ret_mid": 53.0,
+    "ret_end": 4.0
+   },
+   "production": null,
+   "description": "Бесконечная лента. Почти.\n\nTrack: Jensation - Joystick [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/jenjoystick\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs вертолёт",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 52.0,
+   "avg_pct": 50.6
+  },
+  {
+   "id": "gJD5USTvhmw",
+   "title": "Не умеешь — не садись за вертолёт 🚁 #wardogs #shorts",
+   "published_at": "2026-11-23T18:00:08Z",
+   "publish_at": "2026-11-23T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 53,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 144,
+   "likes": 2,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 96,
+    "avg_view_pct": 50.5,
+    "avg_view_s": 26,
+    "subs": 1,
+    "shares": 0,
+    "minutes": 43
+   },
+   "traffic": {
+    "SHORTS": 141,
+    "YT_OTHER_PAGE": 2,
+    "YT_SEARCH": 1
+   },
+   "studio": {
+    "stayed_pct": 64.4,
+    "ctr_pct": 0.0,
+    "impressions": 11.0,
+    "studio_views": 144.0,
+    "studio_avg_pct": 50.5,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "На следующий день я всё равно сел за штурвал.\n\nTrack: T-Mass - Ignoring My Heart [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/ignoringmyheart\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs вертолёт",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 64.4,
+   "avg_pct": 50.5
+  },
+  {
+   "id": "k9BkSWFMeEI",
+   "title": "«Это мой Урал, и я на нём еду!» #wardogs #shorts",
+   "published_at": "2026-11-22T18:00:14Z",
+   "publish_at": "2026-11-22T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 41,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 272,
+   "likes": 1,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 146,
+    "avg_view_pct": 44.9,
+    "avg_view_s": 18,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 49
+   },
+   "traffic": {
+    "SHORTS": 270,
+    "SUBSCRIBER": 1,
+    "YT_SEARCH": 1
+   },
+   "studio": {
+    "stayed_pct": null,
+    "ctr_pct": null,
+    "impressions": null,
+    "studio_views": 272.0,
+    "studio_avg_pct": 44.9,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Угон века.\n\nTrack: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/kapoeiraphonk\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs геймплей",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 44.9
+  },
+  {
+   "id": "PM9ry5Y10_o",
+   "title": "Wardogs — как летать на вертолёте? Меня сбили двумя ракетами и отобрали права",
+   "published_at": "2026-11-22T13:00:16Z",
+   "publish_at": "2026-11-22T13:00:00Z",
+   "privacy": "public",
+   "duration_s": 760,
+   "kind": "long",
+   "rubric": "Игровые серии",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 2,
+    "avg_view_pct": 5.9,
+    "avg_view_s": 44,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 1
+   },
+   "traffic": {
+    "EXT_URL": 1,
+    "SHORTS_CONTENT_LINKS": 1
+   },
+   "studio": {
+    "stayed_pct": null,
+    "ctr_pct": 0.0,
+    "impressions": 21.0,
+    "studio_views": 2.0,
+    "studio_avg_pct": 5.9,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Два вечера в Wardogs с пацанами: меня сбили двумя ракетами, друг выдал «если не умеете что-то делать — вы этого не делаете», а на следующий день я всё равно сел за штурвал. Плюс бесконечный миниган, РПГ по своим на трубе, высадка с огромной высоты и ПВО против шпиля.\n\n0:00 Хук\n0:31 Глава 1 · Миниган\n1:53 Глава 2 · Посадка\n2:42 Глава 3 · Не умеешь — не садись\n5:25 Глава 4 · Труба\n6:03 Глава 5 · День второй: «Я сам»\n8:19 Глава 6 · Огромная высота\n9:44 Глава 7 · Хамви и ПВО\n\nМузыка:\nTrack: Jensation - Joystick [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/jenjoystick\n\nTrack: T-Mass - Ignoring My Heart [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/ignoringmyheart\n\nTrack: NIVIRO - Paranormal [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/paranormal\n\nTrack: Dosi, Aisake - Cruising [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/cruising\n\nTrack: Anikdote - Turn It Up [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/turnitup\n\n#wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs вертолёт",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "вертолёт",
+    "M1lash"
+   ],
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 5.9
+  },
+  {
+   "id": "7rkj5AGS3Y8",
+   "title": "Алиса, выключи свет. АЛИСА. #wardogs #shorts",
+   "published_at": "2026-11-20T18:00:39Z",
+   "publish_at": "2026-11-20T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 40,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 315,
+   "likes": 1,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 180,
+    "avg_view_pct": 107.9,
+    "avg_view_s": 43,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 134
+   },
+   "traffic": {
+    "SHORTS": 307,
+    "SUBSCRIBER": 1,
+    "YT_OTHER_PAGE": 4,
+    "YT_SEARCH": 3
+   },
+   "studio": {
+    "stayed_pct": null,
+    "ctr_pct": null,
+    "impressions": 43.0,
+    "studio_views": 315.0,
+    "studio_avg_pct": 107.9,
+    "ret_3s": 165.0,
+    "ret_mid": 103.0,
+    "ret_end": 67.0
+   },
+   "production": null,
+   "description": "Умный дом против геймера.\n\nTrack: MUPP - X2 [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/muppx2\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs геймплей",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 107.9
+  },
+  {
+   "id": "_FZeP_gpyHg",
+   "title": "Вертушка против пня: 0:1 #wardogs #shorts",
+   "published_at": "2026-11-19T18:00:31Z",
+   "publish_at": "2026-11-19T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 59,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 58,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 37,
+    "avg_view_pct": 46.5,
+    "avg_view_s": 27,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 17
+   },
+   "traffic": {
+    "SHORTS": 55,
+    "YT_OTHER_PAGE": 1,
+    "YT_SEARCH": 2
+   },
+   "studio": {
+    "stayed_pct": 58.7,
+    "ctr_pct": 0.0,
+    "impressions": 12.0,
+    "studio_views": 58.0,
+    "studio_avg_pct": 46.5,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Посадка на 5 баллов. Из 100.\n\nTrack: 1$K1 - GODSLAYER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/godslayer\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs геймплей",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 58.7,
+   "avg_pct": 46.5
+  },
+  {
+   "id": "kGKZgAoiNgk",
+   "title": "Active Matter для новичков — первый рейд с друзьями: дуэль, статуя и выживание",
+   "published_at": "2026-11-19T13:00:35Z",
+   "publish_at": null,
+   "privacy": "public",
+   "duration_s": 899,
+   "kind": "long",
+   "rubric": "Игровые серии",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 1,
+    "avg_view_pct": 0.7,
+    "avg_view_s": 6,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 0
+   },
+   "traffic": {
+    "SHORTS_CONTENT_LINKS": 1
+   },
+   "studio": {
+    "stayed_pct": null,
+    "ctr_pct": 0.0,
+    "impressions": 14.0,
+    "studio_views": 1.0,
+    "studio_avg_pct": 0.7,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 0.7
+  },
+  {
+   "id": "GCqGnZYqyeI",
+   "title": "Give me driver. GIVE ME DRIVER. #wardogs #shorts",
+   "published_at": "2026-11-18T18:00:15Z",
+   "publish_at": "2026-11-18T18:00:00Z",
+   "privacy": "public",
+   "duration_s": 35,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 113,
+   "likes": 1,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 64,
+    "avg_view_pct": 52.9,
+    "avg_view_s": 18,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 21
+   },
+   "traffic": {
+    "SHORTS": 110,
+    "YT_SEARCH": 3
+   },
+   "studio": {
+    "stayed_pct": 55.7,
+    "ctr_pct": 0.0,
+    "impressions": 9.0,
+    "studio_views": 113.0,
+    "studio_avg_pct": 52.9,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Международные переговоры за руль.\n\nTrack: MXRCVRY - AYUDA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/ayuda\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs геймплей",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 55.7,
+   "avg_pct": 52.9
+  },
+  {
+   "id": "A6pjLh4MnBw",
+   "title": "Wardogs с друзьями — смешные моменты: расстрелял друга, угнал Урал и разбил вертолёт о пень",
+   "published_at": "2026-11-18T10:45:22Z",
+   "publish_at": "2026-11-18T15:00:00Z",
+   "privacy": "public",
+   "duration_s": 1379,
+   "kind": "long",
+   "rubric": "Игровые серии",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 2,
+    "avg_view_pct": 36.4,
+    "avg_view_s": 501,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 16
+   },
+   "traffic": {
+    "NO_LINK_OTHER": 1,
+    "SHORTS_CONTENT_LINKS": 1
+   },
+   "studio": {
+    "stayed_pct": null,
+    "ctr_pct": 0.0,
+    "impressions": 11.0,
+    "studio_views": 2.0,
+    "studio_avg_pct": 36.4,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Три с половиной часа Wardogs с пацанами из дискорда, ужатые до 23 минут. Нас выгнали с сервера за слишком высокий уровень, я всадил другу шесть пуль в спину, мы угнали Урал, посадили вертушку на пень, а Алиса так и не выключила свет.\n\n0:00 Хук\n0:28 Глава 1 · Разминка (нас выгнали с сервера)\n1:31 Глава 2 · Отель\n2:44 Глава 3 · Дружественный огонь\n4:00 Глава 4 · Вертушка и пень\n5:46 Глава 5 · Урал\n9:08 Глава 6 · За красных\n15:39 Глава 7 · Завод\n17:48 Глава 8 · База и Алиса\n20:02 Финал · Оборона базы\n\nМузыка:\nTrack: ANIZYZ - THE REDEEMER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/theredeemer\n\nTrack: 1$K1 - GODSLAYER [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/godslayer\n\nTrack: HXDES, DYNAMIS - Kapoeira Phonk [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/kapoeiraphonk\n\nTrack: Grioten, XI$OW - Rally Up! [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/rallyup\n\nTrack: Strybo - Curse [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/curse\n\nTrack: Emin Nilsen - VIDA NOVA [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/vidanova\n\nTrack: THIRST - fellshortofhell [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/fellshortofhell\n\n#wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs геймплей",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "M1lash",
+    "дружественный огонь",
+    "вертолёт",
+    "урал"
+   ],
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 36.4
+  },
+  {
+   "id": "EMrsQE5J1-k",
+   "title": "Шесть хитов в спину. Другу. 💀 #wardogs #shorts",
+   "published_at": "2026-11-18T10:00:28Z",
+   "publish_at": "2026-11-18T10:00:00Z",
+   "privacy": "public",
+   "duration_s": 59,
+   "kind": "short",
+   "rubric": "Игры: Wardogs",
+   "views": 25,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-03"
+    ],
+    "engaged_views": 18,
+    "avg_view_pct": 50.0,
+    "avg_view_s": 29,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 9
+   },
+   "traffic": {
+    "SHORTS": 24,
+    "YT_OTHER_PAGE": 1
+   },
+   "studio": {
+    "stayed_pct": 75.0,
+    "ctr_pct": 0.0,
+    "impressions": 7.0,
+    "studio_views": 25.0,
+    "studio_avg_pct": 50.0,
+    "ret_3s": null,
+    "ret_mid": null,
+    "ret_end": null
+   },
+   "production": null,
+   "description": "Он просто вышел пикнуть…\n\nTrack: Emin Nilsen - BANE [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/bane\n\n#shorts #wardogs #m1lash",
+   "tags": [
+    "wardogs",
+    "wardogs игра",
+    "wardogs геймплей",
+    "тактический шутер",
+    "смешные моменты",
+    "приколы в играх",
+    "с друзьями",
+    "M1lash",
+    "shorts"
+   ],
+   "note": null,
+   "stayed_pct": 75.0,
+   "avg_pct": 50.0
+  }
+ ],
+ "upcoming": [
+  {
+   "id": "SdzHKFVkWh4",
+   "publish_at": "2026-12-04T20:00:00+02:00",
+   "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
+   "playlist": "Мультики M1lash"
+  },
+  {
+   "id": "zWyeANZenW4",
+   "publish_at": "2026-12-05T20:00:00+02:00",
+   "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
+   "playlist": "Мультики M1lash"
+  },
+  {
+   "id": "hMfZGcJgr7o",
+   "publish_at": "2026-12-06T20:00:00+02:00",
+   "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
+   "playlist": "Мультики M1lash"
+  },
+  {
+   "id": "QF2InYD6sig",
+   "publish_at": "2026-12-07T20:00:00+02:00",
+   "title": "Ледник построили вручную 🧊 #shorts",
+   "playlist": "Инженерные парадоксы (создан 04.12)"
+  }
+ ],
+ "analysis_md": "# Аудит канала M1lash · 04.12.2026\n\nИсточники (собрано 04.12, ~17:30 Таллин):\n- YouTube Studio в Chrome: расширенный режим за всё время, кривые удержания, вкладки «Охват» и «Аудитория».\n- YouTube API: `reports/youtube/latest.json`, запуск 47363783291.\n\nСвежие ролики (03.12 и позже) ещё набирают просмотры. Сырые данные — `reports/research/data/2026-12-04_channel_stats.tsv`.\n\n## 1. Канал в цифрах\n\n| Показатель | Значение |\n|---|---|\n| Подписчики | 52 (+13 за 28 дн., темп ≈ 0,4/день) |\n| Просмотры за всё время | 65 640, из них ~53 тыс. — с кино/ИИ-Shorts, убранных 24–26.11; на текущих 27 роликах ≈ 12 тыс. |\n| Просмотры за 28 дней | 23,3 тыс.; заинтересованные — 12,6 тыс. |\n| Продолжили смотреть (все Shorts, 28 дн.) | 55,4 % — почти каждый второй листает сразу |\n| Откуда смотрят | лента Shorts 96,6 %, поиск 2,7 %, остальное < 1 % |\n| Зрители | 93,5 % новые, 6,5 % случайные, **0 % постоянные**; подписчики дают 0,1 % времени просмотра |\n| Кто смотрит | мужчины 80 %, 25–34 лет 46 %, 35–44 лет 23 %; Россия 32 %, Украина 11 %, Казахстан 9 %, Беларусь 6 % |\n| Устройства | телефон 87 % |\n| Взаимодействие | лайки ≈ 1 % от просмотров, репостов 1, комментариев 3 на все текущие ролики |\n| Подписка на 1000 просмотров | ≈ 2 (5 подписок на ~7,4 тыс. просмотров мультиков) |\n| CTR значка | 3,4 % при 19 тыс. показов — для Shorts почти не важен: 97 % просмотров идут из ленты, где значок не показывается |\n| YPP | нужно 1000 подписчиков и 10 млн просмотров Shorts за 90 дней; при текущем темпе (~374 просмотра/день) — недостижимо без кратного роста |\n\n## 2. Ролики (Shorts, время жизни)\n\nКолонки таблицы:\n- **прод.** — продолжили смотреть, а не пролистали;\n- **досм.** — средний процент просмотра;\n- **уд.** — удержание из кривой Studio на 3 секунде, в середине и на последней секунде. Значения больше 100 % означают повторные просмотры: ролик зациклили.\n\n| Ролик | Тип | Длина | Просм. | Прод. | Досм. | Уд. 3 с / середина / конец | Лайки | Подп. |\n|---|---|---|---|---|---|---|---|---|\n| Домофон i2qeBhqMIag | мульт | 25 с | **2367** | 57 % | **91,6 %** | 127 / 86 / 66 | 14 | 1 |\n| Блины gcp9uKUJxcI | мульт | 27 с | 1225 | 58 % | 79,8 % | 122 / 72 / 48 | 20 | 1 |\n| Статуя I6o9cQgfFAA | игра AM | 48 с | 1128 | **68 %** | 53 % | 101 / 56 / **1** | 5 | 0 |\n| Миниган AtrbxGBNn7M | игра WD | 46 с | 1015 | 52 % | 50,6 % | 105 / 53 / **4** | 5 | 0 |\n| Похудеть 5WfFJ3zjuuk | мульт | 23 с | 1002 | 42 % | 70,1 % | 110 / 54 / 42 | 13 | 0 |\n| Пылесос C5wotTRprz0 | мульт (продолжение) | 21 с | 939 | **21 %** | 76,7 % | мало данных | 5 | 1 |\n| Гигахрущ kE5AwcjUIGs | игра AM | 29 с | 501 | 22 % | 38,3 % | 104 / **22** / 6 | 3 | 0 |\n| Алиса 7rkj5AGS3Y8 | игра WD | 40 с | 315 | — | **107,9 %** | 165 / 103 / 67 | 1 | 0 |\n| Урал k9BkSWFMeEI | игра WD | 41 с | 272 | — | 44,9 % | — | 1 | 0 |\n| Реплей G3otK6G2aWk | игра AM | 39 с | 222 | 56 % | 40,5 % | — | 1 | 0 |\n| ещё 11 игровых Shorts | игра | 35–59 с | 25–144 | 35–75 % | 41–79 % | — | 0–2 | 0–1 |\n| 4 длинные серии | игра | 12–23 мин | 1–2 | — | 0,7–36 % | — | 0 | 0 |\n\nГруппы:\n- **Мультики**, n = 4: медиана 1100 просмотров, досмотр 70–92 %.\n- **Игровые Shorts**, n = 17: медиана ~90 просмотров, досмотр 40–53 %, исключения — «Алиса» 108 % и «Тебя я могу» 79 %.\n\nМультики набирают в ~12 раз больше просмотров на ролик.\n\n## 3. Что не так (по степени вреда)\n\n1. **Пролистывают на первой секунде.**\n   - По каналу продолжают смотреть 55 %; в ленте Shorts этот показатель решает, сколько показов получит ролик.\n   - «Пылесос» лента показала ~940 раз, но остались только 21 % — и ролик сразу перестали показывать.\n   - Его первый кадр — экран-интерфейс «КОД ИЗМЕНЁН / Хозяин: ПЫЛЕСОС»: нет героя, нет действия. Без «Домофона» непонятно, что происходит, а зритель из ленты его не видел (новых зрителей 93 %).\n   - «Похудеть» (42 %) открывается героем, который просто сидит на диване: «ТАК...».\n   - «Домофон» (57 %) открывается действием: герой кричит на домофон «ОТКРЫВАЙ!».\n   - Уверенность средняя: тот же вывод, что 01.12 по «Домофону» и «Прописке».\n\n2. **Герой мелкий.**\n   - Во всех мультиках человечек занимает ~1/10 высоты кадра (контакт-лист первых 3 с). На телефоне, а это 87 % просмотров, лица и эмоции не видно.\n   - Всё держится на субтитрах. Самые сильные кадры — это крупные экраны (телефон, домофон).\n\n3. **Игровые Shorts длинные и без финала.**\n   - Длина 40–59 с, к концу удержание падает до 1–6 % («Статуя», «Миниган», «Гигахрущ»): досматривают единицы, повторов нет.\n   - Хук работает: на 3 секунде удержание ~100 %, а у «Статуи» продолжают смотреть 68 % — лучший показатель канала. Теряется середина: у «Гигахруща» 22 % уже к 15 секунде.\n   - Мультики по 21–27 с держат 42–66 % до конца.\n\n4. **Подписок и ядра нет.**\n   - 0 % постоянных зрителей; около 2 подписок на 1000 просмотров.\n   - Каждый ролик — отдельная разовая шутка: не видно, что это серия, нет повода подписаться. Рубрики идут вперемешку: игры, мультики, а теперь ещё и инженерия.\n\n5. **Комментариев и репостов почти нет.**\n   - 3 комментария и 1 репост на все текущие ролики.\n   - Вопросы в конце и закрепы не работают: вопрос звучит абстрактно («А у тебя так было?»), а не как спор с готовыми вариантами ответа.\n\n6. **Длинные игровые серии мертвы.** 1–2 просмотра на серию, CTR значка 0 %. Подтверждает прежний вывод (уверенность высокая).\n\n7. **Просмотры живут ~24–48 часов.** У каждого мультика ~1000 за первые сутки, потом ноль. Без регулярного выпуска график падает: 29.11 было 31 просмотр за день. Правило «1 видео в день» это закрывает.\n\n## 4. Что работает\n\n- **Короткий мультик 21–27 с про бытовую технику, которая издевается над героем.** В 12 раз больше игровых роликов, досмотр 70–92 %, лайков в 2–3 раза больше в процентах. Это основной формат.\n- **Действие и конфликт в первом кадре** («Домофон») плюс абсурдная ситуация, понятная одной строкой.\n- **Поиск.** «Домофон» получил 109 просмотров из поиска — понятное бытовое название ищут.\n- **Повтор и петля.** У «Алисы» досмотр 108 %, а удержание к концу 67 %: короткая реплика плюс узнаваемая фраза, которую пересматривают.\n\n## 5. Что делать (по приоритету)\n\n1. **Первый кадр (0,0–1,0 с) — герой крупно и в конфликте с предметом.** Без экранов-интерфейсов, без «сидит на диване». Фраза-хук до 0,8 с. Экран телефона или домофона — только вторым кадром.\n2. **Герой крупнее: ≥ 1/3 высоты кадра,** лицо и эмоция читаются на телефоне. Общий план — максимум на 1 с для места действия.\n3. **Продолжения делать самостоятельными.** Каждый ролик понятен без предыдущего; связь с прошлой серией — только бонус для своих. Название без «продолжения».\n4. **Длина мультиков 18–27 с,** финал закольцован на первый кадр — для повторов.\n5. **Игровые Shorts (если вернутся): 15–25 с,** один момент, без раскачки, конец сразу после панчлайна.\n6. **Один узнаваемый персонаж и одна рубрика в ленте.** «Мультики M1lash» — основная, «Инженерные парадоксы» — эксперимент. Через 5–7 выпусков сравнить по просмотрам за 48 ч и проценту «продолжили смотреть».\n7. **Вопрос в конце — спор с выбором:** «Ты бы впустил пылесос: да / нет?». В закрепе — то же; отвечать на первые комментарии в первый час.\n8. **Длинные игровые серии не делать,** пока нет ядра. Длинное — только сборник мультиков (план из `tasks/monetization_plan.md`), когда наберётся 10+ мультиков.\n9. **Метрика решения для каждого ролика:** «продолжили смотреть» через 24 ч. ≥ 60 % — формат удачный; < 40 % — разобрать первый кадр.\n\n## 6. Ограничения\n\n- Удержание для «Пылесоса» и роликов 04–07.12 ещё не готово.\n- Кривая снята из графика Studio, точность ±3 п.п.\n- Причины выше — гипотезы на 4 мультиках и 17 игровых роликах. Уверенность средняя там, где совпадают 2–3 случая.\n- Старые кино/ИИ-Shorts в анализ не входят: на канале их больше нет.\n",
+ "analysis_file": "2026-12-04_channel_audit.md",
+ "learnings": {
+  "works": "- [средняя, описательная] Два сильных кино-Shorts получают почти весь возвращённый source-охват из ленты — XANzL3z9wqY: 4386/4520 (97,04%), bpaR4hHC6YU: 2725/2787 (97,78%), traffic 04–31.10, fetched 01.11 08:54 UTC, данные ещё отстают — в следующем утверждённом кино делать завязку понятной без внешнего контекста; это не доказательство причины роста, влияния музыки или превосходства всех киноформатов.\n\n- [низкая] Movie-edit (сцена из фильма/сериала + кинетический текст на лицах + slowed/тёмная музыка) набирает много в чужих каналах — пример Дениса: «Лютер», 25 тыс. лайков, 179 комм. (25.10). Наши: XANzL3z9wqY 6398 и bpaR4hHC6YU 3258 — два крупнейших Shorts канала; следующие 15 кино-Shorts 847–1448 (на 24.11).\n\n- [средняя, описательная] Shorts собирают почти все просмотры за первые ~48 ч: у 16 роликов с обоими замерами медиана доли «48ч / 7д» = 99% (минимум 24%); замеры — счётчики ежедневных снимков, фактический возраст в `views_*_age_h` (`tools/analytics/backfill_ages.py`, 12.11) — судить ролик уже по 48 ч, не ждать недели; «дотянет позже» не закладывать. Это описание кривой, не причина.\n\n- [средняя] S9-D3 (премиальный 3D, контроль) — лучший стиль оригинальных Shorts — 5 роликов, медиана 1014 (индекс 1.13 к медиане окна 895), лайки 2.21 % против 1.25 % у кино-серии; 9Bhnbw5bFeE 1137, bp0jSmKuudA 1020, 2g_sQw71z7s 1014 (итоги 25.11) — для вечерних скетчей брать S9-D3 и бытовой предмет-персонаж с узнаваемой болью.\n- [средняя] Узнаваемость сцены важнее оформления в кино-Shorts — культовые XANzL3z9wqY 6398 и bpaR4hHC6YU 3258 против 12 роликов серии kino S6-D25 с медианой 942 при том же приёме текста — выбирать самые известные сцены с репликой-хуком до 1 с.\n- [низкая] Бытовая боль в названии/завязке тянет и в других стилях — кофемашина S4-D2 1031, «Зеркало, проверь рукой» S1 964 против абстрактных ИИ-тем 108–505; противоречат холодильник QS66i62EgJk 241 и машина-тёща uCqhnwWH6Uc 106 (оба не S9) — формулировать тему через бытовую ситуацию зрителя.\n\n- [средняя] Мультики 2d-video 21–27 с — основной формат: медиана ~1100 просм. против ~90 у игровых Shorts, досмотр 70–92 % (i2qeBhqMIag 2367/91,6 %, gcp9uKUJxcI 1225/79,8 %, 5WfFJ3zjuuk 1002/70,1 %, C5wotTRprz0 939/76,7 %; аудит 04.12) — делать их ежедневно.\n- [средняя] «Продолжили смотреть» решает судьбу ролика в ленте: Домофон 57 % → 2367, Похудеть 42 % → 1002, Пылесос 21 % → 939 почти все за сутки; первый кадр Пылесоса — экран-интерфейс без героя, Похудеть — герой сидит на диване, Домофон — герой кричит на домофон (аудит 04.12) — кадр 0,0–1,0 с: герой крупно в конфликте, без экранов и бездействия; продолжения понятны без предыдущей серии.\n- [низкая] Герой в мультиках занимает ~1/10 высоты кадра, на телефоне (87 % просмотров) эмоций не видно — проверить: герой ≥ 1/3 высоты кадра, сравнить «продолжили смотреть».\n- [средняя] Игровые Shorts 40–59 с теряют почти всех к концу (удержание на последней секунде 1–6 % у I6o9cQgfFAA, AtrbxGBNn7M, kE5AwcjUIGs) при хорошем хуке (≈100 % на 3 с) — если вернутся, 15–25 с и конец сразу после панчлайна.",
+  "fails": "- [средняя] Кинетическая типографика без футажа и тушь/рисованный 2D в оригинальных скетчах не заходят — S6-D25 UTvk61Gos1M 243, CmOu0xXc0UI 264; S1-D25 QS66i62EgJk 241, R0y8D9MZanc 159 (кроме научпопа 6KgLv_omqao 964); часть провала объясняет абстрактная ИИ-тема — для скетчей не использовать S6 без кадров и S1.\n- [низкая] S5-D2 пиксель (tGpma37GZ0w 265) и S7-D25 неон (6wh9nvwtWT0 505, досмотр 35 %) ниже нормы — n = 1, в ротацию не возвращать без новой гипотезы.\n- [средняя] Абстрактные новости ИИ как скетч — шантаж UTvk61Gos1M 243, утечка данных -xjlegO4ZzQ 108, «вполсилы» kyfDKmGDfZo 195, приватность 6wh9nvwtWT0 505, отпуск ИИ R0y8D9MZanc 159 — нужна бытовая проекция на зрителя, иначе брать обычную комедию.\n- [высокая] Досмотр — общая слабость канала: медианы всех групп 47–62 % (ориентир ≥ 60–80 %), длина 28–77 с на просмотры не влияет — резать середину, смена кадра 2–4 с, панчлайн до 30 с.",
+  "hypotheses": "- [низкая] Объяснение перед сильной репликой может ослаблять хук — dwPNCXCcu24 982 views / 39,25% за октябрь; в архивном wolf_wall_street/render.py две поясняющие надписи занимают 0,2–5,2с. Опубликованный файл с этим кодом не сверён, возраст/сюжет отличаются — проверить начало действующей публикации и следующий утверждённый монтаж, не менять опубликованное и не объявлять причинный эффект.\n\n\n- [низкая] Стиль сам по себе почти не меняет досмотр (47–62 % во всех группах) — итоги эксперимента 25.11 в `reports/style_experiment.md`; S2/S3/S8 не вышли и не проверены; S11-D25 (-l_Xunkg4yg, 2.98 по 48 ч) и S4-D2 дотестировать по 2–3 ролика.\n- Понятный конфликт с ИИ в первом кадре удерживает лучше, чем вступление (STRATEGY.md, 25.10)."
+ },
+ "tech_md": "# Как делаются ролики M1lash\n\nВсё производство идёт на ПК Дениса (RTX 4080, 12 ГБ). Платных сервисов нет: модели и программы работают локально, а GitHub Actions только собирают статистику и выкладывают этот сайт.\n\n## Мультики M1lash (Shorts 18–32 с)\n\n**Движок — 2d-video.** Каждый кадр нарисован кодом: JavaScript и Canvas, без готовых картинок. Сцена описана текстом, а движок сам рисует героя, мебель, свет, снег, субтитры и движение камеры.\n\n1. **Идея и сценарий.** Тема — «умная техника мешает человеку в быту». Её проверяют по чужим хитам и прошлым роликам канала. В `story/bible.md` записаны логлайн, герой, место действия и музыка.\n2. **Голос.** Реплики озвучивает голос Дениса: локальная модель **Qwen3-TTS 1.7B**, клон по образцу его голоса (ICL), запуск на видеокарте. Затем **faster-whisper** распознаёт озвучку обратно и проверяет, что слова сказаны верно (ASR PASS).\n3. **Раскадровка.** Файл `story/shots.json` — это кадры по 1,5–3 с. Для каждого заданы реплика, что происходит, локация, звуковые эффекты (`sfx`) и фоновый шум (`amb`). Тайминги берутся из распознанного голоса с точностью до слова.\n4. **Сцены.** В `scenes/*.js` описаны персонажи и предметы: риг человечка (руки, ноги, мимика), экраны с лицом у домофона и холодильника, пылесос и так далее. Герой DEN всегда в красно-оранжевом худи.\n5. **Гибридный стиль** («Добро», «Ледник»). Фоны рисует локальная модель **Stable Diffusion XL** (живописный город, горы), а людей движок дорисовывает кодом с чернильным контуром. Стиль выбрал Денис 01.12.\n6. **Рендер.** Команда `node render.mjs --workers 6` даёт 1080×1920, 24–30 кадров в секунду, 2–7 минут на ролик.\n7. **Звук.** Скрипт `audio/mix.py` сводит голос, музыку (своя процедурная или NCS с атрибуцией) и эффекты из банка. Громкость выводится на −14 LUFS, как в YouTube.\n8. **Проверка.**\n   - `check.py`: полное декодирование файла, размер кадра, громкость, пики.\n   - `look.py`: лист кадров, по которому глазами смотрят субтитры и обрезку.\n   - **earshot**: «уши» для звука — синхрон, громкость, лишние удары.\n9. **Заливка.** Через YouTube Studio в браузере Дениса: название, описание, теги, плейлист, отметка «создано с ИИ», дата публикации. Копия для заливки весит меньше 10 МБ.\n\n## Инженерные парадоксы (Shorts ~40 с)\n\nТо же, что у мультиков: 2d-video, гибридный стиль и голос Дениса, но формат научно-популярный. Это вещь, которая «не должна работать», но работает. Каждый факт проверяется по двум и более источникам. Темы и правила лежат в `shorts/inzh_paradoksy/`, скил — `shorts-autopilot`. Первый выпуск — «Ледяная ступа», выходит 07.12.\n\n## Игры (Wardogs, Active Matter)\n\nЗапись OBS с игр Дениса с друзьями → автоматический поиск громких моментов и реплик (Whisper, OCR ленты убийств) → монтаж на FFmpeg: вертикальный кадр 9:16, субтитры, музыка NCS. **Игровой отдел на паузе с 30.11.**\n\n## Сбор статистики\n\n| Что | Откуда | Как часто |\n|---|---|---|\n| Просмотры, лайки, досмотр, источники трафика, подписки | YouTube Data API и YouTube Analytics API (`youtube-analytics.yml`) | ежедневно в 07:20 UTC |\n| Живые счётчики | `youtube-pulse.yml` | каждый час |\n| «Продолжили смотреть», кривые удержания, CTR, аудитория | YouTube Studio: Claude снимает данные в браузере | при каждом разборе (снимок указан на сайте) |\n| Темп к монетизации | `ypp_progress.py` | ежедневно |\n\nСайт пересобирается сам после каждого сбора статистики (`motion-pages.yml`).\n\n## Где что лежит\n\n- Код и правила: репозиторий `osminoog09-star/Shorts`, свод правил — `AGENTS.md`.\n- Проекты мультиков: `2d-video/projects/<имя>` на ПК, в git их нет.\n- Готовые видео: `C:\\M1lash\\Готово` на ПК. Голос и образцы — только на ПК, в git не попадают.\n- Отчёты: `reports/research/`, уроки — `reports/learnings.md`.\n",
+ "guide_md": "# Словарь: что значат цифры\n\n**Просмотры.** Сколько раз ролик запускали. В Shorts просмотр засчитывается сразу, даже если человек тут же пролистал.\n\n**Продолжили смотреть** (в Studio: «Реакция зрителей»). Доля людей, которые увидели ролик в ленте и не пролистали его в первые секунды. **Главная цифра для Shorts:** от неё зависит, будет ли YouTube показывать ролик дальше.\n- 60 % и выше — хорошо.\n- 40–60 % — средне.\n- ниже 40 % — первый кадр не цепляет.\n\n**Заинтересованные просмотры.** Просмотры, где человек не пролистал ролик сразу. Именно они считаются для монетизации Shorts.\n\n**Средний процент просмотра (досмотр).** Сколько процентов ролика в среднем посмотрели. В Shorts бывает больше 100 %: значит, ролик пересматривают по кругу.\n- 80 % и выше — сильно.\n- 60–80 % — норма.\n- ниже 50 % — слабо: ролик длинный или провисает середина.\n\n**Удержание: 3 с / середина / конец.** Точки кривой удержания из Studio. Видно, где уходят зрители. Если конец около 0 %, до финала почти никто не доходит.\n\n**CTR значка.** Сколько людей нажали на обложку после показа. Для Shorts почти не важен: 97 % просмотров идут из ленты, где обложку не показывают. Важен для длинных роликов.\n\n**Источник трафика.** Лента Shorts, поиск, страница канала и так далее. У нас почти всё приходит из ленты.\n\n**Новые, случайные и постоянные зрители.** Постоянные — это ядро, люди, которые приходят снова. Пока ядра нет: 0 %.\n\n**Монетизация (YPP).** Партнёрская программа YouTube. Для Shorts нужно 1000 подписчиков и 10 млн просмотров Shorts за 90 дней. Для длинных роликов вместо просмотров — 4000 часов просмотра за год.\n\n**Индекс залёта.** Просмотры ролика, делённые на медиану рубрики:\n- 2 и выше — залетел;\n- 0,5 и ниже — провал.\n\n**LUFS.** Громкость звука. YouTube выравнивает всё к −14 LUFS, поэтому мы сводим к этому значению.\n",
+ "rules_md": "# Как сейчас работает канал\n\nСокращённо. Полный свод правил — `AGENTS.md`.\n\n- **1 видео в день, в 20:00 по Таллину.** Решение Дениса от 04.12. Один слот на все рубрики. Если день занят, ролик переходит на следующий свободный день.\n- **Основная рубрика — «Мультики M1lash».** Эксперимент — «Инженерные парадоксы». Игры на паузе с 30.11.\n- **Голос — только Денис** (синтез по его образцу). Женский второй голос — только для отдельной роли, если ролику это нужно.\n- **Claude ведёт канал** (полное управление с 30.11): выбирает темы, делает ролики, заливает и ставит даты. Без прямой команды Дениса не делает: не тратит деньги, не удаляет и не скрывает ролики, не трогает безопасность аккаунта, не покупает просмотры.\n- **Цель — монетизация** через честный рост.\n- **Первая секунда решает.** В первом кадре — крупный герой в конфликте с предметом, первая реплика не позже 0,8 с. Без экранов-интерфейсов и без героя, который просто сидит (аудит 04.12).\n- **Музыка** — только с лицензией и атрибуцией или своя процедурная.\n- **Этот сайт только показывает информацию.** Управления здесь нет: задачи Денис даёт в чате Claude.\n"
+}

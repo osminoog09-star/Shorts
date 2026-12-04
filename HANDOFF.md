@@ -1,3 +1,10 @@
+# 04.12 · Claude · Сайт студии → инфо-хаб (только просмотр)
+
+- `site/studio/` переделан: вкладки Обзор · Ролики · Анализ · Как делаем · Словарь. Управления нет (agents/scheduling/drive_connect и 3D-фон удалены, тесты к ним тоже). Android-виджет живёт: `data.json` по-прежнему собирает `build_studio_site.py`.
+- Данные: `scripts/build_hub.py` → `site/studio/hub.json` (latest.json + ypp.json + снимок Studio `reports/research/data/*_channel_stats.tsv` + receipts + `publishing/hub/production.json` + `publishing/hub/overrides.json` + аудит + learnings). Пересборка — каждый деплой `motion-pages.yml` (после ежедневной аналитики).
+- После каждого нового мультика на ПК: `python tools/hub/collect_production.py` и пуш `publishing/hub/production.json` (проекты 2d-video не в git). Новый снимок Studio — новый `*_channel_stats.tsv` + `*_channel_audit.md`.
+- Проверка: `node scripts/qa/test_hub.cjs` (все страницы рендерятся, нет кнопок управления).
+
 # 04.12 · Claude · Правило: 1 видео в день, 20:00 (решение Дениса)
 
 - Записано в AGENTS §5/§0, studio_settings.slots, best_times max 1. Сетка в Studio: 04.12 «Цена» SdzHKFVkWh4, 05.12 «Гирлянда» zWyeANZenW4, 06.12 «Добро» hMfZGcJgr7o, 07.12 «Ледяная ступа» QF2InYD6sig — все 20:00. Кино-Shorts не выходят с 27.11 (Codex).

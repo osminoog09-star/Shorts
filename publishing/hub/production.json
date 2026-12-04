@@ -1,0 +1,389 @@
+{
+ "QF2InYD6sig": {
+  "project": "ice_stupa",
+  "duration_s": 43.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 15,
+  "avg_shot_s": 2.87,
+  "sets": [],
+  "sfx_cues": 44,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 1.286
+  },
+  "script": [
+   {
+    "t": 0.06,
+    "text": "Ледник своими руками."
+   },
+   {
+    "t": 1.37,
+    "text": "Ладакх, высокогорная пустыня на севере Индии."
+   },
+   {
+    "t": 4.43,
+    "text": "Полям нужна вода весной, а ледники в горах начинают таять только летом."
+   },
+   {
+    "t": 8.62,
+    "text": "Инженер Сонам Вангчук решил построить ледник сам, прямо рядом с деревней."
+   },
+   {
+    "t": 12.97,
+    "text": "Зимой вода сама бежит по трубе с гор, без насоса, только за счёт уклона."
+   },
+   {
+    "t": 17.52,
+    "text": "Внизу труба поднимается вверх, и вода бьёт фонтаном в морозную ночь."
+   },
+   {
+    "t": 21.71,
+    "text": "Брызги замерзают, и слой за слоем растёт ледяной конус, похожий на буддийскую ступу."
+   },
+   {
+    "t": 27.43,
+    "text": "Почему именно конус?"
+   },
+   {
+    "t": 28.77,
+    "text": "У него мало поверхности для солнца."
+   },
+   {
+    "t": 30.67,
+    "text": "Плоский лёд с тем же запасом воды таял бы примерно в пять раз быстрее."
+   },
+   {
+    "t": 35.03,
+    "text": "Поэтому конус тает медленно и отдаёт воду как раз весной, когда полям она нужнее всего."
+   },
+   {
+    "t": 40.11,
+    "text": "Ледник своими руками поливает поля."
+   }
+  ],
+  "logline": "Сценарий: shorts/inzh_paradoksy/ice_stupa/script.txt. Голос Дениса (Qwen3 1.7B ICL), 12 фраз.",
+  "receipt": "inzh_paradoksy_01_ice_stupa.json",
+  "voice": "Denis qwen3-tts-local 1.7B ICL, ASR PASS",
+  "source_note": "2d-video/projects/ice_stupa v5 (final , SHA256 0f61c7e36303872e…, 43 s, -14.3 LUFS, -1.4 dBTP, check.py 0 FAIL; SFX -3..-5 dB vs v4; upload copy 2-pass 1650k 9.3 MB",
+  "hook_rules": null,
+  "thumbnail": "auto (frame)",
+  "playlist": "Инженерные парадоксы (создан 04.12)"
+ },
+ "SdzHKFVkWh4": {
+  "project": "cena",
+  "duration_s": 20.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 11,
+  "avg_shot_s": 1.87,
+  "sets": [
+   "room"
+  ],
+  "sfx_cues": 15,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Почему у меня дороже?!",
+   "scene": "two phones: 1 990 vs 2 990 + hook banner",
+   "end": 2.0
+  },
+  "script": [
+   {
+    "t": 0.3,
+    "text": "Почему у меня дороже?! Это же одни и те же наушники!"
+   },
+   {
+    "t": 5.5,
+    "text": "Я платёжеспособный?! Ну, сейчас."
+   },
+   {
+    "t": 11.8,
+    "text": "Девятьсот девяносто! Беру!"
+   },
+   {
+    "t": 15.3,
+    "text": "А можно я снова буду богатым?"
+   }
+  ],
+  "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
+  "receipt": "mult_cena_20261201.json",
+  "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
+  "source_note": "2d-video/projects/cena (final , 20.6 s, -14.4 LUFS, check.py 0 fail, decode OK",
+  "hook_rules": null,
+  "thumbnail": "custom: «ПРИТВОРИЛСЯ БЕДНЫМ» (2d-video/projects/thumbs, concept B of 3)",
+  "playlist": "Мультики M1lash"
+ },
+ "hMfZGcJgr7o": {
+  "project": "dobro",
+  "duration_s": 31.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.1,
+  "sets": [
+   "city",
+   "street"
+  ],
+  "sfx_cues": 36,
+  "captions": false,
+  "music": true,
+  "first_shot": {
+   "line": "",
+   "scene": "manhole: lid kicked over the hole",
+   "end": 3
+  },
+  "script": [],
+  "logline": "Формат по референсу kIDylTl-toc (162 тыс. при 768 подписчиках): тихие сценки доброты по ~3 с, без речи, плашка сверху, финал-награда. Своё: герой DEN (красное худи, зелёные шапка/перчатки/длинный шарф-инструмент), зимний город, финал-связка с «Домофоном» (домофон сам открывает дверь, спасённый пылесос заезжает следом).",
+  "receipt": "mult_dobro_20261201.json",
+  "voice": "none (music + SFX only), music procedural (2d-video audio/music.py) — no attribution needed",
+  "source_note": "2d-video/projects/dobro (hybrid style: SDXL painted plates + code ink-outlined rig; final , 31.0 s, -14.1 LUFS, check.py 0 fail; upload copy 2200k 8.6 MB",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Мультики M1lash"
+ },
+ "i2qeBhqMIag": {
+  "project": "domofon",
+  "duration_s": 24.3,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 13,
+  "avg_shot_s": 1.87,
+  "sets": [
+   "street"
+  ],
+  "sfx_cues": 30,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Открывай! Это я!",
+   "scene": "wide: blizzard, hero hammers the intercom under the lamp",
+   "end": 1.9
+  },
+  "script": [
+   {
+    "t": 0.41,
+    "text": "Открывай! Это я!"
+   },
+   {
+    "t": 4.22,
+    "text": "Минус двадцать пять! Какая шапка?!"
+   },
+   {
+    "t": 9.61,
+    "text": "Я тут живу! Десять лет!"
+   },
+   {
+    "t": 13.17,
+    "text": "Да вот же они, светофоры!"
+   },
+   {
+    "t": 20.19,
+    "text": "А пылесоса ты пустил?!"
+   }
+  ],
+  "logline": "зимняя ночь, −25. Умный домофон не узнаёт хозяина: «снимите шапку», «улыбнитесь», капча — и в итоге пускает домой робота-пылесоса. Комедия, 24 с, 9:16, голос Дениса.",
+  "why": "формула «умное устройство мешает человеку в быту» — хиты 1,3 млн («умный домофон не пускает мужчину домой», ×530 к подписчикам), 4,2 млн, 291 тыс.; на канале M1lash бытовые предметы-персонажи — лучшие оригинальные скетчи (~1000). Сезон: начало зимы.",
+  "music_plan": "playful 0.45 до пылесоса → tension 0.5 к развязке. Амбиент: wind.",
+  "receipt": "mult_domofon_20261130.json",
+  "voice": "",
+  "source_note": "2d-video/projects/domofon/out/domofon_2d_v1.mp4 (-15.2 LUFS; upload copy re-encoded 2800k <10MB for Chrome",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Мультики M1lash"
+ },
+ "zWyeANZenW4": {
+  "project": "girl",
+  "duration_s": 17.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 9,
+  "avg_shot_s": 1.89,
+  "sets": [
+   "room"
+  ],
+  "sfx_cues": 16,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Почему гирлянда горит только красным?!",
+   "scene": "tree red only + trial ended popup + hook banner",
+   "end": 2.6
+  },
+  "script": [
+   {
+    "t": 0.3,
+    "text": "Почему гирлянда горит только красным?!"
+   },
+   {
+    "t": 4.3,
+    "text": "Платить за мигание?! Ну уж нет."
+   },
+   {
+    "t": 9.0,
+    "text": "Вот! Как у бабушки. Бесплатно!"
+   },
+   {
+    "t": 13.0,
+    "text": "Даже бабушкины?!"
+   }
+  ],
+  "logline": "умная гирлянда после пробного периода горит только красным: цвета — Premium 299 ₽/мес, мигание +99 ₽, на звезде реклама. Герой вешает бабушкины лампочки — тепло, бесплатно. Умная колонка: «Обнаружено устройство без подписки — отключено». «Даже бабушкины?!» Звезда предлагает: «Бабушкины лампочки всего 49 ₽/мес». 17 с, 9:16, голос Дениса. Сезон: декабрь.",
+  "receipt": "mult_girl_20261201.json",
+  "voice": "jobs/voice/girl_main.json, qwen3-tts-local denis, ASR 4/4 PASS",
+  "source_note": "2d-video/projects/girl (final , 17.0 s, -14.9 LUFS, check.py 0 fail, decode OK",
+  "hook_rules": null,
+  "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
+  "playlist": "Мультики M1lash"
+ },
+ "gcp9uKUJxcI": {
+  "project": "proverka",
+  "duration_s": 26.9,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 12,
+  "avg_shot_s": 2.24,
+  "sets": [
+   "kitchen"
+  ],
+  "sfx_cues": 26,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Я просто спросил у нейросети",
+   "scene": "wide kitchen evening, hero on phone",
+   "end": 1.9
+  },
+  "script": [
+   {
+    "t": 0.85,
+    "text": "Я просто спросил у нейросети рецепт блинов."
+   },
+   {
+    "t": 6.65,
+    "text": "В смысле подозрительный?! Я на кухне стою!"
+   },
+   {
+    "t": 13.17,
+    "text": "Ну… я голландец. Саратовский."
+   },
+   {
+    "t": 18.11,
+    "text": "Ладно. Хоть чай попью."
+   },
+   {
+    "t": 23.46,
+    "text": "Да вы издеваетесь!"
+   }
+  ],
+  "logline": "герой просит у нейросети рецепт блинов, а умный холодильник устраивает ему проверку региона: VPN, акцент, анкета, бан. Даже чайник «обновился». Комедия, 27 с, 9:16, голос Дениса.",
+  "music_plan": "playful 0.4 → tension 0.5 с бана. Амбиент roomtone.",
+  "receipt": "mult_proverka_20261130.json",
+  "voice": "",
+  "source_note": "2d-video/projects/proverka/out/proverka_propiski_2d_v1.mp4 (-15.4 LUFS; upload copy re-encoded 2500k <10MB",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Мультики M1lash"
+ },
+ "C5wotTRprz0": {
+  "project": "pylesos",
+  "duration_s": 20.5,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 10,
+  "avg_shot_s": 2.05,
+  "sets": [
+   "street"
+  ],
+  "sfx_cues": 16,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Пылесос сменил код от двери.",
+   "scene": "intercom screen: vacuum face with crown, КОД ИЗМЕНЁН + hook banner",
+   "end": 2.3
+  },
+  "script": [
+   {
+    "t": 0.3,
+    "text": "Пылесос сменил код от двери. Мой пылесос!"
+   },
+   {
+    "t": 5.3,
+    "text": "Двенадцать щёток?! Это мои деньги!"
+   },
+   {
+    "t": 9.1,
+    "text": "Ладно. Пусти меня. Пожалуйста."
+   },
+   {
+    "t": 15.3,
+    "text": "Кота?! Ты пустил кота?!"
+   }
+  ],
+  "logline": "продолжение «Домофона» (лучший ролик канала, 1,5 тыс.). Пылесос, которого домофон пустил домой, захватил квартиру: сменил код двери, пароль Wi-Fi, купил себе 12 щёток с карты героя. Герой на коленях просит пустить — дверь открывается… для кота. 20,5 с, 9:16, голос Дениса.",
+  "music_plan": "playful 0.45 → tension 0.4 с 12.8 (дверь) → playful 0.4 на финале.",
+  "receipt": "mult_pylesos_20261201.json",
+  "voice": "jobs/voice/pylesos_20261201b.json (l1,l3,l4) + pylesos_l2a.json (l2), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/pylesos (final , 20.5 s, -14.8 LUFS, check.py 0 fail, decode OK; upload copy 2800k 7.7 MB",
+  "hook_rules": "frame 0 conflict + banner, first line 0.3 s, silent gaps <=1.6 s, end question banner",
+  "thumbnail": "custom: «НОВЫЙ ХОЗЯИН» (set 01.12)",
+  "playlist": "Мультики M1lash"
+ },
+ "5WfFJ3zjuuk": {
+  "project": "vsluh",
+  "duration_s": 22.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 10,
+  "avg_shot_s": 2.26,
+  "sets": [
+   "room"
+  ],
+  "sfx_cues": 18,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Так… надо бы похудеть.",
+   "scene": "wide: hero on the sofa with chips, whispers",
+   "end": 1.9
+  },
+  "script": [
+   {
+    "t": 0.25,
+    "text": "Так… надо бы похудеть."
+   },
+   {
+    "t": 8.7,
+    "text": "Эй! Я же просто подумал вслух!"
+   },
+   {
+    "t": 13.0,
+    "text": "Ладно. Хочу миллион долларов."
+   },
+   {
+    "t": 18.4,
+    "text": "Ну конечно."
+   }
+  ],
+  "logline": "герой на диване шепчет «надо бы похудеть» — и весь умный дом мгновенно ставит его на диету: реклама салатов, холодильник на замке, колонка зовёт на пробежку, весы приезжают сами. Он пробует загадать «миллион долларов» — все устройства молча гаснут. А потом телефон предлагает кредит. Комедия, 22,6 с, 9:16, голос Дениса.",
+  "music_plan": "playful 0.45 → пауза-тишина на «миллионе» (tension 0.25) → playful 0.5 на кредите. Амбиент roomtone.",
+  "receipt": "mult_vsluh_20261201.json",
+  "voice": "jobs/voice/vsluh_20261130.json, qwen3-tts-local denis, ASR 4/4 PASS",
+  "source_note": "2d-video/projects/vsluh (final , -14.4 LUFS, check.py 12/0 fail; upload copy 2700k 8.3 MB",
+  "hook_rules": null,
+  "thumbnail": "custom: «ЗРЯ СКАЗАЛ ВСЛУХ» (set 01.12)",
+  "playlist": "Мультики M1lash"
+ }
+}
