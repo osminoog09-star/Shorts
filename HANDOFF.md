@@ -1,7 +1,10 @@
 # 01.12 · Claude · «Гирлянда по подписке» → 05.12 20:00
 
 ## 04.12.2026 · Claude · Инженерные парадоксы #1 «Ледяная ступа»
-Готов черновик 43 с: C:\M1lash\Готово\inzh_paradoksy_01_ice_stupa.mp4 (голос Дениса Qwen3 1.7B ICL, ASR PASS; гибрид SDXL-фоны + DEN; процедурная музыка; check.py 0 FAIL, −14,3 LUFS, −1,4 dBTP). Проект 2d-video/projects/ice_stupa, паспорт shorts/inzh_paradoksy/ice_stupa/PUBLISH.md. Не залит.
+Готов черновик 43 с: C:\M1lash\Готово\inzh_paradoksy_01_ice_stupa.mp4 (голос Дениса Qwen3 1.7B ICL, ASR PASS; гибрид SDXL-фоны + DEN; процедурная музыка; check.py 0 FAIL, −14,3 LUFS, −1,4 dBTP). Проект 2d-video/projects/ice_stupa, паспорт shorts/inzh_paradoksy/ice_stupa/PUBLISH.md.
+- v5: SFX тише на 3–5 дБ (pop/blip/hit/ding −5, whoosh/swish −3, ключевые удары оставлены), check.py 0 FAIL.
+- YouTube QF2InYD6sig, новый плейлист «Инженерные парадоксы», 05.12 14:00, категория Образование, отметка ИИ «да» (синтез голоса Дениса). Квитанция publishing/receipts/inzh_paradoksy_01_ice_stupa.json.
+- TODO: закреп «Где бы вы построили такой ледник?» после 05.12 14:00; цифры 48 ч сравнить с мультиками.
 
 - zWyeANZenW4, «Мультики M1lash», 05.12 20:00, своя обложка. Проект `2d-video/projects/girl`. Запас мультиков: 02.12–05.12 закрыт.
 - TODO: закрепы-вопросы после выхода 02–05.12. Следующие по `tasks/mult_ideas.md`: «Робот-курьер», «Поздравление от нейросети» (28–30.12).

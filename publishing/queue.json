@@ -583,6 +583,19 @@
       "review_version": "VACUUM_DIARY_V1",
       "note": "12.11 Денис: «Да, заливай» → PRIVATE YouTube 2g_sQw71z7s, NO DATE. Вечерний скетч 20:00 — дату выбирает Денис. SHA 5a51c097f2a2ed86… (полный — в квитанции). | 12.11 Денис: «Да, 13.11 20:00» → YouTube schedule SUCCESS (run 43280005581).",
       "private_review_url": "https://studio.youtube.com/video/2g_sQw71z7s/edit"
+    },
+    {
+      "id": "inzh_paradoksy_01_ice_stupa",
+      "kind": "short",
+      "author": "Claude",
+      "status": "scheduled",
+      "slot": "2026-12-05T14:00:00+02:00",
+      "style": "hybrid 2d-video",
+      "mp4": null,
+      "publish_md": "shorts/inzh_paradoksy/ice_stupa/PUBLISH.md",
+      "title": "Ледник построили вручную 🧊 #shorts",
+      "youtube_id": "QF2InYD6sig",
+      "note": "04.12 Claude (autonomy full): Инженерные парадоксы #1, плейлист «Инженерные парадоксы», 05.12 14:00. Квитанция publishing/receipts/inzh_paradoksy_01_ice_stupa.json"
     }
   ]
 }
