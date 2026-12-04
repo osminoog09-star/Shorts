@@ -1,0 +1,474 @@
+{
+  "version": "3.0",
+  "notes": "Rotating query bank split by production track: code_remotion_archetypes (100% programmatic Remotion/Manim/Canvas/Three.js motion graphics & What-If Verse/IFOLOGY explainers), aivideo_archetypes (Veo/Kling/Sora/Runway AI video generation), 14 general categories, and exploratory queries.",
+  "code_remotion_archetypes": [
+    {
+      "id": "what_if_kinetic_motion",
+      "label": "What-If Verse / IFOLOGY kinetic motion graphics (Remotion)",
+      "shorts": [
+        "what if animation #shorts",
+        "what happens if #shorts",
+        "what if earth #shorts",
+        "what if explained #shorts"
+      ],
+      "long": [
+        "what if animation explained",
+        "what happens if science explained"
+      ]
+    },
+    {
+      "id": "manim_math_physics",
+      "label": "Math, geometry & physics proofs (Manim / Three.js)",
+      "shorts": [
+        "math visualization #shorts",
+        "math paradox #shorts",
+        "geometry animation #shorts",
+        "physics explained #shorts"
+      ],
+      "long": [
+        "math paradox visualized",
+        "physics visualization manim"
+      ]
+    },
+    {
+      "id": "procedural_audio_physics",
+      "label": "Procedural 2D/3D physics & audio loops (Canvas / Pygame)",
+      "shorts": [
+        "bouncing ball #shorts",
+        "physics simulation #shorts",
+        "marble race #shorts",
+        "flag battle #shorts"
+      ],
+      "long": [
+        "bouncing ball simulation music",
+        "physics simulation coding"
+      ]
+    },
+    {
+      "id": "data_charts_maps_finance",
+      "label": "Data charts, timelines & finance visuals (Remotion / D3)",
+      "shorts": [
+        "map animation #shorts",
+        "size comparison #shorts",
+        "bar chart race #shorts",
+        "data visualization #shorts"
+      ],
+      "long": [
+        "data visualization timeline",
+        "3d size comparison scale"
+      ]
+    },
+    {
+      "id": "mental_models_coding_ui",
+      "label": "Mental models, psychology & coding diagrams (Remotion)",
+      "shorts": [
+        "psychology facts #shorts",
+        "dark psychology #shorts",
+        "coding visualization #shorts",
+        "finance explained #shorts"
+      ],
+      "long": [
+        "psychology effects explained animation",
+        "coding concepts visualized"
+      ]
+    },
+    {
+      "id": "visual_quizzes_timers",
+      "label": "Interactive visual quizzes & brain tests (Canvas / Remotion)",
+      "shorts": [
+        "guess the country #shorts",
+        "eye test #shorts",
+        "brain test #shorts",
+        "quiz challenge #shorts"
+      ],
+      "long": [
+        "geography quiz challenge",
+        "visual brain test quiz"
+      ]
+    }
+  ],
+  "aivideo_archetypes": [
+    {
+      "id": "surreal_gadgets_pet_smart_home",
+      "label": "Surreal AI gadgets, regenerating food & smart pet homes (Veo/Kling/Sora)",
+      "shorts": [
+        "smart home cat #shorts",
+        "ai invention #shorts",
+        "future gadget #shorts",
+        "luxury pet #shorts"
+      ],
+      "long": [
+        "futuristic inventions ai concept",
+        "smart home pet build"
+      ]
+    },
+    {
+      "id": "ai_animal_stories",
+      "label": "AI animated animal & cat cinema stories",
+      "shorts": [
+        "cat story #shorts",
+        "kitten animation #shorts",
+        "dog pov #shorts",
+        "animal story animated #shorts"
+      ],
+      "long": [
+        "animated cat story film",
+        "3d animal story emotional"
+      ]
+    },
+    {
+      "id": "body_medical_3d",
+      "label": "AI/3D body & anatomy storytelling",
+      "shorts": [
+        "inside your body #shorts",
+        "3d anatomy #shorts",
+        "human body animation #shorts"
+      ],
+      "long": [
+        "inside human body 3d animation",
+        "medical 3d animation explained"
+      ]
+    },
+    {
+      "id": "pov_immersion",
+      "label": "POV historical & sci-fi immersion",
+      "shorts": [
+        "pov medieval #shorts",
+        "pov ancient rome #shorts",
+        "day in the life history #shorts"
+      ],
+      "long": [
+        "pov ancient history documentary",
+        "day in the life medieval"
+      ]
+    },
+    {
+      "id": "dark_history_and_creatures",
+      "label": "Dark history, deep ocean & survival AI mini-films",
+      "shorts": [
+        "dark history #shorts",
+        "deep ocean #shorts",
+        "ancient history animation #shorts"
+      ],
+      "long": [
+        "dark history facts animated",
+        "deep ocean mysteries documentary"
+      ]
+    }
+  ],
+  "ai_archetypes": [
+    {
+      "id": "pov_immersion",
+      "label": "POV historical & scenario immersion",
+      "shorts": [
+        "pov you wake up in ancient #shorts",
+        "pov you are a medieval #shorts",
+        "day in the life of a roman #shorts"
+      ],
+      "long": [
+        "pov waking up in ancient rome simulation",
+        "day in the life medieval animation documentary"
+      ]
+    },
+    {
+      "id": "ai_animal_stories",
+      "label": "Animated animal & cat storytelling",
+      "shorts": [
+        "ginger cat story animated #shorts",
+        "tiny cat cooking animated #shorts",
+        "kitten rescued 3d story #shorts"
+      ],
+      "long": [
+        "animated cat story adventure short film",
+        "heartwarming animal animated story 3d"
+      ]
+    },
+    {
+      "id": "body_medical_3d",
+      "label": "3D body & medical explainers",
+      "shorts": [
+        "what happens to your body when #shorts",
+        "inside your body 3d animation #shorts",
+        "this is what happens when you sleep 3d #shorts"
+      ],
+      "long": [
+        "what happens inside your body 3d animation explained",
+        "human body mechanics 3d medical animation"
+      ]
+    },
+    {
+      "id": "dark_weird_history",
+      "label": "Dark & unusual illustrated history",
+      "shorts": [
+        "worst punishments in history animated #shorts",
+        "creepy ancient history facts #shorts",
+        "weirdest historical facts animation #shorts"
+      ],
+      "long": [
+        "dark history facts animated mini documentary",
+        "weirdest moments in ancient history animated"
+      ]
+    },
+    {
+      "id": "survival_evolution",
+      "label": "Simulated evolution & survival",
+      "shorts": [
+        "day 1 to day 100 evolution #shorts",
+        "1000 years evolution simulation #shorts",
+        "would you survive scenario 3d #shorts"
+      ],
+      "long": [
+        "1000 years evolution simulator timelapse",
+        "would you survive extreme scenario 3d animation"
+      ]
+    },
+    {
+      "id": "procedural_audio_physics",
+      "label": "Procedural physics & audio loops",
+      "shorts": [
+        "every bounce becomes a note #shorts",
+        "can your color survive simulation #shorts",
+        "flag battle simulation #shorts",
+        "one note per bounce #shorts"
+      ],
+      "long": [
+        "bouncing ball physics simulation music compilation",
+        "procedural simulation marble race coding"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "ai_animations",
+      "label": "AI animations",
+      "shorts": [
+        "3d character story #shorts",
+        "animated short film fantasy #shorts",
+        "talking animal animated story #shorts"
+      ],
+      "long": [
+        "animated short film sci fi story",
+        "visual animated story fantasy universe"
+      ]
+    },
+    {
+      "id": "3d_simulations",
+      "label": "3D simulations",
+      "shorts": [
+        "3d anatomy animation how it works #shorts",
+        "3d medical animation explained #shorts",
+        "3d engineering animation mechanism #shorts"
+      ],
+      "long": [
+        "3d animation how it works engineering",
+        "3d simulation inside machine explained"
+      ]
+    },
+    {
+      "id": "roblox_minecraft",
+      "label": "Roblox and Minecraft",
+      "shorts": [
+        "roblox obby animation #shorts",
+        "minecraft physics simulation #shorts",
+        "minecraft evolution timelapse #shorts"
+      ],
+      "long": [
+        "minecraft 100 players simulation experiment",
+        "roblox animation movie story"
+      ]
+    },
+    {
+      "id": "procedural_animations",
+      "label": "Procedural animations",
+      "shorts": [
+        "bouncing ball simulation music #shorts",
+        "procedural animation coding #shorts",
+        "particle simulation satisfying #shorts"
+      ],
+      "long": [
+        "procedural animation simulation coding experiment",
+        "cellular automata evolution simulation"
+      ]
+    },
+    {
+      "id": "physics_simulations",
+      "label": "Physics simulations",
+      "shorts": [
+        "physics simulation marbles #shorts",
+        "fluid simulation blender #shorts",
+        "gravity simulation planets #shorts"
+      ],
+      "long": [
+        "physics simulation crash destruction test",
+        "solar system gravity simulation experiment"
+      ]
+    },
+    {
+      "id": "animated_education",
+      "label": "Animated education",
+      "shorts": [
+        "what happens if science animation #shorts",
+        "visual math geometry explained #shorts",
+        "how human body works animation #shorts"
+      ],
+      "long": [
+        "science explained simple animation",
+        "visual math paradox explained"
+      ]
+    },
+    {
+      "id": "historical_storytelling",
+      "label": "Historical storytelling",
+      "shorts": [
+        "ancient history story animation #shorts",
+        "day in the life medieval history #shorts",
+        "untold history facts map #shorts"
+      ],
+      "long": [
+        "ancient history animated documentary",
+        "what life was really like in history"
+      ]
+    },
+    {
+      "id": "animal_stories",
+      "label": "Animal stories",
+      "shorts": [
+        "animal rescue animated story #shorts",
+        "cat story animation emotional #shorts",
+        "wildlife facts survival #shorts"
+      ],
+      "long": [
+        "amazing animal survival documentary facts",
+        "animated cat adventure story"
+      ]
+    },
+    {
+      "id": "data_visualizations",
+      "label": "Data visualizations",
+      "shorts": [
+        "bar chart race timeline #shorts",
+        "map animation country stats #shorts",
+        "population timeline visualization #shorts"
+      ],
+      "long": [
+        "data visualization timeline history countries",
+        "world map animation statistics evolution"
+      ]
+    },
+    {
+      "id": "automated_comparisons",
+      "label": "Automated comparisons",
+      "shorts": [
+        "size comparison 3d universe #shorts",
+        "speed comparison vehicles 3d #shorts",
+        "power level comparison timeline #shorts"
+      ],
+      "long": [
+        "3d size comparison scale animation",
+        "evolution comparison timeline 1900 to 2026"
+      ]
+    },
+    {
+      "id": "faceless_documentaries",
+      "label": "Faceless documentaries",
+      "shorts": [
+        "deep ocean mystery facts #shorts",
+        "space discovery terrifying facts #shorts",
+        "forgotten invention story #shorts"
+      ],
+      "long": [
+        "mini documentary mystery explained",
+        "deep sea creatures documentary facts"
+      ]
+    },
+    {
+      "id": "satisfying_content",
+      "label": "Satisfying content",
+      "shorts": [
+        "oddly satisfying 3d loop #shorts",
+        "domino chain reaction simulation #shorts",
+        "hydraulic press vs experiment #shorts"
+      ],
+      "long": [
+        "satisfying 3d animation loop compilation",
+        "marble run race tournament simulation"
+      ]
+    },
+    {
+      "id": "unusual_visual_formats",
+      "label": "Unusual visual formats",
+      "shorts": [
+        "optical illusion brain test #shorts",
+        "spot the difference visual puzzle #shorts",
+        "x ray view inside object #shorts"
+      ],
+      "long": [
+        "visual brain teaser quiz challenge",
+        "impossible geometry optical illusion explained"
+      ]
+    },
+    {
+      "id": "emerging_formats",
+      "label": "Emerging content formats",
+      "shorts": [
+        "ai vs human simulation challenge #shorts",
+        "evolution simulator day 1 to 100 #shorts",
+        "would you survive scenario animation #shorts"
+      ],
+      "long": [
+        "ecosystem evolution simulator 1000 years",
+        "survival scenario simulation explained"
+      ]
+    }
+  ],
+  "exploratory": [
+    {
+      "id": "visual_curiosity",
+      "shorts": [
+        "why does this happen #shorts",
+        "secret detail you missed #shorts",
+        "nobody talks about this fact #shorts"
+      ],
+      "long": [
+        "weird phenomenon explained simply",
+        "the hidden mechanics behind everyday objects"
+      ]
+    },
+    {
+      "id": "story_and_scenarios",
+      "shorts": [
+        "what would happen if #shorts",
+        "true survival story #shorts",
+        "creepy true story animated #shorts"
+      ],
+      "long": [
+        "what would happen if earth scenario",
+        "true survival story animated breakdown"
+      ]
+    },
+    {
+      "id": "interactive_and_quizzes",
+      "shorts": [
+        "geography quiz guess the country #shorts",
+        "test your hearing frequency #shorts",
+        "only 1 percent can solve #shorts"
+      ],
+      "long": [
+        "general knowledge visual quiz challenge",
+        "guess the country by clues game"
+      ]
+    },
+    {
+      "id": "micro_experiments",
+      "shorts": [
+        "under microscope zoomed in #shorts",
+        "timelapse 30 days experiment #shorts",
+        "before and after restoration #shorts"
+      ],
+      "long": [
+        "30 day timelapse experiment growth",
+        "things under electron microscope explained"
+      ]
+    }
+  ]
+}

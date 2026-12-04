@@ -1,0 +1,64 @@
+name: Niche hunter
+# YouTube Niche Hunter (skills/ext/youtube-niche, MIT, KrArsen) на OAuth канала — без отдельного API-ключа.
+# Результаты JSON → reports/research/niche/<дата>_<режим>.json. Еженедельно пн + вручную.
+on:
+  schedule:
+    - cron: '15 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      args:
+        description: 'Аргументы discover.py, через ; несколько запусков (пример: code --language ru; analyze @handle)'
+        required: false
+        default: 'code --format shorts --language ru --max-subs 100000 --published-days 30 --depth quick --results 10; remotion --format shorts --max-subs 100000 --published-days 30 --depth quick --results 10; shorts --topic мультик --language ru --max-subs 100000 --published-days 30 --depth quick --results 10'
+permissions:
+  contents: write
+concurrency:
+  group: niche-hunter
+  cancel-in-progress: false
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Mint OAuth access token
+        env:
+          CID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          CSEC: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          RT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RU }}
+        run: |
+          tok=$(curl -s https://oauth2.googleapis.com/token \
+            --data-urlencode "client_id=$CID" --data-urlencode "client_secret=$CSEC" \
+            --data-urlencode "refresh_token=$RT" --data-urlencode "grant_type=refresh_token" \
+            | python -c 'import sys,json;print(json.load(sys.stdin).get("access_token",""))')
+          test -n "$tok" || { echo "no access token"; exit 1; }
+          echo "::add-mask::$tok"
+          echo "YOUTUBE_OAUTH_TOKEN=$tok" >> "$GITHUB_ENV"
+      - name: Run discover.py
+        env:
+          ARGS: ${{ github.event.inputs.args || 'code --format shorts --language ru --max-subs 100000 --published-days 30 --depth quick --results 10; remotion --format shorts --max-subs 100000 --published-days 30 --depth quick --results 10; shorts --topic мультик --language ru --max-subs 100000 --published-days 30 --depth quick --results 10' }}
+        run: |
+          mkdir -p reports/research/niche
+          d=$(date -u +%Y-%m-%d)
+          i=0
+          IFS=';' read -ra RUNS <<< "$ARGS"
+          for r in "${RUNS[@]}"; do
+            r=$(echo "$r" | sed 's/^ *//;s/ *$//'); [ -z "$r" ] && continue
+            i=$((i+1)); mode=$(echo "$r" | awk '{print $1}' | tr -cd 'a-z0-9_-')
+            out="reports/research/niche/${d}_${i}_${mode}.json"
+            echo "== $r"
+            # shellcheck disable=SC2086
+            python skills/ext/youtube-niche/scripts/discover.py $r > "$out" 2> "$out.log" || echo "run $i failed (see log)"
+            head -c 600 "$out"; echo; tail -5 "$out.log"
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/research/niche
+          git diff --cached --quiet && exit 0
+          git commit -m "niche-hunter: results $(date -u +%F) [skip ci]"
+          git pull --rebase -q && git push

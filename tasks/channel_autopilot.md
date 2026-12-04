@@ -21,8 +21,9 @@ Claude ведёт канал сам, каждый день, без вопрос�
    - мультики — гибрид (SDXL-фоны + герой кодом), конвейер `2d-video` (скилы make-2d-video, m1lash-studio); голос Дениса; `check.py` 0 fail + просмотр `look.py`;
    - заливка в Studio: название `… 💀 #shorts`, описание + вопрос + 7 хештегов, плейлист рубрики, «не для детей», категория Юмор (научпоп — Образование), своя обложка, дата — ближайший свободный день 20:00. Файл ≤ 10 МБ (пережать `-crf 22 -maxrate 3600k`), копию положить в `2d-video/projects/<slug>/out/` — Chrome грузит только из папки сессии;
    - квитанция `publishing/receipts/<id>.json`, строка в `reports/videos.csv`, `python tools/hub/collect_production.py`.
-5. **Улучшение:** в каждом новом ролике проверять одну гипотезу из `reports/learnings.md → Гипотезы` (одно изменение за раз), записать в `reports/prompt_lab.md`, что проверяем.
-6. `python scripts/build_hub.py && node scripts/qa/test_hub.cjs`, запись сверху `HANDOFF.md`, урок в `skills/m1lash-studio/SKILL.md → Новые` если был, `git push`.
+5. **Ниши и идеи (по понедельникам):** прочитать свежие `reports/research/niche/*.json` (workflow `niche-hunter.yml`, скил `youtube-niche`; разбор канала — `gh workflow run niche-hunter.yml -f args="analyze @handle"`). Форматы, которые делаются кодом и растут у молодых каналов, — в `tasks/mult_ideas.md` с пометкой источника; сюжеты и картинку не копировать.
+6. **Улучшение:** в каждом новом ролике проверять одну гипотезу из `reports/learnings.md → Гипотезы` (одно изменение за раз), записать в `reports/prompt_lab.md`, что проверяем.
+7. `python scripts/build_hub.py && node scripts/qa/test_hub.cjs`, запись сверху `HANDOFF.md`, урок в `skills/m1lash-studio/SKILL.md → Новые` если был, `git push`.
 
 ## Вечерний цикл (20:30)
 1. Сегодняшний ролик стал открытым? Если нет — выяснить и исправить (дата/часовой пояс), не перезаливая без причины.
