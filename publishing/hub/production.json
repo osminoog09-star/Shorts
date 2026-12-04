@@ -74,7 +74,7 @@
   "thumbnail": "auto (frame)",
   "playlist": "Инженерные парадоксы (создан 04.12)"
  },
- "SdzHKFVkWh4": {
+ "4dxHfcyz5_U": {
   "project": "cena",
   "duration_s": 20.6,
   "fps": 24,
@@ -114,9 +114,9 @@
   "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
   "receipt": "mult_cena_20261201.json",
   "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
-  "source_note": "2d-video/projects/cena (final , 20.6 s, -14.4 LUFS, check.py 0 fail, decode OK",
+  "source_note": "2d-video/projects/cena v2 (04.12: new s001 = big angry hero face + both price tags from frame 0; s002 camera closer). Final , 20.6 s, audio unchanged from v1, check.py 0 fail",
   "hook_rules": null,
-  "thumbnail": "custom: «ПРИТВОРИЛСЯ БЕДНЫМ» (2d-video/projects/thumbs, concept B of 3)",
+  "thumbnail": "custom thumb_cena.jpg (same as v1)",
   "playlist": "Мультики M1lash"
  },
  "hMfZGcJgr7o": {

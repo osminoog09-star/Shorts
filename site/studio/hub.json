@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:41:18.858056+00:00",
+ "generated_at": "2026-12-04T15:50:17.882143+00:00",
  "api_fetched_at": "2026-12-04T15:21:01.650707+00:00",
  "studio_snapshot": "2026-12-04",
  "channel": {
@@ -550,11 +550,11 @@
    "id": "SdzHKFVkWh4",
    "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
    "published_at": "2026-12-01T10:08:54Z",
-   "publish_at": "2026-12-04T20:00:00+02:00",
+   "publish_at": null,
    "privacy": "private",
    "duration_s": 21,
    "kind": "short",
-   "rubric": "Мультики M1lash",
+   "rubric": "Другое",
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -572,54 +572,10 @@
    },
    "traffic": {},
    "studio": null,
-   "production": {
-    "project": "cena",
-    "duration_s": 20.6,
-    "fps": 24,
-    "aspect": "9:16",
-    "style": "2D-код (dusk)",
-    "shots": 11,
-    "avg_shot_s": 1.87,
-    "sets": [
-     "room"
-    ],
-    "sfx_cues": 15,
-    "captions": true,
-    "music": true,
-    "first_shot": {
-     "line": "Почему у меня дороже?!",
-     "scene": "two phones: 1 990 vs 2 990 + hook banner",
-     "end": 2.0
-    },
-    "script": [
-     {
-      "t": 0.3,
-      "text": "Почему у меня дороже?! Это же одни и те же наушники!"
-     },
-     {
-      "t": 5.5,
-      "text": "Я платёжеспособный?! Ну, сейчас."
-     },
-     {
-      "t": 11.8,
-      "text": "Девятьсот девяносто! Беру!"
-     },
-     {
-      "t": 15.3,
-      "text": "А можно я снова буду богатым?"
-     }
-    ],
-    "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
-    "receipt": "mult_cena_20261201.json",
-    "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
-    "source_note": "2d-video/projects/cena (final , 20.6 s, -14.4 LUFS, check.py 0 fail, decode OK",
-    "hook_rules": null,
-    "thumbnail": "custom: «ПРИТВОРИЛСЯ БЕДНЫМ» (2d-video/projects/thumbs, concept B of 3)",
-    "playlist": "Мультики M1lash"
-   },
+   "production": null,
    "description": null,
    "tags": null,
-   "note": "Первые 2 с — карточки цен без героя, как у «Пылесоса». Проверить «продолжили смотреть» через сутки.",
+   "note": null,
    "stayed_pct": null,
    "avg_pct": null
   },
@@ -2051,9 +2007,9 @@
  ],
  "upcoming": [
   {
-   "id": "SdzHKFVkWh4",
+   "id": "4dxHfcyz5_U",
    "publish_at": "2026-12-04T20:00:00+02:00",
-   "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
+   "title": null,
    "playlist": "Мультики M1lash"
   },
   {
