@@ -3,11 +3,13 @@
  "url": "https://youtube.com/shorts/hMfZGcJgr7o",
  "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
  "status": "scheduled",
- "publish_at": "2026-12-06T20:00:00+02:00",
+ "publish_at": "2026-12-06T10:00:00+02:00",
  "playlist": "Мультики M1lash",
  "source": "2d-video/projects/dobro (hybrid style: SDXL painted plates + code ink-outlined rig; final C:/M1lash/Готово/2026-11-30_2d/dobro_2d_v3_hybrid.mp4, 31.0 s, -14.1 LUFS, check.py 0 fail; upload copy 2200k 8.6 MB)",
  "reference": "kIDylTl-toc (structure only, reports/research/references/kIDylTl-toc/reference_audit.md)",
  "voice": "none (music + SFX only), music procedural (2d-video audio/music.py) — no attribution needed",
  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), owner «Да, ставь» 01.12; 04.12 was taken by «Цена для тебя», so next free slot 05.12",
- "made_for_kids": false
+ "made_for_kids": false,
+ "publish_at_prev": "2026-12-06T20:00:00+02:00",
+ "rescheduled": "04.12: перенос на лучшее время дня по тепловой карте Studio (решение Дениса 04.12)"
 }

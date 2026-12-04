@@ -1,0 +1,8 @@
+{
+  "job_id": "pravda_fix",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l2", "text": "Смотри, я сварил борщ. Попробуй!", "rate": 1.0, "asr_text_aliases": ["Смотри, я сварил борщ. Попробуй.", "Смотри, я сварил борщ, попробуй!"]}
+  ]
+}

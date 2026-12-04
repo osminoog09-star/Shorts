@@ -1,0 +1,18 @@
+{
+ "youtube_id": "O0b2N1XgsIM",
+ "url": "https://youtube.com/shorts/O0b2N1XgsIM",
+ "title": "Колонка разучилась врать. Зря 💀 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-08T13:00:00+02:00",
+ "playlist": "Мультики M1lash",
+ "category": "Юмор",
+ "made_for_kids": false,
+ "thumbnail": "custom thumb_pravda.jpg (кадр 9.6 с, штамп 4/10)",
+ "source": "2d-video/projects/pravda (гибрид: SDXL-фоны hallway/kitchen/evening + герой кодом), 25 с, check.py 0 fail, -15.4 LUFS; финал C:/M1lash/Готово/2026-12-04_2d/Честная_колонка.mp4",
+ "voice": "jobs/voice/pravda_main.json + pravda_fix.json (l2), qwen3-tts-local denis, ASR PASS",
+ "script": "реплики переписаны по скилу humanizer (разговорная речь, без канцелярита)",
+ "hashtags": "11: #shorts #мультик #жиза #юмор #анимация #ии #нейросеть #умныйдом #колонка #приколы #m1lash (reports/research/2026-12-04_hashtags.md)",
+ "tags": "честная колонка, умная колонка, алиса, нейросеть, мультик, анимация, юмор, жиза, борщ, m1lash",
+ "hypothesis": "формат «А что если…» из поиска ниш 04.12 + время за час до пика аудитории (13:00 вт) вместо 20:00",
+ "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), full channel control per owner 30.11"
+}

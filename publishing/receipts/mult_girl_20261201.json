@@ -3,11 +3,13 @@
  "url": "https://youtube.com/shorts/zWyeANZenW4",
  "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
  "status": "scheduled",
- "publish_at": "2026-12-05T20:00:00+02:00",
+ "publish_at": "2026-12-05T10:00:00+02:00",
  "playlist": "Мультики M1lash",
  "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
  "source": "2d-video/projects/girl (final C:/M1lash/Готово/2026-12-01_2d/Гирлянда_по_подписке.mp4, 17.0 s, -14.9 LUFS, check.py 0 fail, decode OK)",
  "voice": "jobs/voice/girl_main.json, qwen3-tts-local denis, ASR 4/4 PASS",
  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), full channel control per owner 30.11",
- "made_for_kids": false
+ "made_for_kids": false,
+ "publish_at_prev": "2026-12-05T20:00:00+02:00",
+ "rescheduled": "04.12: перенос на лучшее время дня по тепловой карте Studio (решение Дениса 04.12)"
 }

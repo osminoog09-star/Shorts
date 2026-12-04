@@ -244,6 +244,53 @@
   "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
   "playlist": "Мультики M1lash"
  },
+ "O0b2N1XgsIM": {
+  "project": "pravda",
+  "duration_s": 25.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.5,
+  "sets": [],
+  "sfx_cues": 22,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.0
+  },
+  "script": [
+   {
+    "t": 0.18,
+    "text": "Колонка, я нормально выгляжу?"
+   },
+   {
+    "t": 5.13,
+    "text": "Смотри, я сварил борщ. Попробуй!"
+   },
+   {
+    "t": 10.83,
+    "text": "Всё, с понедельника хожу в зал."
+   },
+   {
+    "t": 15.73,
+    "text": "Да соври ты хоть раз!"
+   },
+   {
+    "t": 19.73,
+    "text": "Ну вот. А я молодец?"
+   }
+  ],
+  "logline": "Логлайн: умная колонка DEN вдруг начала отвечать только правду — про внешность, борщ и «зал с понедельника».",
+  "receipt": "mult_pravda_20261204.json",
+  "voice": "jobs/voice/pravda_main.json + pravda_fix.json (l2), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/pravda (гибрид: SDXL-фоны hallway/kitchen/evening + герой кодом), 25 с, check.py 0 fail, -15.4 LUFS; финал",
+  "hook_rules": null,
+  "thumbnail": "custom thumb_pravda.jpg (кадр 9.6 с, штамп 4/10)",
+  "playlist": "Мультики M1lash"
+ },
  "gcp9uKUJxcI": {
   "project": "proverka",
   "duration_s": 26.9,

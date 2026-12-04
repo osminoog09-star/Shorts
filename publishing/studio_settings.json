@@ -5,9 +5,18 @@
   "auto_schedule": true,
   "buffer_days": 7,
   "slots": {
-    "daily": "20:00",
     "videos_per_day": 1,
-    "sketch": "20:00"
+    "rule": "лучшее время дня: за 1 ч до начала пика «большинство» тепловой карты Studio",
+    "by_weekday": {
+      "mon": "14:00",
+      "tue": "13:00",
+      "wed": "12:00",
+      "thu": "14:00",
+      "fri": "14:00",
+      "sat": "10:00",
+      "sun": "10:00"
+    },
+    "fallback": "20:00"
   },
   "director_cycles": [
     "08:30",
@@ -17,8 +26,8 @@
   "claude_daily_cap": 4,
   "local_model": "auto",
   "auto_replies": true,
-  "updated": "2026-12-04T15:40:00+02:00",
-  "updated_by": "Claude по решению Дениса 04.12 (1 видео в день, 20:00)",
+  "updated": "2026-12-04T19:30:00+02:00",
+  "updated_by": "Claude по решению Дениса 04.12 («поставь на самое лучшее… и в правилах укажи это»)",
   "gaming": {
     "enabled": false,
     "folder": "C:\\M1lash\\Игры",

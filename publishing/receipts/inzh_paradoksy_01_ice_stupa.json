@@ -3,7 +3,7 @@
  "url": "https://youtube.com/shorts/QF2InYD6sig",
  "title": "Ледник построили вручную 🧊 #shorts",
  "status": "scheduled",
- "publish_at": "2026-12-07T20:00:00+02:00",
+ "publish_at": "2026-12-07T14:00:00+02:00",
  "playlist": "Инженерные парадоксы (создан 04.12)",
  "source": "2d-video/projects/ice_stupa v5 (final C:/M1lash/Готово/inzh_paradoksy_01_ice_stupa.mp4, SHA256 0f61c7e36303872e…, 43 s, -14.3 LUFS, -1.4 dBTP, check.py 0 FAIL; SFX -3..-5 dB vs v4; upload copy 2-pass 1650k 9.3 MB)",
  "voice": "Denis qwen3-tts-local 1.7B ICL, ASR PASS",
@@ -12,5 +12,7 @@
  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), full channel control per owner 30.11",
  "made_for_kids": false,
  "thumbnail": "auto (frame)",
- "todo": "pin comment «Где бы вы построили такой ледник?» after 07.12 20:00"
+ "todo": "pin comment «Где бы вы построили такой ледник?» after 07.12 20:00",
+ "publish_at_prev": "2026-12-07T20:00:00+02:00",
+ "rescheduled": "04.12: перенос на лучшее время дня по тепловой карте Studio (решение Дениса 04.12)"
 }
