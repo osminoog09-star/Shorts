@@ -1,0 +1,18 @@
+{
+ "youtube_id": "_Jbl72Z8hec",
+ "url": "https://youtube.com/shorts/_Jbl72Z8hec",
+ "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-09T12:00:00+02:00",
+ "playlist": "Мультики M1lash",
+ "category": "Юмор",
+ "made_for_kids": false,
+ "ai_disclosure": "Да, ИИ использовался (фоны и клип Google Flow); в описании указано",
+ "thumbnail": "custom thumb_k_18.1.jpg (Колобок в шоке, «С твоей смертью?!»)",
+ "source": "2d-video/projects/kolobok (Flow-фоны market/stall/castle + клип иглы Omni 1.2 Flash, герои кодом), 22.7 с, check.py 0 fail, -14.6 LUFS; финал C:/M1lash/Готово/2026-12-05_2d/Кощей_и_Колобок_ПРОБА.mp4",
+ "voice": "jobs/voice/kolobok_main.json + kolobok_fix.json (k7) + kolobok_fix2.json (k4), qwen3-tts-local denis; роли — rubberband pitch (Колобок 1.22, Кощей 0.88 + эхо)",
+ "hashtags": "12: #shorts #мультик #сказка #юмор #жиза #анимация #приколы #джинсы #кощей #колобок #факты #m1lash",
+ "tags": "джинсы, карман на джинсах, кощей, колобок, мультик, сказка, факты, юмор, анимация, m1lash",
+ "hypothesis": "формат «говорящие сказочные герои» (гайд arkentikov) + факт «звучит как миф, но правда»: удержание и досмотр против мультиков про умный дом",
+ "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), owner «Выпускай» 05.12"
+}
