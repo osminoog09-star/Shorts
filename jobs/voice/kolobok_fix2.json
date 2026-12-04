@@ -1,0 +1,8 @@
+{
+  "job_id": "kolobok_fix2",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "k4", "text": "Ему больше ста пятидесяти лет. Тогда часы на руке не носили.", "rate": 0.95, "asr_text_aliases": ["Ему больше 150 лет. Тогда часы на руке не носили."]}
+  ]
+}

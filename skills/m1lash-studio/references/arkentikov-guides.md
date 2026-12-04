@@ -8,7 +8,7 @@
 | `motion-guide.pdf` (моушн в Claude Code) | **Берём правила** (ниже). |
 | `3d-shorts-instruction.pdf` (3D-шортсы, основа MIT `mromidev/claude-animated-shorts`) | **Берём формулу сценария и цифры стиля**. Платную озвучку Lumean — нет. |
 | `Gaid_govoryashchie_multiki.pdf` (говорящие сказочные герои в Gemini Omni) | **Берём формат и приёмы**. Делаем своим гибридом (SDXL-фон + герой кодом + голос Дениса), без Flow/Omni. Идея #8 в `tasks/mult_ideas.md`. |
-| `SKILL.md` flow-video (Google Flow MCP + Veo) | **Не ставим.** Сторонний MCP входит в Google-аккаунт Дениса и сам жмёт кнопки, Veo — ИИ-видео (нужна пометка о синтетическом контенте). Решение Дениса, если захочет. Текст — `C:\M1lash\Работа\arkentikov_files\flow_skill\SKILL.md`. |
+| `SKILL.md` flow-video (Google Flow MCP + Veo/Omni) | **Поставлен по решению Дениса 05.12** («используй всё, даже флов»): `C:\M1lash\tools\flow-mcp` (код проверен: только localhost, Google Flow, Hugging Face, Gemini), вход в Google делает Денис в отдельном профиле Chrome. Только бесплатные 50 кредитов в день (картинки 0, клип Omni 1.2 Flash 5 с 720p ≈ 15), подписку не покупать. Ролики с клипами Flow — пометка «изменённый/синтетический контент» при заливке. Текст навыка — `C:\M1lash\Работа\arkentikov_files\flow_skill\SKILL.md`. |
 | `Ranking Short Montage Pack.zip` (27 МБ, звуки и оверлеи) | **Не используем.** Мемные звуки из TikTok и YouTube, куски коммерческой музыки, без лицензий — запрещено AGENTS §11. Не распаковывать в репозиторий. |
 
 ## Формула сценария коротких «почему так» (из 3d-shorts, для «Инженерных парадоксов» и мультиков-объяснялок)

@@ -1,0 +1,8 @@
+{
+  "job_id": "kolobok_fix",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "k7", "text": "С твоей смертью?!", "rate": 1.1, "asr_text_aliases": ["С твоей смертью?", "С твоей смертью."]}
+  ]
+}
