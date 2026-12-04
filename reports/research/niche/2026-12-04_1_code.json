@@ -1,0 +1,281 @@
+{
+  "status": "ok",
+  "collected_at": "2026-12-04T16:56:00.478691Z",
+  "untrusted_external_data": true,
+  "search_config": {
+    "mode": "discover",
+    "production_track": "code",
+    "ai_focus": false,
+    "topic": null,
+    "channel_target": null,
+    "format": "shorts",
+    "exclude_clips_vlogs": true,
+    "subscribers": {
+      "min": null,
+      "max": 100000,
+      "allow_hidden": false
+    },
+    "views": {
+      "min": 100000,
+      "max": null
+    },
+    "published_window": {
+      "within_days": 30,
+      "after": null,
+      "before": null
+    },
+    "channel_age": {
+      "max_days": null,
+      "created_after": null,
+      "created_before": null
+    },
+    "channel_videos": {
+      "min": null,
+      "max": null
+    },
+    "breakout_thresholds": {
+      "min_views_to_subs_ratio": null,
+      "min_avg_views_per_day": null,
+      "min_successful_recent_uploads": null,
+      "min_median_recent_views": null
+    },
+    "content_language": "ru",
+    "qualitative_filters": {
+      "production_method": "code",
+      "automation_potential": "any",
+      "production_complexity": "any",
+      "topic_refinement": null
+    },
+    "budget": {
+      "depth": "quick",
+      "max_search_requests": 5,
+      "max_results": 10
+    }
+  },
+  "queries_executed": [
+    "what if animation #shorts",
+    "math visualization #shorts",
+    "bouncing ball #shorts",
+    "map animation #shorts",
+    "psychology facts #shorts"
+  ],
+  "stats": {
+    "discovered_videos": 264,
+    "discovered_channels": 168,
+    "qualified_channels": 1,
+    "returned_channels": 1,
+    "rejection_summary": {
+      "content_language_mismatch:en!=ru": 184,
+      "content_language_mismatch:hi!=ru": 36,
+      "content_language_mismatch:id!=ru": 7,
+      "subscribers_above_max:116000>100000": 6,
+      "subscribers_above_max:183000>100000": 4,
+      "subscribers_above_max:296000>100000": 4,
+      "content_language_mismatch:ur!=ru": 4,
+      "content_language_mismatch:pt!=ru": 4,
+      "subscribers_above_max:11200000>100000": 3,
+      "subscribers_above_max:124000>100000": 3
+    }
+  },
+  "budget": {
+    "quota_units_used": 511,
+    "quota_budget_limit": 700,
+    "search_requests_used": 5,
+    "search_requests_limit": 5,
+    "requests_by_endpoint": {
+      "search": 5,
+      "videos": 6,
+      "channels": 4,
+      "playlistItems": 1
+    },
+    "failed_requests": 0,
+    "cache_hits": 0,
+    "cache_misses": 16,
+    "budget_exhausted": false,
+    "budget_exhausted_reason": null,
+    "official_quota_note": "Official costs: search.list=100 units, videos.list/channels.list/playlistItems.list=1 unit each (default project pool: 10,000 units/day; search.list default bucket: 100 calls/day)."
+  },
+  "niche_entry_verdict": {
+    "entry_rating_10": 1.9,
+    "verdict_code": "not_recommended",
+    "verdict_ru": "Не рекомендую заходить в текущем виде",
+    "verdict_en": "Not recommended to enter as-is",
+    "strong_candidates_count": 0,
+    "repeatable_channels_count": 0,
+    "young_breakouts_count": 0,
+    "positive_signals": [],
+    "caution_signals": [
+      "No channel in this shortlist yet proved 3+ repeatable hits — validate before scaling"
+    ],
+    "competition_note": "Assess market competition separately; small API samples do not prove low competition.",
+    "note": "Research heuristic only — not a probability of success or guaranteed monetization."
+  },
+  "candidates": [
+    {
+      "channel": {
+        "channel_id": "UC_uIEtJ21iP6uzrjP6cdbdA",
+        "title": "ВИЗУАЛИЗЕЙШН",
+        "handle": "@visualizeshn",
+        "url": "https://www.youtube.com/@visualizeshn",
+        "published_at": "2021-12-19T10:26:01.705543Z",
+        "channel_age_days": 1811,
+        "subscriber_count": 38200,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          38200,
+          38299
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 151,
+        "total_channel_views": 19208134,
+        "country": null,
+        "default_language": null,
+        "description_snippet": "Поддержать канал и предложить свои идеи для видео: https://boosty.to/visualizeshn По вопросам сотрудничества: visualizeshn.inbox@gmail.com"
+      },
+      "best_video": {
+        "video_id": "UTaDt1L0wLM",
+        "url": "https://www.youtube.com/shorts/UTaDt1L0wLM",
+        "title": "Гиперболический мир #геометрия #математика #гиперболическаягеометрия #визуализация #наука #shorts",
+        "published_at": "2026-11-15T12:45:02Z",
+        "duration_seconds": 151,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 104514,
+        "like_count": 4100,
+        "comment_count": 252,
+        "content_language": "ru",
+        "language_source": "api_video_language",
+        "tags": [],
+        "description_snippet": "Что изменится, если пересмотреть школьное правило параллельных? В гиперболической плоскости через точку вне прямой проходит бесконечно много прямых, которые с н"
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 2.74,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 19.17,
+        "avg_views_per_day_since_pub": 5452.0,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 16744,
+        "max_recent_views": 183142,
+        "avg_recent_views": 38418.7,
+        "successful_recent_uploads_count": 2,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.318,
+        "consistency_score": 0.512,
+        "recent_upload_frequency_per_week": 19.95,
+        "recent_strategy_start_date": "2026-11-29",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2021-12-19, but observed uploads start 2026-11-29 (1806 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Почему за призмой радуга, а на экране белая полоска? #оптика #свет #призма #линзы #зеркала #физика",
+          "views": 1568,
+          "duration_seconds": 135,
+          "published_at": "2026-12-04T10:55:50Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Тритон. Гейзеры при −235 °C #тритон #нептун #космос #солнечнаясистема #shorts",
+          "views": 4092,
+          "duration_seconds": 110,
+          "published_at": "2026-12-04T04:00:19Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Два лагеря простых чисел. Каких больше? #простыеЧисла #математика #теорияЧисел",
+          "views": 7043,
+          "duration_seconds": 178,
+          "published_at": "2026-12-03T19:00:26Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Что движется внутри твёрдого кристалла? #циклогексан #молекулы #кристаллы #замерзание #химия #физика",
+          "views": 16744,
+          "duration_seconds": 151,
+          "published_at": "2026-12-03T13:00:01Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Куда девается пыль, которую мы вдохнули? #пыль #дыхание #реснички #клетка #биология #наука #трахея",
+          "views": 149123,
+          "duration_seconds": 110,
+          "published_at": "2026-12-03T04:30:11Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Когда случайные связи образуют бесконечный путь? #перколяция #фазовыйпереход #вероятность #решётка",
+          "views": 43531,
+          "duration_seconds": 113,
+          "published_at": "2026-12-02T12:00:39Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (2 high-performing recent uploads; views/subs ratio 2.74).",
+      "deterministic_score": {
+        "deterministic_total": 18.1,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 4.5,
+          "breakout_max": 30.0,
+          "recent_performance": 6.9,
+          "recent_performance_max": 20.0,
+          "repeatability": 6.7,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.056,
+        "recurring_title_phrases": [
+          "где сесть",
+          "чтобы лучше",
+          "лучше слышать"
+        ],
+        "duration_stddev_seconds": 47.7,
+        "duration_cv": 0.395,
+        "duration_consistency": "moderate",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 2.0,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 2.5,
+        "verdict_code": "not_recommended",
+        "verdict_ru": "Слабо для входа — не рекомендую заходить",
+        "verdict_en": "Weak entry signal — not recommended",
+        "green_flags": [
+          "Early breakout traction on a small channel"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    }
+  ],
+  "relaxation_suggestions": [
+    "Relax content language filter (many creators leave API language tags unset; 248 excluded).",
+    "Increase max subscribers from 100,000 to 300,000 (67 candidates excluded).",
+    "Lower minimum views from 100,000 to 50,000 (49 candidates excluded)."
+  ],
+  "api_error": null,
+  "warnings": [],
+  "limitations": [
+    "YouTube Data API v3 has no native isShort boolean; Shorts are inferred from duration <= 180s and #shorts cues.",
+    "Public subscriberCount is rounded down to 3 significant figures by YouTube; hidden counts are never treated as zero.",
+    "Public videoCount includes public Shorts and long-form uploads, excluding private/unlisted videos.",
+    "avg_views_per_day_since_pub is lifetime average since publication, not instantaneous live velocity.",
+    "Metadata-only automation analysis is qualitative and cannot prove AI or code usage without media inspection."
+  ]
+}
