@@ -27,7 +27,17 @@
 
 ## Claude
 
-Пусто (блок «Получить ВСЮ передачу от GPT» закрыт 06.11, итог — HANDOFF.md).
+### Инженерные парадоксы #1 «Ледяная ступа» · начато 04.12 · обновлено 04.12
+Цель: Shorts 43 с, голос Дениса, гибрид SDXL-фоны + DEN кодом, финал в C:\M1lash\Готово.
+Шаги:
+- [x] 1. Голос: jobs/voice/ip_ice_stupa_{a,b}.json → C:\M1lash\Работа\2d\ip_ice_stupa\voice_{a,b} (ASR PASS), склейка atempo 1.1 → 2d-video/projects/ice_stupa/input/voiceover.wav
+- [x] 2. Таймлайн words/sentences, story/shots.json (15 кадров), scenes/shots/01_ice.js
+- [ ] 3. Фоны: python tools/style_test/sdxl_plates_ice_stupa.py → projects/ice_stupa/assets
+- [ ] 4. node 2d-video/render.mjs --project projects/ice_stupa --sheet → проверить кадры
+- [ ] 5. Рендер, audio/mix.py, check.py/look.py
+Следующий шаг: шаг 3–4 (команды выше, из папки 2d-video).
+Где промежуточное: 2d-video/projects/ice_stupa (WAV/MP4 не в git).
+Ждёт Дениса: нет.
 
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
 
