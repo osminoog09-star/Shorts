@@ -1,0 +1,50 @@
+{
+ "title": "The honest speaker",
+ "strings": {
+  "'Бабушка бы'": "'Grandma would'",
+  "'Вы это говорите'": "'You've said that'",
+  "'Выглядите прекрасно.'": "'You look amazing.'",
+  "'КОЛОНКА РАЗУЧИЛАСЬ ВРАТЬ'": "'THE SPEAKER CANNOT LIE'",
+  "'Как будто спал'": "'Like you slept'",
+  "'Купили бы'": "'Would you buy'",
+  "'Ладно.'": "'Fine.'",
+  "'Обновление… осталось 3 часа'": "'Updating… 3 hours left'",
+  "'ПОНЕДЕЛЬНИК'": "'MONDAY'",
+  "'Секунду…'": "'One sec…'",
+  "'Честно?'": "'Honestly?'",
+  "'Четыре из десяти.'": "'Four out of ten.'",
+  "'в маршрутке.'": "'on a bus.'",
+  "'понедельник подряд.'": "'Mondays in a row.'",
+  "'расстроилась.'": "'be upset.'",
+  "'сорок седьмой'": "'for 47'",
+  "'честную колонку?'": "'an honest speaker?'"
+ },
+ "lines": {
+  "l1": {
+   "text": "Speaker, do I look okay?",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "Look, I made soup. Try it!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l3": {
+   "text": "That's it. Gym starts Monday.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "Just lie to me once!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l5": {
+   "text": "There. Am I a genius?",
+   "aliases": [],
+   "rate": 1.04
+  }
+ },
+ "slug": "pravda"
+}

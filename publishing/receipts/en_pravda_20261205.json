@@ -1,0 +1,17 @@
+{
+ "youtube_id": "6Lv5auiiAsY",
+ "url": "https://youtube.com/shorts/6Lv5auiiAsY",
+ "channel": "M1lash93eng UC-ttUN3PMW5tM4xtpRTCFyw",
+ "mirror_of": "O0b2N1XgsIM",
+ "title": "My smart speaker can't lie anymore. Bad idea 💀 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-08T13:00:00+02:00",
+ "published": null,
+ "category": "Юмор",
+ "language": "en",
+ "made_for_kids": false,
+ "ai_disclosure": "Да",
+ "source": "2d-video/projects/pravda_en, tools/en_mirror/specs/pravda.json; финал C:/M1lash/Готово/2026-12-05_2d_en/pravda_en.mp4; check.py 0 fail",
+ "voice": "jobs/voice/pravda_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+ "uploaded_via": "YouTube Studio in owner's Chrome; Денис 05.12: зеркало RU→EN в то же время, старые — сразу"
+}

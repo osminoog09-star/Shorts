@@ -1,0 +1,100 @@
+{
+ "title": "Koschei and the Bun",
+ "strings": {
+  "'ЗАЧЕМ ЭТОТ КАРМАН?'": "'WHY THIS POCKET?'",
+  "'А вы что храните'": "'What do you keep'",
+  "'в этом кармане?'": "'in this pocket?'",
+  "'КОЛОБОК'": "'KOLOBOK'",
+  "'КОЩЕЙ'": "'KOSCHEI'",
+  "'патент на джинсы'": "'jeans patent'"
+ },
+ "lines": {
+  "k1": {
+   "text": "Koschei, why is there a tiny pocket on jeans?",
+   "aliases": [],
+   "fx": "rubberband=pitch=1.22",
+   "rate": 1.04
+  },
+  "k2": {
+   "text": "For watches. Pocket watches, on a chain.",
+   "aliases": [],
+   "fx": "rubberband=pitch=0.88,aecho=0.8:0.5:90:0.25",
+   "rate": 1.04
+  },
+  "k3": {
+   "text": "No way! A coin barely fits in there!",
+   "aliases": [],
+   "fx": "rubberband=pitch=1.22",
+   "rate": 1.04
+  },
+  "k4": {
+   "text": "It's over a hundred fifty years old. Nobody wore wristwatches back then.",
+   "aliases": [
+    "It's over 150 years old. Nobody wore wristwatches back then."
+   ],
+   "fx": "rubberband=pitch=0.88,aecho=0.8:0.5:90:0.25",
+   "rate": 1.04
+  },
+  "k5": {
+   "text": "So what's it for now?",
+   "aliases": [
+    "So what is it for now?"
+   ],
+   "fx": "rubberband=pitch=1.22",
+   "rate": 1.04
+  },
+  "k6": {
+   "text": "Now my needle lives there.",
+   "aliases": [],
+   "fx": "rubberband=pitch=0.88,aecho=0.8:0.5:90:0.25",
+   "rate": 1.04
+  },
+  "k7": {
+   "text": "With your death in it?!",
+   "aliases": [],
+   "fx": "rubberband=pitch=1.22",
+   "rate": 1.04
+  },
+  "k8": {
+   "text": "You heard nothing.",
+   "aliases": [],
+   "fx": "rubberband=pitch=0.88,aecho=0.8:0.5:90:0.25",
+   "rate": 1.04
+  }
+ },
+ "post_render": [
+  [
+   "C:\\Users\\osmin\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+   "-c",
+   "import shutil;shutil.copy('projects/kolobok_en/build/video_silent.mp4','projects/kolobok_en/build/video_code_only.mp4')"
+  ],
+  [
+   "ffmpeg",
+   "-v",
+   "error",
+   "-y",
+   "-i",
+   "projects/kolobok_en/build/video_code_only.mp4",
+   "-ss",
+   "2.9",
+   "-t",
+   "0.8",
+   "-i",
+   "C:/M1lash/Работа/flow/kolobok_flow/scene-04.mp4",
+   "-filter_complex",
+   "[1:v]scale=1080:1920,fps=24,setpts=PTS-STARTPTS+16.9/TB[c];[0:v][c]overlay=0:0:eof_action=pass:enable='between(t,16.9,17.7)'[v]",
+   "-map",
+   "[v]",
+   "-c:v",
+   "libx264",
+   "-crf",
+   "16",
+   "-preset",
+   "medium",
+   "-pix_fmt",
+   "yuv420p",
+   "projects/kolobok_en/build/video_silent.mp4"
+  ]
+ ],
+ "slug": "kolobok"
+}

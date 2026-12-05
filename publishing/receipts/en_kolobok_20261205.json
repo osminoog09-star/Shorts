@@ -1,0 +1,17 @@
+{
+ "youtube_id": "kGnEG6Qw32Y",
+ "url": "https://youtube.com/shorts/kGnEG6Qw32Y",
+ "channel": "M1lash93eng UC-ttUN3PMW5tM4xtpRTCFyw",
+ "mirror_of": "_Jbl72Z8hec",
+ "title": "Why do jeans have a tiny pocket? Koschei knows 💀 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-09T12:00:00+02:00",
+ "published": null,
+ "category": "Юмор",
+ "language": "en",
+ "made_for_kids": false,
+ "ai_disclosure": "Да",
+ "source": "2d-video/projects/kolobok_en, tools/en_mirror/specs/kolobok.json; финал C:/M1lash/Готово/2026-12-05_2d_en/kolobok_en.mp4; check.py 0 fail",
+ "voice": "jobs/voice/kolobok_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+ "uploaded_via": "YouTube Studio in owner's Chrome; Денис 05.12: зеркало RU→EN в то же время, старые — сразу"
+}

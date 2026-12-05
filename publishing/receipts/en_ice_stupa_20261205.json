@@ -1,0 +1,18 @@
+{
+ "youtube_id": "FFOyUhwlqTM",
+ "url": "https://youtube.com/shorts/FFOyUhwlqTM",
+ "channel": "M1lash93eng UC-ttUN3PMW5tM4xtpRTCFyw",
+ "mirror_of": "QF2InYD6sig",
+ "title": "They built a glacier by hand 🧊 #shorts",
+ "status": "scheduled",
+ "publish_at": "2026-12-07T14:00:00+02:00",
+ "published": null,
+ "category": "Образование",
+ "language": "en",
+ "made_for_kids": false,
+ "ai_disclosure": "Да",
+ "source": "2d-video/projects/ice_stupa_en, tools/en_mirror/specs/ice_stupa.json; финал C:/M1lash/Готово/2026-12-05_2d_en/ice_stupa_en.mp4; check.py 0 fail",
+ "voice": "jobs/voice/ice_stupa_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+ "uploaded_via": "YouTube Studio in owner's Chrome; Денис 05.12: зеркало RU→EN в то же время, старые — сразу",
+ "note": "EN-речь длиннее: ролик растянут 43→48.5 с (retime планов)"
+}

@@ -1,0 +1,17 @@
+{
+ "youtube_id": "9qqjGFOzNgk",
+ "url": "https://youtube.com/shorts/9qqjGFOzNgk",
+ "channel": "M1lash93eng UC-ttUN3PMW5tM4xtpRTCFyw",
+ "mirror_of": "i2qeBhqMIag",
+ "title": "My smart intercom won't let me in. But it let the vacuum in 💀 #shorts",
+ "status": "published",
+ "publish_at": null,
+ "published": "2026-12-05",
+ "category": "Юмор",
+ "language": "en",
+ "made_for_kids": false,
+ "ai_disclosure": "Да",
+ "source": "2d-video/projects/domofon_en, tools/en_mirror/specs/domofon.json; финал C:/M1lash/Готово/2026-12-05_2d_en/domofon_en.mp4; check.py 0 fail",
+ "voice": "jobs/voice/domofon_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+ "uploaded_via": "YouTube Studio in owner's Chrome; Денис 05.12: зеркало RU→EN в то же время, старые — сразу"
+}

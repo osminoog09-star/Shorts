@@ -1,0 +1,52 @@
+{
+ "title": "Thinking out loud",
+ "strings": {
+  "' кг'": "' kg'",
+  "'(шёпотом)'": "'(whispering)'",
+  "'+2 кг'": "'+2 kg'",
+  "'Беговая дорожка'": "'Treadmill'",
+  "'В рассрочку на 5 лет'": "'5-year payment plan'",
+  "'ВСТАНЬ'": "'STAND UP'",
+  "'ДИЕТА ВКЛЮЧЕНА'": "'DIET MODE ON'",
+  "'Кредит под 40%'": "'Loan at 40%'",
+  "'Курс уже оплачен*'": "'Course already paid*'",
+  "'ОШИБКА'": "'ERROR'",
+  "'Обувайтесь'": "'Put your shoes on'",
+  "'Одобрено!'": "'Approved!'",
+  "'Пробежка через 5 минут'": "'Run starts in 5 minutes'",
+  "'Салаты −50%'": "'Salads −50%'",
+  "'Только для вас. Срочно.'": "'Just for you. Act now.'",
+  "'Холодильник закрыт'": "'Fridge locked'",
+  "'ЧИПСЫ'": "'CHIPS'",
+  "'до лета'": "'until summer'",
+  "'за мысли о чипсах'": "'for thinking about chips'",
+  "'тишина'": "'silence'",
+  "'−10 кг за 3 дня'": "'−10 kg in 3 days'"
+ },
+ "lines": {
+  "l1": {
+   "text": "Hmm... I should lose some weight.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "Hey! I was just thinking out loud!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l3": {
+   "text": "Fine. I want a million dollars.",
+   "aliases": [
+    "Fine, I want $1 million.",
+    "Fine. I want a million dollars."
+   ],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "Of course.",
+   "aliases": [],
+   "rate": 1.04
+  }
+ },
+ "slug": "vsluh"
+}

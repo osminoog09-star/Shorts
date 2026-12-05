@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:55:56.627459+00:00",
+ "generated_at": "2026-12-05T14:00:22.858516+00:00",
  "api_fetched_at": "2026-12-04T16:06:01.683312+00:00",
  "studio_snapshot": "2026-12-04",
  "channel": {
@@ -2084,10 +2084,22 @@
  ],
  "upcoming": [
   {
+   "id": "gL9AFHf5CgQ",
+   "publish_at": "2026-12-06T10:00:00+02:00",
+   "title": null,
+   "playlist": null
+  },
+  {
    "id": "hMfZGcJgr7o",
    "publish_at": "2026-12-06T10:00:00+02:00",
    "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
    "playlist": "Мультики M1lash"
+  },
+  {
+   "id": "FFOyUhwlqTM",
+   "publish_at": "2026-12-07T14:00:00+02:00",
+   "title": null,
+   "playlist": null
   },
   {
    "id": "QF2InYD6sig",
@@ -2096,10 +2108,22 @@
    "playlist": "Инженерные парадоксы (создан 04.12)"
   },
   {
+   "id": "6Lv5auiiAsY",
+   "publish_at": "2026-12-08T13:00:00+02:00",
+   "title": null,
+   "playlist": null
+  },
+  {
    "id": "O0b2N1XgsIM",
    "publish_at": "2026-12-08T13:00:00+02:00",
    "title": null,
    "playlist": "Мультики M1lash"
+  },
+  {
+   "id": "kGnEG6Qw32Y",
+   "publish_at": "2026-12-09T12:00:00+02:00",
+   "title": null,
+   "playlist": null
   },
   {
    "id": "_Jbl72Z8hec",

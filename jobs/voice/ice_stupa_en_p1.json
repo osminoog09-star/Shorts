@@ -1,0 +1,56 @@
+{
+  "job_id": "ice_stupa_en_p1",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "A glacier, built by hand.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Ladakh, a high-altitude desert in northern India.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "Farms need water in spring, but mountain glaciers only melt in summer.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "Engineer Sonam Wangchuk decided to build a glacier himself, right next to the village.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l5",
+      "text": "In winter, water runs down a pipe from the mountains. No pump, just the slope.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l6",
+      "text": "At the bottom, the pipe turns up, and water shoots out like a fountain into the freezing night.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l7",
+      "text": "The spray freezes, and layer by layer an ice cone grows, like a Buddhist stupa.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l8",
+      "text": "Why a cone?",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

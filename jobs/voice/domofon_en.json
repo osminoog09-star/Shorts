@@ -1,0 +1,40 @@
+{
+  "job_id": "domofon_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Open up! It's me!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "It's freezing! What hat?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "I live here! Ten years!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "They're right there, the traffic lights!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "They're right there! The traffic lights!"
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "You let the vacuum in?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

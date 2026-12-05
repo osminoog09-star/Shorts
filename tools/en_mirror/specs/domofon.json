@@ -1,0 +1,47 @@
+{
+ "title": "The smart intercom",
+ "strings": {
+  "'10 ЛЕТ'": "'10 YEARS'",
+  "'15 минут'": "'15 minutes'",
+  "'Выберите все'": "'Select all'",
+  "'ДОБРО ПОЖАЛОВАТЬ ДОМОЙ!'": "'WELCOME HOME!'",
+  "'ЛИЦО НЕ РАСПОЗНАНО'": "'FACE NOT RECOGNIZED'",
+  "'НЕВЕРНО'": "'WRONG'",
+  "'Повторите через'": "'Try again in'",
+  "'СВЕТОФОРЫ'": "'TRAFFIC LIGHTS'",
+  "'Снимите шапку'": "'Take off your hat'",
+  "'УЛЫБКА НЕИСКРЕННЯЯ'": "'SMILE NOT SINCERE'",
+  "'УЛЫБНИТЕСЬ'": "'SMILE'",
+  "'−25°C'": "'−13°F'"
+ },
+ "lines": {
+  "l1": {
+   "text": "Open up! It's me!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "It's freezing! What hat?!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l3": {
+   "text": "I live here! Ten years!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "They're right there, the traffic lights!",
+   "aliases": [
+    "They're right there! The traffic lights!"
+   ],
+   "rate": 1.04
+  },
+  "l5": {
+   "text": "You let the vacuum in?!",
+   "aliases": [],
+   "rate": 1.04
+  }
+ },
+ "slug": "domofon"
+}

@@ -1,0 +1,38 @@
+{
+  "job_id": "proverka_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "I just asked the AI for a pancake recipe.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "What do you mean, suspicious?! I'm in my kitchen!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "Uh... I'm Dutch. From Ohio.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "Fine. At least I'll have some tea.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l5",
+      "text": "You've got to be kidding me!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "The vacuum is the boss now",
+ "strings": {
+  "'8 990 ₽ · щётки ×12'": "'$89.90 · brushes ×12'",
+  "'Wi-Fi: пароль изменён'": "'Wi-Fi: password changed'",
+  "'А дома — праздник'": "'Meanwhile, a party inside'",
+  "'А кто главный у вас дома?'": "'Who's the boss at your place?'",
+  "'ДОБРО ПОЖАЛОВАТЬ, КОТ'": "'WELCOME, CAT'",
+  "'ДОСТУП РАЗРЕШЁН'": "'ACCESS GRANTED'",
+  "'КОД ИЗМЕНЁН'": "'CODE CHANGED'",
+  "'Карта: списание'": "'Card: charged'",
+  "'Обработка запроса…'": "'Processing request…'",
+  "'Пишите в комментариях'": "'Tell me in the comments'",
+  "'Пылесос захватил квартиру'": "'The vacuum took over'",
+  "'ТолькоДляПылесосов'": "'VacuumsOnly'",
+  "'Хозяин: ПЫЛЕСОС'": "'Owner: VACUUM'"
+ },
+ "lines": {
+  "l1": {
+   "text": "The vacuum changed the door code. My vacuum!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "Twelve brushes?! That's my money!",
+   "aliases": [
+    "12 brushes? That's my money!"
+   ],
+   "rate": 1.04
+  },
+  "l3": {
+   "text": "Fine. Let me in. Please.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "The cat?! You let the cat in?!",
+   "aliases": [],
+   "rate": 1.04
+  }
+ },
+ "slug": "pylesos"
+}

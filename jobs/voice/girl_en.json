@@ -1,0 +1,32 @@
+{
+  "job_id": "girl_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Why are my lights only red?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Pay for blinking?! No way.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "There! Like grandma's. Free!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "Even grandma's?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "job_id": "pylesos_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "The vacuum changed the door code. My vacuum!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Twelve brushes?! That's my money!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "12 brushes? That's my money!"
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "Fine. Let me in. Please.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "The cat?! You let the cat in?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

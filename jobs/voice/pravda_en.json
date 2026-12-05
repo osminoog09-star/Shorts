@@ -1,0 +1,38 @@
+{
+  "job_id": "pravda_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Speaker, do I look okay?",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Look, I made soup. Try it!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "That's it. Gym starts Monday.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "Just lie to me once!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l5",
+      "text": "There. Am I a genius?",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

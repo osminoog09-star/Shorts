@@ -1,0 +1,54 @@
+{
+ "title": "Banned for pancakes",
+ "strings": {
+  "'(почти)'": "'(almost)'",
+  "'АККАУНТ'": "'ACCOUNT'",
+  "'АНКЕТА'": "'PROFILE'",
+  "'Акцент'": "'Accent'",
+  "'Акцент: SAR'": "'Accent: OH'",
+  "'Блины'": "'Pancakes'",
+  "'Ваш регион не поддерживается'": "'Your region is not supported'",
+  "'Ваш регион:'": "'Your region:'",
+  "'ДОСТУП ЗАПРЕЩЁН'": "'ACCESS DENIED'",
+  "'ЗАБЛОКИРОВАН'": "'BANNED'",
+  "'Нейросеть'": "'AI assistant'",
+  "'Нидерланды'": "'Netherlands'",
+  "'ОШИБКА'": "'ERROR'",
+  "'Объяснитесь'": "'Explain yourself'",
+  "'Регион: ???'": "'Region: ???'",
+  "'Саратов'": "'Ohio'",
+  "'Чайник обновился'": "'Kettle updated'",
+  "'подозреваемого'": "'of a suspect'",
+  "'подозрительно'": "'suspicious'",
+  "'подозрительный'": "'suspicious'",
+  "'рецепт блинов?'": "'pancake recipe?'"
+ },
+ "lines": {
+  "l1": {
+   "text": "I just asked the AI for a pancake recipe.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "What do you mean, suspicious?! I'm in my kitchen!",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l3": {
+   "text": "Uh... I'm Dutch. From Ohio.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "Fine. At least I'll have some tea.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l5": {
+   "text": "You've got to be kidding me!",
+   "aliases": [],
+   "rate": 1.04
+  }
+ },
+ "slug": "proverka"
+}

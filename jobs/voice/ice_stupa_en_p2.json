@@ -1,0 +1,34 @@
+{
+  "job_id": "ice_stupa_en_p2",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l9",
+      "text": "It has little surface for the sun.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l10",
+      "text": "Flat ice with the same water would melt about five times faster.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l11",
+      "text": "So the cone melts slowly and gives water in spring, when the fields need it most.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l12",
+      "text": "A hand-made glacier waters the fields.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "A handmade glacier waters the fields."
+      ]
+    }
+  ]
+}

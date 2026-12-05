@@ -1,0 +1,98 @@
+{
+ "title": "A glacier built by hand",
+ "strings": {
+  "'ЛЕДНИК ПОСТРОИЛИ ВРУЧНУЮ'": "'A GLACIER BUILT BY HAND'",
+  "'Где бы вы построили'": "'Where would you build'",
+  "'такой ледник?'": "'a glacier like this?'",
+  "'ЛАДАКХ'": "'LADAKH'",
+  "'Индия · 3500 м'": "'India · 11,500 ft'",
+  "'МАР'": "'MAR'",
+  "'АПР'": "'APR'",
+  "'МАЙ'": "'MAY'",
+  "'ИЮН'": "'JUN'",
+  "'ИЮЛ'": "'JUL'",
+  "'АВГ'": "'AUG'",
+  "'ПОЛЯМ'": "'FIELDS'",
+  "'ЛЕДНИК ТАЕТ'": "'GLACIER MELTS'",
+  "'ЛЕДНИК'": "'GLACIER'",
+  "'ИНЖЕНЕР'": "'ENGINEER'",
+  "'Сонам Вангчук'": "'Sonam Wangchuk'",
+  "'БЕЗ НАСОСА'": "'NO PUMP'",
+  "'МАЛО ПОВЕРХНОСТИ'": "'LESS SURFACE'",
+  "'для солнца'": "'for the sun'",
+  "'ПЛОСКИЙ ЛЁД'": "'FLAT ICE'",
+  "'КОНУС'": "'CONE'",
+  "'ТОТ ЖЕ ЗАПАС ВОДЫ'": "'SAME AMOUNT OF WATER'",
+  "'быстрее'": "'faster'",
+  "'ВОДА — ВЕСНОЙ'": "'WATER IN SPRING'",
+  "'когда она нужнее всего'": "'when it is needed most'",
+  "'УКЛОН'": "'SLOPE'",
+  "`СЛОЙ ": "`LAYER "
+ },
+ "lines": {
+  "l1": {
+   "text": "A glacier, built by hand.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "Ladakh, a high-altitude desert in northern India.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l3": {
+   "text": "Farms need water in spring, but mountain glaciers only melt in summer.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "Engineer Sonam Wangchuk decided to build a glacier himself, right next to the village.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l5": {
+   "text": "In winter, water runs down a pipe from the mountains. No pump, just the slope.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l6": {
+   "text": "At the bottom, the pipe turns up, and water shoots out like a fountain into the freezing night.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l7": {
+   "text": "The spray freezes, and layer by layer an ice cone grows, like a Buddhist stupa.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l8": {
+   "text": "Why a cone?",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l9": {
+   "text": "It has little surface for the sun.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l10": {
+   "text": "Flat ice with the same water would melt about five times faster.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l11": {
+   "text": "So the cone melts slowly and gives water in spring, when the fields need it most.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l12": {
+   "text": "A hand-made glacier waters the fields.",
+   "aliases": [
+    "A handmade glacier waters the fields."
+   ],
+   "rate": 1.04
+  }
+ },
+ "slug": "ice_stupa",
+ "retime": true
+}

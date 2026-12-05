@@ -1,0 +1,35 @@
+{
+  "job_id": "vsluh_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Hmm... I should lose some weight.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "Hey! I was just thinking out loud!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l3",
+      "text": "Fine. I want a million dollars.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Fine, I want $1 million.",
+        "Fine. I want a million dollars."
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "Of course.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}

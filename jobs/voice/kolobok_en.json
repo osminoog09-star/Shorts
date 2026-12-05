@@ -1,0 +1,60 @@
+{
+  "job_id": "kolobok_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {
+      "id": "k1",
+      "text": "Koschei, why is there a tiny pocket on jeans?",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "k2",
+      "text": "For watches. Pocket watches, on a chain.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "k3",
+      "text": "No way! A coin barely fits in there!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "k4",
+      "text": "It's over a hundred fifty years old. Nobody wore wristwatches back then.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "It's over 150 years old. Nobody wore wristwatches back then."
+      ]
+    },
+    {
+      "id": "k5",
+      "text": "So what's it for now?",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "So what is it for now?"
+      ]
+    },
+    {
+      "id": "k6",
+      "text": "Now my needle lives there.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "k7",
+      "text": "With your death in it?!",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "k8",
+      "text": "You heard nothing.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    }
+  ]
+}
