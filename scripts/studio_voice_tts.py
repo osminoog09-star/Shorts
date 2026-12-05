@@ -92,7 +92,7 @@ def main():
                 break
         _, raw, got, s, dur = best
         wav = out / "audio" / f"{u['id']}.wav"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", f"atempo={float(u.get('rate', 1.0))}",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,areverse," + f"atempo={float(u.get('rate', 1.0))}",
                         "-ar", "24000", "-ac", "1", "-c:a", "pcm_s16le", str(wav)], check=True)
         for f in (out / "audio").glob(f"{u['id']}.t*.wav"):
             f.unlink()
