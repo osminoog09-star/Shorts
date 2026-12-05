@@ -1,0 +1,12 @@
+{
+  "job_id": "cena_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l1", "text": "Why is mine more expensive?! It's the same headphones!", "rate": 1.04, "asr_text_aliases": ["Why is mine more expensive? It's the same headphones."]},
+    {"id": "l2", "text": "I look rich?! Oh, just watch.", "rate": 1.04, "asr_text_aliases": ["I look rich? Oh, just watch."]},
+    {"id": "l3", "text": "Nine ninety! I'll take it!", "rate": 1.0, "asr_text_aliases": ["990! I'll take it!", "9.90! I'll take it!", "990. I'll take it."]},
+    {"id": "l4", "text": "Can I be rich again?", "rate": 1.0, "asr_text_aliases": []}
+  ]
+}

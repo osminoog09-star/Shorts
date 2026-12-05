@@ -145,8 +145,14 @@ def inference_args(params: dict, job: Path) -> dict:
     return args
 
 
+LANGS = {"ru": "Russian", "en": "English"}  # job "language" (05.12.2026: English channel M1lash93eng)
+
+
 def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
     job_id, lines, params = check_inputs(assets, job, model_dir)
+    lang = json.loads(job.read_text(encoding="utf-8")).get("language", "ru")
+    if lang not in LANGS:
+        raise VoiceError("NO-GO: unsupported job language " + lang)
     for k, v in {"ORT_DISABLE_TELEMETRY": "1", "HF_HUB_DISABLE_TELEMETRY": "1",
                  "TRANSFORMERS_OFFLINE": "1", "DO_NOT_TRACK": "1",
                  "GRADIO_ANALYTICS_ENABLED": "False", "TOKENIZERS_PARALLELISM": "false"}.items():
@@ -188,7 +194,7 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
         torch.manual_seed(733 + i)
         try:
             audio, sample_rate = model.generate_voice_clone(
-                text=u["text"], language="Russian", voice_clone_prompt=prompt,
+                text=u["text"], language=LANGS[lang], voice_clone_prompt=prompt,
                 max_new_tokens=int(args.get("max_new_tokens", 400)),
                 temperature=float(args.get("temperature", 0.55)),
                 top_p=float(args.get("top_p", 0.85)),
@@ -248,7 +254,7 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
             raise VoiceError("NO-GO: unable to decode WAV for ASR")
         data = np.frombuffer(p.stdout, dtype=np.float32)
         try:
-            segs, _ = whisper.transcribe(data, language="ru", beam_size=4,
+            segs, _ = whisper.transcribe(data, language=lang, beam_size=4,
                                          vad_filter=False, condition_on_previous_text=False)
             recognized = " ".join(s.text.strip() for s in segs).strip()
         except Exception as exc:
