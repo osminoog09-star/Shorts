@@ -1,12 +1,39 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T00:57:48.405039Z",
-  "last_attempt_at": "2026-12-05T00:57:48.405039Z",
+  "updated_at": "2026-12-05T15:36:31.917161Z",
+  "last_attempt_at": "2026-12-05T15:36:31.917161Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "9f4c5b3a363371b36c",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-05T15:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "202fd79d315ecc8427",
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-05T12:00:40Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "39c310c23ba3fb0124",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-05T01:29:08Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "8070e13f8298167de8",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -698,33 +725,6 @@
       "category": "ai",
       "source": "The Verge AI",
       "published_at": "2026-12-02T19:01:43Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b26600963a46291eed",
-      "title": "Approach Above Africa",
-      "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-02T18:18:09Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "508a5fbc365400700d",
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-02T17:55:37Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0a4c3f0a4a6fbfb117",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-02T17:05:18Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
