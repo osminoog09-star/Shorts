@@ -44,6 +44,10 @@ CANDS = {
                "soft, with calm, smooth and even intonation without big jumps, a quiet smile in the voice. Relaxed, fluent "
                "everyday conversation in short phrases with light pauses, like a yoga instructor talking to a friend. "
                "Clear native Russian pronunciation and stress. Not breathy, not childish, not dramatic, not a newsreader.",
+    # Денис 06.12: E звучит «как иностранец по-русски» → описание по-русски, упор на носителя языка
+    "R_rodnoy": "Молодой русский парень лет двадцати семи, коренной москвич, родной язык русский. Уверенный, чёткий голос "
+                "средней высоты, живая разговорная речь, как у популярного русского ютубера. Чистое московское произношение, "
+                "правильные ударения, естественное аканье, никакого акцента.",
     "D_zhen": "A Russian woman around 28 with a bright, warm, friendly voice. Expressive, witty and lively, with a smile in "
               "the voice and natural emotional intonation, like a popular storyteller. Native Russian pronunciation and "
               "stress, clear consonants. Not breathy, not childish, not a newsreader.",

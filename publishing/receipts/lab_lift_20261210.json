@@ -8,14 +8,20 @@
   "experiment": "Лаборатория №2: формат «почему так» (реальный факт, ≥2 источника) вместо выдуманного скетча; стиль S3 как у №1",
   "source": "2d-video/projects/lab_lift(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_lift.py, сборка C:/M1lash/Работа/2d/lab_lift/build.sh; check.py 0 fail; финал C:/M1lash/Готово/2026-12-10_lab/",
   "facts": "CBS News (NYT), Mental Floss, Newser: в США кнопка закрытия дверей часто не ускоряет закрытие (ADA 1990), работает в режиме пожарных/обслуживания с ключом",
-  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), autonomy full + «делай второй эксперимент на 10.12» 05.12",
+  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), 06.12 перезалив с голосом E по решению Дениса «вот этот оставь»",
   "channel": "M1lash Lab UCRg-m8DWzTdtmcukL-6kOoQ",
-  "youtube_id": "udqNPi-vdVo",
-  "url": "https://youtube.com/shorts/udqNPi-vdVo",
+  "youtube_id": "ax9FLJf43I4",
+  "url": "https://youtube.com/shorts/ax9FLJf43I4",
   "title": "Кнопка «закрыть двери» в лифте не работает? 💀 #shorts",
   "playlist": "Эксперименты: формат",
-  "voice": "jobs/voice/lab_lift_main.json, qwen3-tts-local denis, ASR 4/4",
-  "duration_s": 20.84
+  "voice": "jobs/voice/lab_lift_main.json, qwen3-tts-local voice_e (m1lash-voice-e-v1), аудит tools/voice/audit.py PASS 4/4",
+  "duration_s": 20.84,
+  "file": "C:/M1lash/Готово/…/lab_lift_ru_E.mp4",
+  "replaces": {
+   "youtube_id": "udqNPi-vdVo",
+   "status": "private, без даты (снят с расписания 06.12, не удалён)",
+   "voice": "клон Дениса"
+  }
  },
  {
   "status": "scheduled",
@@ -26,13 +32,19 @@
   "experiment": "Лаборатория №2: формат «почему так» (реальный факт, ≥2 источника) вместо выдуманного скетча; стиль S3 как у №1",
   "source": "2d-video/projects/lab_lift(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_lift.py, сборка C:/M1lash/Работа/2d/lab_lift/build.sh; check.py 0 fail; финал C:/M1lash/Готово/2026-12-10_lab/",
   "facts": "CBS News (NYT), Mental Floss, Newser: в США кнопка закрытия дверей часто не ускоряет закрытие (ADA 1990), работает в режиме пожарных/обслуживания с ключом",
-  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), autonomy full + «делай второй эксперимент на 10.12» 05.12",
+  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), 06.12 перезалив с голосом E по решению Дениса «вот этот оставь»",
   "channel": "M1lash Lab EN UCEWqu8wNiXiZiY1ibpBUSSw",
-  "youtube_id": "fSzAKiL_Opg",
-  "url": "https://youtube.com/shorts/fSzAKiL_Opg",
+  "youtube_id": "8tgfdmN4Zxo",
+  "url": "https://youtube.com/shorts/8tgfdmN4Zxo",
   "title": "The elevator \"close door\" button is fake? 💀 #shorts",
   "playlist": "Experiments: format",
-  "voice": "jobs/voice/lab_lift_en.json, qwen3-tts-local denis language en, ASR 4/4",
-  "duration_s": 21.28
+  "voice": "jobs/voice/lab_lift_en.json, qwen3-tts-local voice_e (m1lash-voice-e-v1) language en, аудит tools/voice/audit.py PASS 4/4",
+  "duration_s": 21.28,
+  "file": "C:/M1lash/Готово/…/lab_lift_en_E.mp4",
+  "replaces": {
+   "youtube_id": "fSzAKiL_Opg",
+   "status": "private, без даты (снят с расписания 06.12, не удалён)",
+   "voice": "клон Дениса"
+  }
  }
 ]
