@@ -1,7 +1,7 @@
 {
   "job_id": "lab_lift_main",
-  "speaker": "denis",
-  "voice_id": "denis-qwen3tts-reference-v1",
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1",
   "utterances": [
     {"id": "l1", "text": "Ну! Закрывайся уже!", "rate": 1.06, "asr_text_aliases": ["Ну, закрывайся уже!", "Ну закрывайся уже."]},
     {"id": "l2", "text": "В смысле? Я её годами жму!", "rate": 1.05, "asr_text_aliases": ["В смысле, я её годами жму!", "В смысле? Я её годами жму."]},

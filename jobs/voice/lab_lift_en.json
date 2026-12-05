@@ -1,7 +1,7 @@
 {
   "job_id": "lab_lift_en",
-  "speaker": "denis",
-  "voice_id": "denis-qwen3tts-reference-v1",
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1",
   "language": "en",
   "utterances": [
     {"id": "l1", "text": "Come on! Close already!", "rate": 1.04, "asr_text_aliases": ["Come on, close already!", "Come on. Close already."]},

@@ -1,7 +1,7 @@
 {
   "job_id": "lab_shagi_main",
-  "speaker": "denis",
-  "voice_id": "denis-qwen3tts-reference-v1",
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1",
   "utterances": [
     {"id": "l1", "text": "Ещё десять шагов — и я спортсмен!", "rate": 1.08, "asr_text_aliases": ["Ещё 10 шагов — и я спортсмен!", "Ещё десять шагов и я спортсмен."]},
     {"id": "l2", "text": "В смысле? Как ты понял?!", "rate": 1.05, "asr_text_aliases": ["В смысле, как ты понял?", "В смысле? Как ты понял?"]},
