@@ -1,0 +1,38 @@
+[
+ {
+  "status": "scheduled",
+  "publish_at": "2026-12-10T14:00:00+02:00",
+  "category": "Образование",
+  "made_for_kids": false,
+  "ai_disclosure": "Нет (стилизованная рисовка: фоны локальный SDXL, герои кодом)",
+  "experiment": "Лаборатория №2: формат «почему так» (реальный факт, ≥2 источника) вместо выдуманного скетча; стиль S3 как у №1",
+  "source": "2d-video/projects/lab_lift(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_lift.py, сборка C:/M1lash/Работа/2d/lab_lift/build.sh; check.py 0 fail; финал C:/M1lash/Готово/2026-12-10_lab/",
+  "facts": "CBS News (NYT), Mental Floss, Newser: в США кнопка закрытия дверей часто не ускоряет закрытие (ADA 1990), работает в режиме пожарных/обслуживания с ключом",
+  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), autonomy full + «делай второй эксперимент на 10.12» 05.12",
+  "channel": "M1lash Lab UCRg-m8DWzTdtmcukL-6kOoQ",
+  "youtube_id": "udqNPi-vdVo",
+  "url": "https://youtube.com/shorts/udqNPi-vdVo",
+  "title": "Кнопка «закрыть двери» в лифте не работает? 💀 #shorts",
+  "playlist": "Эксперименты: формат",
+  "voice": "jobs/voice/lab_lift_main.json, qwen3-tts-local denis, ASR 4/4",
+  "duration_s": 20.84
+ },
+ {
+  "status": "scheduled",
+  "publish_at": "2026-12-10T14:00:00+02:00",
+  "category": "Образование",
+  "made_for_kids": false,
+  "ai_disclosure": "Нет (стилизованная рисовка: фоны локальный SDXL, герои кодом)",
+  "experiment": "Лаборатория №2: формат «почему так» (реальный факт, ≥2 источника) вместо выдуманного скетча; стиль S3 как у №1",
+  "source": "2d-video/projects/lab_lift(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_lift.py, сборка C:/M1lash/Работа/2d/lab_lift/build.sh; check.py 0 fail; финал C:/M1lash/Готово/2026-12-10_lab/",
+  "facts": "CBS News (NYT), Mental Floss, Newser: в США кнопка закрытия дверей часто не ускоряет закрытие (ADA 1990), работает в режиме пожарных/обслуживания с ключом",
+  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), autonomy full + «делай второй эксперимент на 10.12» 05.12",
+  "channel": "M1lash Lab EN UCEWqu8wNiXiZiY1ibpBUSSw",
+  "youtube_id": "fSzAKiL_Opg",
+  "url": "https://youtube.com/shorts/fSzAKiL_Opg",
+  "title": "The elevator \"close door\" button is fake? 💀 #shorts",
+  "playlist": "Experiments: format",
+  "voice": "jobs/voice/lab_lift_en.json, qwen3-tts-local denis language en, ASR 4/4",
+  "duration_s": 21.28
+ }
+]

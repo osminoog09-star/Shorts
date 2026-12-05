@@ -1,0 +1,12 @@
+{
+  "job_id": "lab_lift_en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "language": "en",
+  "utterances": [
+    {"id": "l1", "text": "Come on! Close already!", "rate": 1.04, "asr_text_aliases": ["Come on, close already!", "Come on. Close already."]},
+    {"id": "l2", "text": "Wait, what? I've pressed it for years!", "rate": 1.04, "asr_text_aliases": ["Wait, what? I pressed it for years!", "Wait what, I've pressed it for years."]},
+    {"id": "l3", "text": "Then what's it for?", "rate": 1.0, "asr_text_aliases": ["Then what is it for?", "Then what's it for."]},
+    {"id": "l4", "text": "I'm pressing it anyway.", "rate": 1.0, "asr_text_aliases": ["I'm pressing it anyway!", "I am pressing it anyway."]}
+  ]
+}
