@@ -27,10 +27,7 @@
 
 ## Claude
 
-### Лаборатория, эксперимент 1 «10 000 шагов лёжа» (S3 комикс) · начато 05.12 18:30 · обновлено 05.12 19:40
-- Готово: голос RU/EN (ASR 4/4), assemble RU 21.18 с / EN 21.63 с (`C:\M1lash\Работа\2d\lab_shagi\assemble.py`), проекты `2d-video/projects/lab_shagi(_en)`, паспорт `publishing/lab/lab_shagi.json`.
-- Ждёт: SDXL-фоны (`python -I tools/style_test/sdxl_plates_lab_shagi.py`; при запущенной игре Дениса GPU не трогать) → копия в lab_shagi_en/assets.
-- **Следующий шаг:** `bash C:/M1lash/Работа/2d/lab_shagi/build.sh lab_shagi` → кадры/look → правки → то же для lab_shagi_en → заливка в Studio M1lash Lab (UCRg-m8DWzTdtmcukL-6kOoQ) и Lab EN (UCEWqu8wNiXiZiY1ibpBUSSw), вт 08.12 13:00.
+_Пусто. Лаборатория №1 закрыта: cpn1Oex8SyU / N60sQ0T8ELY на 08.12 13:00 (HANDOFF 05.12)._
 
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
 

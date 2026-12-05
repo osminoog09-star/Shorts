@@ -1,0 +1,36 @@
+[
+ {
+  "status": "scheduled",
+  "publish_at": "2026-12-08T13:00:00+02:00",
+  "category": "Юмор",
+  "made_for_kids": false,
+  "ai_disclosure": "Нет (стилизованная рисовка: фоны локальный SDXL, герои кодом)",
+  "experiment": "Лаборатория №1: стиль S3 комикс/стикеры (одна переменная)",
+  "source": "2d-video/projects/lab_shagi(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_shagi.py, сборка C:/M1lash/Работа/2d/lab_shagi/build.sh; check.py 0 fail; финал C:/M1lash/Готово/2026-12-08_lab/",
+  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), autonomy full + «Да, делай» 05.12",
+  "channel": "M1lash Lab UCRg-m8DWzTdtmcukL-6kOoQ",
+  "youtube_id": "cpn1Oex8SyU",
+  "url": "https://youtube.com/shorts/cpn1Oex8SyU",
+  "title": "Накрутил 10 000 шагов лёжа. Часы сдали 💀 #shorts",
+  "playlist": "Эксперименты: стиль",
+  "voice": "jobs/voice/lab_shagi_main.json, qwen3-tts-local denis, ASR 4/4",
+  "duration_s": 21.18
+ },
+ {
+  "status": "scheduled",
+  "publish_at": "2026-12-08T13:00:00+02:00",
+  "category": "Юмор",
+  "made_for_kids": false,
+  "ai_disclosure": "Нет (стилизованная рисовка: фоны локальный SDXL, герои кодом)",
+  "experiment": "Лаборатория №1: стиль S3 комикс/стикеры (одна переменная)",
+  "source": "2d-video/projects/lab_shagi(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_shagi.py, сборка C:/M1lash/Работа/2d/lab_shagi/build.sh; check.py 0 fail; финал C:/M1lash/Готово/2026-12-08_lab/",
+  "uploaded_via": "YouTube Studio in owner's Chrome (Claude in Chrome), autonomy full + «Да, делай» 05.12",
+  "channel": "M1lash Lab EN UCEWqu8wNiXiZiY1ibpBUSSw",
+  "youtube_id": "N60sQ0T8ELY",
+  "url": "https://youtube.com/shorts/N60sQ0T8ELY",
+  "title": "Tried to hit 10,000 steps from the couch 💀 #shorts",
+  "playlist": "Experiments: style",
+  "voice": "jobs/voice/lab_shagi_en.json, qwen3-tts-local denis language en, ASR 4/4",
+  "duration_s": 21.63
+ }
+]
