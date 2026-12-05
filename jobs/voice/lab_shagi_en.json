@@ -1,0 +1,12 @@
+{
+  "job_id": "lab_shagi_en",
+  "language": "en",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    {"id": "l1", "text": "Ten more steps and I'm an athlete!", "rate": 1.04, "asr_text_aliases": ["10 more steps and I'm an athlete!", "Ten more steps and I'm an athlete."]},
+    {"id": "l2", "text": "Wait, what? How did you know?!", "rate": 1.04, "asr_text_aliases": ["Wait, what? How did you know?"]},
+    {"id": "l3", "text": "Fine. Whiskers, get to work!", "rate": 1.04, "asr_text_aliases": ["Fine, Whiskers, get to work!", "Fine. Whiskers, get to work."]},
+    {"id": "l4", "text": "I'm the owner here!", "rate": 1.04, "asr_text_aliases": ["I'm the owner here."]}
+  ]
+}
