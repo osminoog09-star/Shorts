@@ -2,6 +2,19 @@
   "schema_version": 1,
   "entries": [
     {
+      "id": "20261206_final_qa_finish_false_ok",
+      "project": "studio_local_export",
+      "issue": "Команда finish могла напечатать FINISH_OK при ошибке технического check.py.",
+      "cause": "Возврат и машинный результат рендера проверок не использовались как обязательный барьер.",
+      "fix": "Проверять статус и строки check.py, полный декод и новый контакт-лист; привязать технический результат к SHA-256 финального MP4.",
+      "status": "verified",
+      "evidence": "skills/m1lash-studio/references/final-delivery-qa.md",
+      "acceptance": "Восемь unit-тестов; синтетические MP4 9:16 и 16:9 с реальным FFmpeg; неверный профиль и изменённый SHA отклонены.",
+      "owner_review": "pending",
+      "audience_effect": "unknown",
+      "regression": "Технический PASS не заменяет просмотр/прослушивание. Повторять проверку после пересборки."
+    },
+    {
       "id": "FILMMULT-DARKSUN-ART-GATE",
       "project": "dark_suns_promo_20261106",
       "issue": "Несмотря на живую движение техники и героя, 7 сцен упрощены: несколько раз повторяется круглый затвор, лицо и кисть мало анимированы, город не ощущается полностью обитаемым.",

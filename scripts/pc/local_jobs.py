@@ -9,6 +9,7 @@
                python scripts/pc/local_jobs.py voice  --job jobs/voice/<id>.json --out <папка>
                python scripts/pc/local_jobs.py render --project mini --size 1080x1920 --fps 30 --out <mp4> [--root longform/smart-strike]
                python scripts/pc/local_jobs.py finish --body <mp4> --out <mp4> [--vertical]   (концовка v7 + check.py + look.py)
+               python scripts/pc/local_jobs.py qa --input <mp4> --platform shorts|youtube [--verify-only]
 Личный образец голоса: C:\\M1lash\\private\\voice_ref (или M1LASH_VOICE_REF); если пусто — забирается из приватного Drive
 (scripts/voice_private_io.py fetch, нужны те же переменные, что в Actions). В Git не попадает никогда.
 """
@@ -98,6 +99,112 @@ def render(a):
     print("RENDER_OK", a.out)
 
 
+def sha256_file(path):
+    import hashlib
+    digest = hashlib.sha256()
+    with Path(path).open("rb") as src:
+        for chunk in iter(lambda: src.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def qa_directory(mp4):
+    return mp4.with_name(mp4.stem + "_qa")
+
+
+def final_qa(mp4, platform, *, verify_only=False):
+    """Technical result for the bytes at this path, not artistic approval."""
+    mp4 = Path(mp4).resolve()
+    qa = qa_directory(mp4)
+    receipt = qa / "final_technical.json"
+    if verify_only:
+        try:
+            previous = json.loads(receipt.read_text(encoding="utf-8"))
+            current_sha = sha256_file(mp4)
+        except (OSError, ValueError) as err:
+            sys.exit(f"QA FAIL: нет доступной проверки финального файла ({err})")
+        if (not isinstance(previous, dict) or previous.get("status") != "technical_pass"
+                or previous.get("full_decode") is not True or previous.get("platform") != platform
+                or previous.get("sha256") != current_sha):
+            sys.exit("QA FAIL: версия или профиль MP4 изменились, запусти qa заново")
+        return qa
+
+    qa.mkdir(parents=True, exist_ok=True)
+    state = {"status": "in_progress", "platform": platform, "scope": "technical_only"}
+
+    def save():
+        tmp = receipt.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(receipt)
+
+    save()
+    try:
+        state["sha256"] = sha256_file(mp4)
+        tools = "skills/ext/ffmpeg-skill/scripts"
+        result = subprocess.run(
+            [sys.executable, f"{tools}/check.py", str(mp4), "--platform", platform,
+             "--aspect", "9:16" if platform == "shorts" else "16:9", "--content", "--json"],
+            cwd=REPO, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3600,
+        )
+        (qa / "check.json").write_text(result.stdout, encoding="utf-8")
+        (qa / "check.stderr.log").write_text(result.stderr, encoding="utf-8")
+        if result.returncode:
+            raise ValueError(f"check.py exit {result.returncode}; смотри check.json и check.stderr.log")
+        report = json.loads(result.stdout)
+        if (not isinstance(report, dict) or report.get("ok") is not True
+                or type(report.get("failed")) is not int or report["failed"] != 0
+                or not isinstance(report.get("checks"), list) or not report["checks"]
+                or any(not isinstance(row, dict) or row.get("status") not in {"PASS", "WARN"}
+                       for row in report["checks"])):
+            raise ValueError("check.py не выдал подтверждённый PASS, смотри check.json")
+        state["warnings"] = sum(row["status"] == "WARN" for row in report["checks"])
+
+        decode = subprocess.run(
+            ["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-i", str(mp4),
+             "-map", "0:v:0", "-map", "0:a:0", "-f", "null", "-"],
+            cwd=REPO, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=3600,
+        )
+        (qa / "decode.stderr.log").write_text(decode.stderr, encoding="utf-8")
+        if decode.returncode:
+            raise ValueError(f"полный decode не прошёл (exit {decode.returncode}); смотри decode.stderr.log")
+        state["full_decode"] = True
+
+        sheets = [("look_sheet.png", [])]
+        if platform == "shorts":
+            sheets.append(("look_safe.png", ["--safe", "shorts"]))
+        for name, options in sheets:
+            sheet = qa / name
+            # A unique staged name prevents accepting a stale PNG after a partial run.
+            import tempfile
+            with tempfile.TemporaryDirectory(dir=qa) as work:
+                candidate = Path(work) / name
+                look = subprocess.run(
+                    [sys.executable, f"{tools}/look.py", str(mp4), "--tiles", "4x3",
+                     "--width", "1600", *options, "-o", str(candidate)],
+                    cwd=REPO, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300,
+                )
+                (qa / (name + ".log")).write_text(look.stdout + look.stderr, encoding="utf-8")
+                if look.returncode or not candidate.is_file() or candidate.stat().st_size == 0:
+                    raise ValueError(f"контакт-лист {name} не создан, смотри {name}.log")
+                candidate.replace(sheet)
+        if sha256_file(mp4) != state["sha256"]:
+            raise ValueError("MP4 изменился во время проверки")
+        state["status"] = "technical_pass"
+        state["artistic_review"] = "pending"
+        save()
+    except (OSError, ValueError, subprocess.SubprocessError) as err:
+        state["status"] = "failed"
+        state["error"] = str(err)
+        save()
+        sys.exit(f"QA FAIL: {err}; отчёты: {qa}")
+    return qa
+
+
+def qa_command(a):
+    qa = final_qa(a.input, a.platform, verify_only=a.verify_only)
+    print("TECHNICAL_QA_OK · художественный просмотр отдельно:", qa)
+
+
 def finish(a):
     if not local_outro():  # нет локальной копии — как в Actions, из приватного Drive (нужны секреты)
         run([sys.executable, "scripts/fetch_outro.py"])
@@ -108,13 +215,8 @@ def finish(a):
     else:
         args += ["--horizontal"]
     run(args)
-    qa = Path(a.out).with_suffix("")
-    qa = qa.parent / (qa.name + "_qa"); qa.mkdir(exist_ok=True)
-    plat = "youtube-shorts" if a.vertical else "youtube"
-    r = subprocess.run([sys.executable, "skills/ext/ffmpeg-skill/scripts/check.py", a.out, "--platform", plat, "--json"], cwd=REPO, capture_output=True, text=True)
-    (qa / "check.json").write_text(r.stdout, encoding="utf-8")
-    run([sys.executable, "skills/ext/ffmpeg-skill/scripts/look.py", a.out, "--tiles", "4x3", "--width", "1600", "--overwrite", "-o", qa / "look_sheet.png"])
-    print("FINISH_OK", a.out, "QA:", qa)
+    qa = final_qa(a.out, "shorts" if a.vertical else "youtube")
+    print("FINISH_OK · техническая проверка; просмотр отдельно:", a.out, "QA:", qa)
 
 
 def publish(a):
@@ -164,13 +266,16 @@ def main():
     r.add_argument("--size", default="1080x1920"); r.add_argument("--fps", default="30"); r.add_argument("--workers", default="")
     r.add_argument("--root", default="longform/smart-strike")
     f = sub.add_parser("finish"); f.add_argument("--body", required=True); f.add_argument("--out", required=True); f.add_argument("--vertical", action="store_true")
+    q = sub.add_parser("qa"); q.add_argument("--input", required=True)
+    q.add_argument("--platform", required=True, choices=["shorts", "youtube"])
+    q.add_argument("--verify-only", action="store_true")
     pb = sub.add_parser("publish"); pb.add_argument("--mp4", required=True); pb.add_argument("--manifest", required=True)
     pb.add_argument("--repo", default="osminoog09-star/Shorts")
     a = ap.parse_args()
     if a.cmd == "where":
         print(where())
     else:
-        {"voice": voice, "render": render, "finish": finish, "publish": publish}[a.cmd](a)
+        {"voice": voice, "render": render, "finish": finish, "qa": qa_command, "publish": publish}[a.cmd](a)
 
 
 if __name__ == "__main__":
