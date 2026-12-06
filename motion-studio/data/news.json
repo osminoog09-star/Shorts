@@ -1,12 +1,66 @@
 {
   "status": "success",
-  "updated_at": "2026-12-05T15:36:31.917161Z",
-  "last_attempt_at": "2026-12-05T15:36:31.917161Z",
+  "updated_at": "2026-12-06T00:02:12.899371Z",
+  "last_attempt_at": "2026-12-06T00:02:12.899371Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "ea1ea82aff364a7e6d",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-05T22:46:47Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f26e82e70007adcc15",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-05T20:24:32Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "30dcb36e482c690499",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-05T20:22:40Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5eba77a44ffc04eb19",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-05T19:49:32Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5b5935909a68680576",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-05T18:51:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d713d88d2fef15b855",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-05T16:45:11Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "9f4c5b3a363371b36c",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -18,7 +72,7 @@
     },
     {
       "id": "202fd79d315ecc8427",
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "category": "technology",
       "source": "Ars Technica",
@@ -671,60 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-02T21:41:40Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "92c8a776335a37becf",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-02T20:46:53Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9d8f863aee94bf5bc6",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-02T20:35:19Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a391007f29d10a7fb4",
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-02T20:22:56Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d2fdc11d0eb5e02527",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-02T19:29:16Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ace6b6732f4a34e3a1",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-02T19:21:36Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d7a4a1e1febff055c3",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-02T19:01:43Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
