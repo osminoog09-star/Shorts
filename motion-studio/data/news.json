@@ -1,12 +1,21 @@
 {
   "status": "success",
-  "updated_at": "2026-12-06T00:02:12.899371Z",
-  "last_attempt_at": "2026-12-06T00:02:12.899371Z",
+  "updated_at": "2026-12-06T15:38:51.981433Z",
+  "last_attempt_at": "2026-12-06T15:38:51.981433Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "5211b32952c28a8174",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-06T12:15:42Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "ea1ea82aff364a7e6d",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -716,15 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-02T21:59:12Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8f47249cbefc4a269d",
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-02T21:41:40Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
