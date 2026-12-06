@@ -84,6 +84,8 @@ def receipts():
     by_id = {}
     for f in sorted((ROOT / "publishing" / "receipts").glob("*.json")):
         r = jload(f.relative_to(ROOT), {}) or {}
+        if isinstance(r, list):  # lab receipts hold several uploads (RU/EN, re-uploads): take the latest dict
+            r = next((x for x in reversed(r) if isinstance(x, dict)), {})
         vid = r.get("youtube_id") or r.get("video_id")
         if not vid:
             continue

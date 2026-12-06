@@ -1,0 +1,20 @@
+{
+  "job_id": "big_ben_en_p2",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l9",
+      "text": "So nobody takes the clock apart. They just add or remove pennies.",
+      "rate": 1.06,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l10",
+      "text": "Would you trust time to a penny?",
+      "rate": 1.02,
+      "asr_text_aliases": []
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}

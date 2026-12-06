@@ -1,0 +1,63 @@
+{
+  "job_id": "big_ben_en_p1",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Big Ben gets fixed with a penny.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l2",
+      "text": "The world's most famous clock isn't adjusted with a screwdriver, but with old pennies.",
+      "rate": 1.06,
+      "asr_text_aliases": [
+        "The world's most famous clock is not adjusted with a screwdriver, but with old pennies."
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "The huge pendulum has a tiny shelf.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l4",
+      "text": "Add one penny, and the clock gains four tenths of a second a day.",
+      "rate": 1.06,
+      "asr_text_aliases": [
+        "Add one penny and the clock gains 0.4 seconds a day.",
+        "Add one penny, and the clock gains four-tenths of a second a day."
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "Take it off, and it runs slow again.",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l6",
+      "text": "How does a coin speed up a giant like that?",
+      "rate": 1.04,
+      "asr_text_aliases": []
+    },
+    {
+      "id": "l7",
+      "text": "It raises the pendulum's centre of mass, just a little.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "It raises the pendulum's center of mass, just a little."
+      ]
+    },
+    {
+      "id": "l8",
+      "text": "The pendulum acts a bit shorter, and a shorter pendulum swings faster.",
+      "rate": 1.06,
+      "asr_text_aliases": []
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}

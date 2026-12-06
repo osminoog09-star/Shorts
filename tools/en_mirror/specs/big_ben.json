@@ -1,0 +1,82 @@
+{
+ "slug": "big_ben",
+ "title": "A penny fixes Big Ben",
+ "retime": true,
+ "strings": {
+  "'МОНЕТКА ЧИНИТ БИГ-БЕН'": "'A PENNY FIXES BIG BEN'",
+  "'Доверили бы время'": "'Would you trust time'",
+  "'монетке?'": "'to a penny?'",
+  "'БИГ-БЕН'": "'BIG BEN'",
+  "'Лондон'": "'London'",
+  "'ПОЛОЧКА'": "'TINY SHELF'",
+  "'+0,4 с'": "'+0.4 s'",
+  "'−0,4 с'": "'−0.4 s'",
+  "'за сутки'": "'per day'",
+  "'ЦЕНТР ТЯЖЕСТИ'": "'CENTRE OF MASS'",
+  "'чуть выше'": "'a bit higher'",
+  "'ДЛИННЫЙ'": "'LONG'",
+  "'КОРОЧЕ'": "'SHORTER'",
+  "'БЫСТРЕЕ'": "'FASTER'",
+  "'НЕ РАЗБИРАЮТ'": "'NO TOOLS'",
+  "'кладут или снимают пенни'": "'just add or remove a penny'"
+ },
+ "lines": {
+  "l1": {
+   "text": "Big Ben gets fixed with a penny.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "The world's most famous clock isn't adjusted with a screwdriver, but with old pennies.",
+   "aliases": [
+    "The world's most famous clock is not adjusted with a screwdriver, but with old pennies."
+   ],
+   "rate": 1.06
+  },
+  "l3": {
+   "text": "The huge pendulum has a tiny shelf.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l4": {
+   "text": "Add one penny, and the clock gains four tenths of a second a day.",
+   "aliases": [
+    "Add one penny and the clock gains 0.4 seconds a day.",
+    "Add one penny, and the clock gains four-tenths of a second a day."
+   ],
+   "rate": 1.06
+  },
+  "l5": {
+   "text": "Take it off, and it runs slow again.",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l6": {
+   "text": "How does a coin speed up a giant like that?",
+   "aliases": [],
+   "rate": 1.04
+  },
+  "l7": {
+   "text": "It raises the pendulum's centre of mass, just a little.",
+   "aliases": [
+    "It raises the pendulum's center of mass, just a little."
+   ],
+   "rate": 1.04
+  },
+  "l8": {
+   "text": "The pendulum acts a bit shorter, and a shorter pendulum swings faster.",
+   "aliases": [],
+   "rate": 1.06
+  },
+  "l9": {
+   "text": "So nobody takes the clock apart. They just add or remove pennies.",
+   "aliases": [],
+   "rate": 1.06
+  },
+  "l10": {
+   "text": "Would you trust time to a penny?",
+   "aliases": [],
+   "rate": 1.02
+  }
+ }
+}

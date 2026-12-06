@@ -59,11 +59,16 @@ def voice(s):
     merged = []
     for n, chunk in enumerate(parts):
         suf = "" if len(parts) == 1 else f"_p{n + 1}"
-        job = {"job_id": s["slug"] + "_en" + suf, "language": "en", "speaker": "denis", "voice_id": "denis-qwen3tts-reference-v1", "utterances": chunk}
+        denis = s.get("voice") == "denis"  # AGENTS §3 (05.12): new videos use studio voice E; "denis" only for old films voiced by Denis
+        job = {"job_id": s["slug"] + "_en" + suf, "language": "en", "utterances": chunk,
+               **({"speaker": "denis", "voice_id": "denis-qwen3tts-reference-v1"} if denis else {"speaker": "voice_e", "voice_id": "m1lash-voice-e-v1"})}
         jp = REPO / "jobs/voice" / f"{s['slug']}_en{suf}.json"
         jp.write_text(json.dumps(job, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         po = out if len(parts) == 1 else out / f"p{n + 1}"
-        sh([sys.executable, "scripts/pc/local_jobs.py", "voice", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
+        if denis:
+            sh([sys.executable, "scripts/pc/local_jobs.py", "voice", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
+        else:
+            sh([sys.executable, "-I", "scripts/studio_voice_tts.py", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
         for u in json.loads((po / "manifest.json").read_text(encoding="utf-8"))["utterances"]:
             if len(parts) > 1:
                 u["source_file"] = f"p{n + 1}/" + u["source_file"]

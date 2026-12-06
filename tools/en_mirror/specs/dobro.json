@@ -1,3 +1,11 @@
-{"slug": "dobro", "title": "Kind for no reason",
- "strings": {"'Будь добрым просто так'": "'Be kind for no reason'", "'КАРТА'": "'MAP'", "'ДОБРО ПОЖАЛОВАТЬ ДОМОЙ!'": "'WELCOME HOME!'"},
- "lines": {}}
+{
+ "slug": "dobro",
+ "title": "Kind for no reason",
+ "strings": {
+  "'Будь добрым просто так'": "'Be kind for no reason'",
+  "'КАРТА'": "'MAP'",
+  "'ДОБРО ПОЖАЛОВАТЬ ДОМОЙ!'": "'WELCOME HOME!'"
+ },
+ "lines": {},
+ "voice": "denis"
+}
