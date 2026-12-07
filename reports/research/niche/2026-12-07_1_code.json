@@ -1,0 +1,128 @@
+{
+  "status": "ok",
+  "collected_at": "2026-12-07T16:54:53.449615Z",
+  "untrusted_external_data": true,
+  "search_config": {
+    "mode": "discover",
+    "production_track": "code",
+    "ai_focus": false,
+    "topic": null,
+    "channel_target": null,
+    "format": "shorts",
+    "exclude_clips_vlogs": true,
+    "subscribers": {
+      "min": null,
+      "max": 100000,
+      "allow_hidden": false
+    },
+    "views": {
+      "min": 100000,
+      "max": null
+    },
+    "published_window": {
+      "within_days": 30,
+      "after": null,
+      "before": null
+    },
+    "channel_age": {
+      "max_days": null,
+      "created_after": null,
+      "created_before": null
+    },
+    "channel_videos": {
+      "min": null,
+      "max": null
+    },
+    "breakout_thresholds": {
+      "min_views_to_subs_ratio": null,
+      "min_avg_views_per_day": null,
+      "min_successful_recent_uploads": null,
+      "min_median_recent_views": null
+    },
+    "content_language": "ru",
+    "qualitative_filters": {
+      "production_method": "code",
+      "automation_potential": "any",
+      "production_complexity": "any",
+      "topic_refinement": null
+    },
+    "budget": {
+      "depth": "quick",
+      "max_search_requests": 5,
+      "max_results": 10
+    }
+  },
+  "queries_executed": [
+    "what if animation #shorts",
+    "math visualization #shorts",
+    "bouncing ball #shorts",
+    "map animation #shorts",
+    "psychology facts #shorts"
+  ],
+  "stats": {
+    "discovered_videos": 250,
+    "discovered_channels": 166,
+    "qualified_channels": 0,
+    "returned_channels": 0,
+    "rejection_summary": {
+      "content_language_mismatch:en!=ru": 190,
+      "content_language_mismatch:hi!=ru": 37,
+      "content_language_mismatch:id!=ru": 7,
+      "subscribers_above_max:11200000>100000": 3,
+      "subscribers_above_max:297000>100000": 3,
+      "subscribers_above_max:118000>100000": 3,
+      "content_language_mismatch:pt!=ru": 3,
+      "content_language_mismatch:es!=ru": 3,
+      "subscribers_above_max:305000>100000": 2,
+      "subscribers_above_max:286000>100000": 2
+    }
+  },
+  "budget": {
+    "quota_units_used": 509,
+    "quota_budget_limit": 700,
+    "search_requests_used": 5,
+    "search_requests_limit": 5,
+    "requests_by_endpoint": {
+      "search": 5,
+      "videos": 5,
+      "channels": 4,
+      "playlistItems": 0
+    },
+    "failed_requests": 0,
+    "cache_hits": 0,
+    "cache_misses": 14,
+    "budget_exhausted": false,
+    "budget_exhausted_reason": null,
+    "official_quota_note": "Official costs: search.list=100 units, videos.list/channels.list/playlistItems.list=1 unit each (default project pool: 10,000 units/day; search.list default bucket: 100 calls/day)."
+  },
+  "niche_entry_verdict": {
+    "entry_rating_10": 0.0,
+    "verdict_code": "needs_validation",
+    "verdict_ru": "Недостаточно данных — проверьте фильтры или расширьте поиск",
+    "verdict_en": "Insufficient data — adjust filters or widen discovery",
+    "strong_candidates_count": 0,
+    "repeatable_channels_count": 0,
+    "young_breakouts_count": 0,
+    "positive_signals": [],
+    "caution_signals": [
+      "No channels passed the active strict filters in this sample."
+    ],
+    "competition_note": "Zero matches in a narrow budgeted search does NOT imply low or high market competition.",
+    "note": "Research heuristic only — not a probability of success or guaranteed monetization."
+  },
+  "candidates": [],
+  "relaxation_suggestions": [
+    "Relax content language filter (many creators leave API language tags unset; 250 excluded).",
+    "Increase max subscribers from 100,000 to 300,000 (59 candidates excluded).",
+    "Lower minimum views from 100,000 to 50,000 (50 candidates excluded)."
+  ],
+  "api_error": null,
+  "warnings": [],
+  "limitations": [
+    "YouTube Data API v3 has no native isShort boolean; Shorts are inferred from duration <= 180s and #shorts cues.",
+    "Public subscriberCount is rounded down to 3 significant figures by YouTube; hidden counts are never treated as zero.",
+    "Public videoCount includes public Shorts and long-form uploads, excluding private/unlisted videos.",
+    "avg_views_per_day_since_pub is lifetime average since publication, not instantaneous live velocity.",
+    "Metadata-only automation analysis is qualitative and cannot prove AI or code usage without media inspection."
+  ]
+}

@@ -1,0 +1,1712 @@
+{
+  "status": "ok",
+  "collected_at": "2026-12-07T16:54:58.004176Z",
+  "untrusted_external_data": true,
+  "search_config": {
+    "mode": "discover",
+    "production_track": "remotion",
+    "ai_focus": false,
+    "topic": null,
+    "channel_target": null,
+    "format": "shorts",
+    "exclude_clips_vlogs": true,
+    "subscribers": {
+      "min": null,
+      "max": 100000,
+      "allow_hidden": false
+    },
+    "views": {
+      "min": 100000,
+      "max": null
+    },
+    "published_window": {
+      "within_days": 30,
+      "after": null,
+      "before": null
+    },
+    "channel_age": {
+      "max_days": null,
+      "created_after": null,
+      "created_before": null
+    },
+    "channel_videos": {
+      "min": null,
+      "max": null
+    },
+    "breakout_thresholds": {
+      "min_views_to_subs_ratio": null,
+      "min_avg_views_per_day": null,
+      "min_successful_recent_uploads": null,
+      "min_median_recent_views": null
+    },
+    "content_language": "any",
+    "qualitative_filters": {
+      "production_method": "code",
+      "automation_potential": "any",
+      "production_complexity": "any",
+      "topic_refinement": null
+    },
+    "budget": {
+      "depth": "quick",
+      "max_search_requests": 5,
+      "max_results": 10
+    }
+  },
+  "queries_executed": [
+    "what if animation #shorts",
+    "psychology facts #shorts",
+    "map animation #shorts",
+    "guess the country #shorts",
+    "math visualization #shorts"
+  ],
+  "stats": {
+    "discovered_videos": 510,
+    "discovered_channels": 160,
+    "qualified_channels": 20,
+    "returned_channels": 10,
+    "rejection_summary": {
+      "subscribers_above_max:113000>100000": 5,
+      "subscribers_above_max:1230000>100000": 4,
+      "subscribers_above_max:2560000>100000": 3,
+      "subscribers_above_max:297000>100000": 3,
+      "subscribers_above_max:11200000>100000": 2,
+      "subscribers_above_max:146000>100000": 2,
+      "subscribers_above_max:104000>100000": 2,
+      "subscribers_above_max:864000>100000": 2,
+      "subscribers_above_max:112000>100000": 2,
+      "subscribers_above_max:123000>100000": 1
+    }
+  },
+  "budget": {
+    "quota_units_used": 535,
+    "quota_budget_limit": 700,
+    "search_requests_used": 5,
+    "search_requests_limit": 5,
+    "requests_by_endpoint": {
+      "search": 5,
+      "videos": 11,
+      "channels": 4,
+      "playlistItems": 20
+    },
+    "failed_requests": 0,
+    "cache_hits": 0,
+    "cache_misses": 40,
+    "budget_exhausted": false,
+    "budget_exhausted_reason": null,
+    "official_quota_note": "Official costs: search.list=100 units, videos.list/channels.list/playlistItems.list=1 unit each (default project pool: 10,000 units/day; search.list default bucket: 100 calls/day)."
+  },
+  "niche_entry_verdict": {
+    "entry_rating_10": 8.7,
+    "verdict_code": "worth_testing",
+    "verdict_ru": "Хорошо для входа — стоит запускать тест (5–10 роликов)",
+    "verdict_en": "Good to enter — worth running a small 5-10 video test",
+    "strong_candidates_count": 8,
+    "repeatable_channels_count": 3,
+    "young_breakouts_count": 5,
+    "positive_signals": [
+      "8 of 10 shortlisted channels show strong entry signals",
+      "3 channels show repeatable multi-video traction (not single-hit spikes)",
+      "5 channels are <=90 days old and already breaking out"
+    ],
+    "caution_signals": [],
+    "competition_note": "Assess market competition separately; small API samples do not prove low competition.",
+    "note": "Research heuristic only — not a probability of success or guaranteed monetization."
+  },
+  "candidates": [
+    {
+      "channel": {
+        "channel_id": "UCIeB5unxYRSRvQWJ25asTiQ",
+        "title": "Sibling Mind",
+        "handle": "@siblingmind",
+        "url": "https://www.youtube.com/@siblingmind",
+        "published_at": "2026-11-18T03:13:12.490407Z",
+        "channel_age_days": 19,
+        "subscriber_count": 3550,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          3550,
+          3559
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 17,
+        "total_channel_views": 2877539,
+        "country": "US",
+        "default_language": null,
+        "description_snippet": "🧠 The psychology of siblings — oldest, middle, youngest, only child, twins. Short videos that explain why you are the way you are. New Short every day"
+      },
+      "best_video": {
+        "video_id": "aVY91Q1XdCA",
+        "url": "https://www.youtube.com/shorts/aVY91Q1XdCA",
+        "title": "If youre the oldest child how accurate was this Comment OLDEST",
+        "published_at": "2026-11-19T01:58:51Z",
+        "duration_seconds": 66,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 1055409,
+        "like_count": 32263,
+        "comment_count": 1052,
+        "content_language": "en",
+        "language_source": "api_video_language",
+        "tags": [],
+        "description_snippet": "#psychology #psychologyfacts #mindset #shorts"
+      },
+      "matched_videos_in_discovery": 4,
+      "metrics": {
+        "views_to_subs_ratio": 297.3,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 18.62,
+        "avg_views_per_day_since_pub": 56681.5,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 33419,
+        "max_recent_views": 1055409,
+        "avg_recent_views": 200776.3,
+        "successful_recent_uploads_count": 4,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.35,
+        "consistency_score": 0.482,
+        "recent_upload_frequency_per_week": 5.44,
+        "recent_strategy_start_date": "2026-11-19",
+        "possible_niche_pivot": false,
+        "niche_pivot_note": null
+      },
+      "recent_sample_videos": [
+        {
+          "title": "If youre the oldest and nobody checks on you how accurate was this Comment STRONG",
+          "views": 5905,
+          "duration_seconds": 66,
+          "published_at": "2026-12-07T02:27:53Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "If youre the only girl with brothers how accurate was this Comment SISTER",
+          "views": 213143,
+          "duration_seconds": 73,
+          "published_at": "2026-12-06T02:39:03Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "If youre the middle daughter how accurate was this Comment MIDDLE",
+          "views": 30507,
+          "duration_seconds": 72,
+          "published_at": "2026-12-05T01:39:03Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "If you were the last kid living at home how accurate was this Comment LAST.",
+          "views": 11949,
+          "duration_seconds": 63,
+          "published_at": "2026-12-04T03:48:00Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "If you were your parents practice kid how accurate was this Comment FIRST.",
+          "views": 36468,
+          "duration_seconds": 65,
+          "published_at": "2026-12-03T03:04:23Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "If youre the oldest child and always tired how accurate was this Comment TIRED",
+          "views": 23440,
+          "duration_seconds": 65,
+          "published_at": "2026-12-02T02:29:21Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (4 high-performing recent uploads; views/subs ratio 297.3).",
+      "deterministic_score": {
+        "deterministic_total": 51.2,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 26.7,
+          "breakout_max": 30.0,
+          "recent_performance": 14.4,
+          "recent_performance_max": 20.0,
+          "repeatability": 10.1,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.659,
+        "recurring_title_phrases": [
+          "how accurate",
+          "accurate comment",
+          "if youre",
+          "youre oldest",
+          "daughter how"
+        ],
+        "duration_stddev_seconds": 2.9,
+        "duration_cv": 0.043,
+        "duration_consistency": "tight",
+        "high_cadence_young_channel": true,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 10.0,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 8.5,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Young channel (19 days old) gaining rapid traction",
+          "Disproportionate reach (297x views-to-subscribers)",
+          "4 of 15 recent uploads passed the view benchmark"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UC6JSF1Axa6yHBGz9bQl0R7g",
+        "title": "House In Crisis",
+        "handle": "@house_in_crisis",
+        "url": "https://www.youtube.com/@house_in_crisis",
+        "published_at": "2007-08-16T21:35:02Z",
+        "channel_age_days": 7052,
+        "subscriber_count": 16300,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          16300,
+          16399
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 29,
+        "total_channel_views": 17854491,
+        "country": "US",
+        "default_language": null,
+        "description_snippet": "Hi! Welcome to my channel, where I post high quality 3D Blender Animations to make fantasy creatures come to LIFE! We cover all kinds of mythologies. But how would they even fit in our biological footprints? Each of our…"
+      },
+      "best_video": {
+        "video_id": "3T3bmYbIYdA",
+        "url": "https://www.youtube.com/shorts/3T3bmYbIYdA",
+        "title": "What If You Built A Horse With A Human Body!? 😳🐎 #shorts",
+        "published_at": "2026-11-14T04:54:31Z",
+        "duration_seconds": 77,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 5656135,
+        "like_count": 98115,
+        "comment_count": 350,
+        "content_language": "en",
+        "language_source": "api_audio_language",
+        "tags": [],
+        "description_snippet": ""
+      },
+      "matched_videos_in_discovery": 2,
+      "metrics": {
+        "views_to_subs_ratio": 347.0,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 23.5,
+        "avg_views_per_day_since_pub": 240686.6,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 347772,
+        "max_recent_views": 5656135,
+        "avg_recent_views": 1112864.6,
+        "successful_recent_uploads_count": 12,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.339,
+        "consistency_score": 0.497,
+        "recent_upload_frequency_per_week": 9.37,
+        "recent_strategy_start_date": "2026-11-14",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2007-08-16, but observed uploads start 2026-11-14 (7029 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "What If You Built A Lizard That Walks On Two Legs!? 😳🦎 #shorts",
+          "views": 361106,
+          "duration_seconds": 82,
+          "published_at": "2026-11-24T15:54:19Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "He Froze His Own Orange Trees Before The Frost Could 😳 #shorts",
+          "views": 37489,
+          "duration_seconds": 76,
+          "published_at": "2026-11-23T06:23:51Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If You Built A Lion That Walks On Two Legs!? 😳🦁 #shorts #usa",
+          "views": 347772,
+          "duration_seconds": 78,
+          "published_at": "2026-11-21T18:24:23Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "He Set His Own Field on Fire Before the Wildfire Could 😳 #shorts",
+          "views": 182969,
+          "duration_seconds": 70,
+          "published_at": "2026-11-20T13:00:43Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If You Built A Bull That Walks On Two Legs!? 😳🐂 #shorts",
+          "views": 3264652,
+          "duration_seconds": 74,
+          "published_at": "2026-11-20T05:17:34Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If You Built A Human With One Eye!? 😳👁️ #shorts",
+          "views": 107758,
+          "duration_seconds": 69,
+          "published_at": "2026-11-19T20:20:16Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "repeatable_high_performing_format",
+      "classification_reason": "12 of 15 recent uploads hit >= 100,000 views (median 347,772, top video share 34%).",
+      "deterministic_score": {
+        "deterministic_total": 57.2,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 24.9,
+          "breakout_max": 30.0,
+          "recent_performance": 19.3,
+          "recent_performance_max": 20.0,
+          "repeatability": 13.0,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.397,
+        "recurring_title_phrases": [
+          "what if",
+          "if built",
+          "walks two",
+          "two legs",
+          "his own"
+        ],
+        "duration_stddev_seconds": 4.1,
+        "duration_cv": 0.055,
+        "duration_consistency": "tight",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 6.6,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 8.1,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Repeatable format across multiple recent uploads",
+          "Disproportionate reach (347x views-to-subscribers)",
+          "12 of 15 recent uploads passed the view benchmark",
+          "Strong templated/pipeline fingerprint (6.6/10)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCCjU7zrgYTIXG6HcYlu_Pdg",
+        "title": "ScaryToonStoryOfficial",
+        "handle": "@scarytoonstoryofficial",
+        "url": "https://www.youtube.com/@scarytoonstoryofficial",
+        "published_at": "2026-10-31T05:05:35.259209Z",
+        "channel_age_days": 37,
+        "subscriber_count": 529,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          529,
+          529
+        ],
+        "subscriber_count_is_rounded": false,
+        "public_video_count": 26,
+        "total_channel_views": 899374,
+        "country": "IN",
+        "default_language": null,
+        "description_snippet": "👻 स्वागत है Scary Toon Story में! 😱 yaha apko new 2D horror cartoon animation mein story milegi.... 🔔 Subscribe Now – Scary Toon Story"
+      },
+      "best_video": {
+        "video_id": "J9bkuoSCQyM",
+        "url": "https://www.youtube.com/shorts/J9bkuoSCQyM",
+        "title": "Delhi to dwarka 🚩#shorts #dwarka #dwarkadhish #map #mapanimation #viralshorts",
+        "published_at": "2026-11-28T08:19:46Z",
+        "duration_seconds": 18,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 267145,
+        "like_count": null,
+        "comment_count": 9,
+        "content_language": "hi",
+        "language_source": "api_audio_language",
+        "tags": [
+          "shorts",
+          "dwarka",
+          "Dwarkadhish",
+          "Delhi to dwarka 🚩",
+          "viral shorts",
+          "map"
+        ],
+        "description_snippet": "Delhi to dwarka 🚩#shorts #dwarka #dwarkadhish #map #mapanimation #viralshorts"
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 505.0,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 9.36,
+        "avg_views_per_day_since_pub": 28541.1,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 12533,
+        "max_recent_views": 267145,
+        "avg_recent_views": 59633.4,
+        "successful_recent_uploads_count": 4,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.299,
+        "consistency_score": 0.457,
+        "recent_upload_frequency_per_week": 5.8,
+        "recent_strategy_start_date": "2026-11-19",
+        "possible_niche_pivot": false,
+        "niche_pivot_note": null
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Chennai to dwarka 🚩#song #dwarka #dwarkadhish #map #shorts",
+          "views": 8617,
+          "duration_seconds": 19,
+          "published_at": "2026-12-06T06:06:09Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Vasai-Virar to dwarka 🚩#song #dwarka #dwarkadhish #map #mapanimation #shorts #viralshorts",
+          "views": 12533,
+          "duration_seconds": 18,
+          "published_at": "2026-12-05T01:32:04Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Goa to dwarka 🚩#song #map #shorts #dwarka #dwarkadhish #viralshorts",
+          "views": 191164,
+          "duration_seconds": 18,
+          "published_at": "2026-12-04T01:32:07Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Navi Mumbai to dwarka 🚩#shorts #dwarka #dwarkadhish #map #mapanimation #viralshorts",
+          "views": 52221,
+          "duration_seconds": 18,
+          "published_at": "2026-12-03T01:32:21Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Surat to dwarka 🚩#dwarka #map #surat #song #mapanimation",
+          "views": 34031,
+          "duration_seconds": 18,
+          "published_at": "2026-12-02T01:41:12Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "New Delhi to dwarka 🚩#map #dwarkadhish #dwarka #mumbai #delhi #song",
+          "views": 151653,
+          "duration_seconds": 18,
+          "published_at": "2026-12-01T01:34:13Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (4 high-performing recent uploads; views/subs ratio 505.0).",
+      "deterministic_score": {
+        "deterministic_total": 51.4,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 30.0,
+          "breakout_max": 30.0,
+          "recent_performance": 11.5,
+          "recent_performance_max": 20.0,
+          "repeatability": 9.9,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.156,
+        "recurring_title_phrases": [
+          "mumbai dwarka",
+          "delhi dwarka",
+          "piche agayi"
+        ],
+        "duration_stddev_seconds": 5.3,
+        "duration_cv": 0.237,
+        "duration_consistency": "tight",
+        "high_cadence_young_channel": true,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 6.9,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 7.6,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Young channel (37 days old) gaining rapid traction",
+          "Disproportionate reach (505x views-to-subscribers)",
+          "4 of 15 recent uploads passed the view benchmark"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UC2G8WlzwDeWhcoApqAAlyzA",
+        "title": "Harus Tahu",
+        "handle": "@harus_thu",
+        "url": "https://www.youtube.com/@harus_thu",
+        "published_at": "2021-10-22T10:33:18.990715Z",
+        "channel_age_days": 1872,
+        "subscriber_count": 20000,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          20000,
+          20099
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 60,
+        "total_channel_views": 24679914,
+        "country": "ID",
+        "default_language": null,
+        "description_snippet": "Channel ini membahas tentang pengetahuan dan fakta unik"
+      },
+      "best_video": {
+        "video_id": "SIJSEoikl0E",
+        "url": "https://www.youtube.com/shorts/SIJSEoikl0E",
+        "title": "Ini Dia Negara Asal Merek Mobil Terkenal di Dunia!",
+        "published_at": "2026-11-13T06:11:18Z",
+        "duration_seconds": 72,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 3503653,
+        "like_count": 74212,
+        "comment_count": 1096,
+        "content_language": "id",
+        "language_source": "api_audio_language",
+        "tags": [],
+        "description_snippet": "📌 Jangan lupa tekan tombol like, komen dan subscribe biar tidak ketinggalan video terbaru! #shorts #mapanimation #map #geography #geografi #faktaunik #faktamena"
+      },
+      "matched_videos_in_discovery": 2,
+      "metrics": {
+        "views_to_subs_ratio": 175.18,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 24.45,
+        "avg_views_per_day_since_pub": 143298.7,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 518210,
+        "max_recent_views": 3890160,
+        "avg_recent_views": 1125729.3,
+        "successful_recent_uploads_count": 12,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.23,
+        "consistency_score": 0.517,
+        "recent_upload_frequency_per_week": 2.06,
+        "recent_strategy_start_date": "2026-10-17",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2021-10-22, but observed uploads start 2026-10-17 (1821 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Ini Dia Negara Asal Seluruh Merek Handphone Terkenal di Dunia!",
+          "views": 1020480,
+          "duration_seconds": 69,
+          "published_at": "2026-12-04T06:49:45Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Laut Ini Bakal Jadi Danau Kalau Selatnya Ketutup!",
+          "views": 1551320,
+          "duration_seconds": 69,
+          "published_at": "2026-12-01T06:07:01Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Negara negara Yang Hampir Bersentuhan Tapi Dipisahkan Selat Kecil!",
+          "views": 518210,
+          "duration_seconds": 68,
+          "published_at": "2026-11-28T12:43:37Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Negara negara Dengan Bentuk Paling Aneh di Bumi!",
+          "views": 3890160,
+          "duration_seconds": 65,
+          "published_at": "2026-11-24T08:22:25Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Ini Dia 5 Negara Yang Hampir Tertutup Oleh Satu Hal!",
+          "views": 446042,
+          "duration_seconds": 66,
+          "published_at": "2026-11-20T13:14:34Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Negara negara di Dunia Yang Tidak Mempunyai Sungai!",
+          "views": 1024715,
+          "duration_seconds": 58,
+          "published_at": "2026-11-17T07:45:16Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "repeatable_high_performing_format",
+      "classification_reason": "12 of 15 recent uploads hit >= 100,000 views (median 518,210, top video share 23%).",
+      "deterministic_score": {
+        "deterministic_total": 53.0,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 21.9,
+          "breakout_max": 30.0,
+          "recent_performance": 18.0,
+          "recent_performance_max": 20.0,
+          "repeatability": 13.1,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.17,
+        "recurring_title_phrases": [
+          "negara negara",
+          "negara yang",
+          "di dunia",
+          "ini dia",
+          "dia negara"
+        ],
+        "duration_stddev_seconds": 4.6,
+        "duration_cv": 0.07,
+        "duration_consistency": "tight",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 4.5,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 7.1,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Repeatable format across multiple recent uploads",
+          "Disproportionate reach (175x views-to-subscribers)",
+          "12 of 15 recent uploads passed the view benchmark",
+          "Tight video duration cluster (consistent repeatable structure)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCR2fdmvYdss-9xnpojpGXKg",
+        "title": "Dr. Tie",
+        "handle": "@dr.tie1",
+        "url": "https://www.youtube.com/@dr.tie1",
+        "published_at": "2014-05-23T17:11:41Z",
+        "channel_age_days": 4580,
+        "subscriber_count": 55200,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          55200,
+          55299
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 35,
+        "total_channel_views": 53475364,
+        "country": null,
+        "default_language": null,
+        "description_snippet": "Subscribe for more!!"
+      },
+      "best_video": {
+        "video_id": "DDPRBDir3uk",
+        "url": "https://www.youtube.com/shorts/DDPRBDir3uk",
+        "title": "What If You Built a Dog With 3 Heads?! 🐕😱 #shorts",
+        "published_at": "2026-11-10T15:07:44Z",
+        "duration_seconds": 77,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 10062264,
+        "like_count": 268493,
+        "comment_count": 984,
+        "content_language": "en",
+        "language_source": "api_audio_language",
+        "tags": [],
+        "description_snippet": ""
+      },
+      "matched_videos_in_discovery": 2,
+      "metrics": {
+        "views_to_subs_ratio": 182.29,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 27.07,
+        "avg_views_per_day_since_pub": 371712.7,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 14,
+        "format_scope_note": "computed on 14 recent shorts uploads",
+        "median_recent_views": 122798,
+        "max_recent_views": 2299125,
+        "avg_recent_views": 413226.1,
+        "successful_recent_uploads_count": 7,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.397,
+        "consistency_score": 0.509,
+        "recent_upload_frequency_per_week": 8.25,
+        "recent_strategy_start_date": "2026-11-26",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2014-05-23, but observed uploads start 2026-11-26 (4569 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Why Swooping to Grab a Cow Would Rip a Dragon's Shoulders Off 🐄🦴 #shorts",
+          "views": 850,
+          "duration_seconds": 72,
+          "published_at": "2026-12-07T16:06:03Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "How a Real Genie Could Actually Fit Inside a Tiny Lamp 🪔💨 #shorts",
+          "views": 32063,
+          "duration_seconds": 72,
+          "published_at": "2026-12-06T15:25:07Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "NEVER build a normal barn for a Pegasus 🪽🐴 #shorts",
+          "views": 148097,
+          "duration_seconds": 124,
+          "published_at": "2026-12-06T00:34:46Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "The Physics of Godzilla: Why He Would Crush Himself 🦖⚖️ #shorts",
+          "views": 53369,
+          "duration_seconds": 69,
+          "published_at": "2026-12-05T11:11:30Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Could Modern Fighter Jets Actually Beat a Real Dragon?! ✈️🐉 #shorts",
+          "views": 641782,
+          "duration_seconds": 71,
+          "published_at": "2026-12-04T20:24:07Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Why Cerberus Would Actually Melt in the Underworld 🌋🐕 #shorts",
+          "views": 147692,
+          "duration_seconds": 93,
+          "published_at": "2026-12-04T10:33:03Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "repeatable_high_performing_format",
+      "classification_reason": "7 of 14 recent uploads hit >= 100,000 views (median 122,798, top video share 40%).",
+      "deterministic_score": {
+        "deterministic_total": 52.5,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 20.0,
+          "breakout_max": 30.0,
+          "recent_performance": 19.4,
+          "recent_performance_max": 20.0,
+          "repeatability": 13.1,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.143,
+        "recurring_title_phrases": [
+          "what if",
+          "if built",
+          "could actually",
+          "built real"
+        ],
+        "duration_stddev_seconds": 13.6,
+        "duration_cv": 0.168,
+        "duration_consistency": "tight",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 4.3,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 6.9,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Repeatable format across multiple recent uploads",
+          "Disproportionate reach (182x views-to-subscribers)",
+          "7 of 14 recent uploads passed the view benchmark",
+          "Tight video duration cluster (consistent repeatable structure)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCyqRBTBqDiUT3I5eD5NSm_g",
+        "title": "Ak Facts Yt",
+        "handle": "@akfactsyt7098",
+        "url": "https://www.youtube.com/@akfactsyt7098",
+        "published_at": "2021-12-21T15:34:22.893598Z",
+        "channel_age_days": 1812,
+        "subscriber_count": 27400,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          27400,
+          27499
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 643,
+        "total_channel_views": 16143465,
+        "country": "IN",
+        "default_language": null,
+        "description_snippet": "\"Every video unveils a mystery, every fact hides an untold story! Dive into the world of the most mind-blowing, mysterious, and unbelievable facts that will leave you amazed! 📝 Unheard Facts 📑 Mysterious Stories 📃 Mind-…"
+      },
+      "best_video": {
+        "video_id": "_ihghltSrZc",
+        "url": "https://www.youtube.com/shorts/_ihghltSrZc",
+        "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
+        "published_at": "2026-12-04T13:14:00Z",
+        "duration_seconds": 97,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 5930033,
+        "like_count": null,
+        "comment_count": 123,
+        "content_language": "hi",
+        "language_source": "api_audio_language",
+        "tags": [],
+        "description_snippet": "Subscribe to Ak Facts Yt for more mind-blowing history, psychology secrets & amazing facts! 🚀 #shorts #facts #panopticon #prisonhistory #psychologyfacts #presid"
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 216.42,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 3.15,
+        "avg_views_per_day_since_pub": 1882550.2,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 11238,
+        "max_recent_views": 5930033,
+        "avg_recent_views": 820410.1,
+        "successful_recent_uploads_count": 4,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.482,
+        "consistency_score": 0.501,
+        "recent_upload_frequency_per_week": 3.63,
+        "recent_strategy_start_date": "2026-11-10",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2021-12-21, but observed uploads start 2026-11-10 (1784 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "The Unbreakable Concrete Prison Built For El Chapo 🤯🔒 #shorts",
+          "views": 4412,
+          "duration_seconds": 96,
+          "published_at": "2026-12-07T12:37:24Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts",
+          "views": 5930033,
+          "duration_seconds": 97,
+          "published_at": "2026-12-04T13:14:00Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "The Secret Engineering Behind River Bridges 😳🌊 #shorts",
+          "views": 35550,
+          "duration_seconds": 91,
+          "published_at": "2026-12-03T16:59:26Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "The Secret Engineering Behind Lepakshi Hanging Pillar 😳🚩 #shorts",
+          "views": 5652,
+          "duration_seconds": 70,
+          "published_at": "2026-12-02T12:44:12Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "The Secret Behind World's Oldest Shiva Temple 😳🚩 #shorts",
+          "views": 11238,
+          "duration_seconds": 48,
+          "published_at": "2026-11-30T17:13:09Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "The Secret Engineering Behind The President’s Nuclear Bunker 😳🛡️ #shorts",
+          "views": 549371,
+          "duration_seconds": 68,
+          "published_at": "2026-11-29T13:28:48Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (4 high-performing recent uploads; views/subs ratio 216.42).",
+      "deterministic_score": {
+        "deterministic_total": 53.0,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 22.8,
+          "breakout_max": 30.0,
+          "recent_performance": 20.0,
+          "recent_performance_max": 20.0,
+          "repeatability": 10.2,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.272,
+        "recurring_title_phrases": [
+          "engineering behind",
+          "secret engineering"
+        ],
+        "duration_stddev_seconds": 19.0,
+        "duration_cv": 0.272,
+        "duration_consistency": "moderate",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 3.9,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 6.9,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Disproportionate reach (216x views-to-subscribers)",
+          "4 of 15 recent uploads passed the view benchmark"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCTSHUB9jXJ5HCpJzhI97iUA",
+        "title": "What If Studio",
+        "handle": "@whatif.storiezz",
+        "url": "https://www.youtube.com/@whatif.storiezz",
+        "published_at": "2026-11-11T14:40:39.898426Z",
+        "channel_age_days": 26,
+        "subscriber_count": 5460,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          5460,
+          5469
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 49,
+        "total_channel_views": 2834921,
+        "country": "IN",
+        "default_language": null,
+        "description_snippet": "Stickman songs, love couples & comedy 🎶🔥 📸 FOLLOW US ON INSTAGRAM: 👉 @whatif.storiez (For behind-the-scenes, sneak peeks, and character lore) 🔔 SUBSCRIBE and hit the bell so you never lose the story. #whatif #animatedst…"
+      },
+      "best_video": {
+        "video_id": "Rfv3wvHbJJM",
+        "url": "https://www.youtube.com/shorts/Rfv3wvHbJJM",
+        "title": "Punjabi Is Easy Right? 🎶🐦 (Until The Dhol Drops!) #shorts #whatif",
+        "published_at": "2026-12-03T12:30:22Z",
+        "duration_seconds": 34,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 2678783,
+        "like_count": 97728,
+        "comment_count": 3551,
+        "content_language": "en",
+        "language_source": "api_audio_language",
+        "tags": [
+          "animation",
+          "comedy",
+          "kaala kaan",
+          "punjabi",
+          "punjabi song",
+          "shorts"
+        ],
+        "description_snippet": "\"Yesterday = Kal, Tomorrow = Kal\"... Punjabi is easy right? 😂🎶 Wait for the Punjabi village Dhol & Kaala Kaan drop! 🔥 Follow @whatif.storiezz for daily animatio"
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 490.62,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 4.18,
+        "avg_views_per_day_since_pub": 640857.2,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 11660,
+        "max_recent_views": 2678783,
+        "avg_recent_views": 195320.6,
+        "successful_recent_uploads_count": 2,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.914,
+        "consistency_score": 0.32,
+        "recent_upload_frequency_per_week": 13.48,
+        "recent_strategy_start_date": "2026-11-30",
+        "possible_niche_pivot": false,
+        "niche_pivot_note": null
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Polish Is Easy Right? 🎶🇵🇱 (Until The Beat Drops!) #shorts #whatif",
+          "views": 3255,
+          "duration_seconds": 56,
+          "published_at": "2026-12-07T13:00:27Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Writing My Christmas Wish To Santa Be Like 😭🎄💵 #shorts #whatif",
+          "views": 2156,
+          "duration_seconds": 27,
+          "published_at": "2026-12-07T07:00:08Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Malayalam Is Easy Right? 🎶🌴 (Until The Beat Drops!) #shorts #whatif",
+          "views": 110174,
+          "duration_seconds": 46,
+          "published_at": "2026-12-06T13:00:24Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Top 5 Most Beautiful Things In This World 🥺👑 (Wait For #1!) #shorts #whatif",
+          "views": 19979,
+          "duration_seconds": 22,
+          "published_at": "2026-12-06T07:00:01Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Bengali Is Easy Right? 🎶🐦 (Until The Beat Drops!) #shorts #whatif",
+          "views": 21707,
+          "duration_seconds": 46,
+          "published_at": "2026-12-05T13:00:12Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Celebrating 1 Week Without Arguing 🎂❤️ (Peaceful Couple Vibes!) #shorts #whatif",
+          "views": 11660,
+          "duration_seconds": 9,
+          "published_at": "2026-12-04T13:00:12Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (2 high-performing recent uploads; views/subs ratio 490.62).",
+      "deterministic_score": {
+        "deterministic_total": 50.4,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 27.9,
+          "breakout_max": 30.0,
+          "recent_performance": 18.9,
+          "recent_performance_max": 20.0,
+          "repeatability": 3.6,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.125,
+        "recurring_title_phrases": [
+          "easy right",
+          "right beat",
+          "beat drops",
+          "when she",
+          "pov learning"
+        ],
+        "duration_stddev_seconds": 15.4,
+        "duration_cv": 0.489,
+        "duration_consistency": "moderate",
+        "high_cadence_young_channel": true,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 5.1,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 7.0,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Young channel (26 days old) gaining rapid traction",
+          "Disproportionate reach (491x views-to-subscribers)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCO6HJXV3-8IPFm1jlHYIOYg",
+        "title": "RetroSilence-Chronicles of survival",
+        "handle": "@retrosilenced",
+        "url": "https://www.youtube.com/@retrosilenced",
+        "published_at": "2026-01-09T05:17:35.728682Z",
+        "channel_age_days": 332,
+        "subscriber_count": 10000,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          10000,
+          10099
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 15,
+        "total_channel_views": 6031959,
+        "country": null,
+        "default_language": null,
+        "description_snippet": "Some stories got recorded and then forgotten. I dig them back up. This channel is short animated stories about strange true facts, weird history, and stuff most people never heard about. Like the ship cook who saved his…"
+      },
+      "best_video": {
+        "video_id": "ZkUusFbeMFk",
+        "url": "https://www.youtube.com/shorts/ZkUusFbeMFk",
+        "title": "What If a Modern Elephant Had to Survive the Ice Age? 🐘",
+        "published_at": "2026-11-23T20:00:13Z",
+        "duration_seconds": 47,
+        "format_estimate": "shorts",
+        "format_confidence": "low",
+        "view_count": 5507300,
+        "like_count": 120777,
+        "comment_count": 794,
+        "content_language": "en",
+        "language_source": "api_video_language",
+        "tags": [
+          "woolly mammoth",
+          "elephant vs mammoth",
+          "how did mammoths survive",
+          "ice age animals",
+          "mammoth facts",
+          "elephant facts"
+        ],
+        "description_snippet": "Drop a regular elephant into the freezing cold and it wouldn't last long. So what would it need to change to survive? Turns out, it would turn into a woolly mam"
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 550.73,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 13.87,
+        "avg_views_per_day_since_pub": 397065.6,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 36033,
+        "max_recent_views": 5507300,
+        "avg_recent_views": 410583.3,
+        "successful_recent_uploads_count": 2,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.894,
+        "consistency_score": 0.329,
+        "recent_upload_frequency_per_week": 6.12,
+        "recent_strategy_start_date": "2026-11-20",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2026-01-09, but observed uploads start 2026-11-20 (315 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "You Can't Chase a Fly. So You Built a Frog🐸",
+          "views": 7991,
+          "duration_seconds": 48,
+          "published_at": "2026-12-06T20:00:33Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "You're Too Slow to Catch a Bug. So You Built a Chameleon #animals",
+          "views": 30680,
+          "duration_seconds": 49,
+          "published_at": "2026-12-05T20:00:11Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Why a Giraffe Doesn't Pass Out When It Drinks🦒",
+          "views": 29236,
+          "duration_seconds": 47,
+          "published_at": "2026-12-04T20:00:20Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If a House Cat Had to Survive the Ice Age?🐈",
+          "views": 16416,
+          "duration_seconds": 45,
+          "published_at": "2026-12-01T20:00:23Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If a Red Fox Had to Survive the Desert?🦊",
+          "views": 38840,
+          "duration_seconds": 42,
+          "published_at": "2026-11-30T20:00:13Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "You Need to Catch a Mouse in the Dark. So You Built an Owl🦉",
+          "views": 36033,
+          "duration_seconds": 43,
+          "published_at": "2026-11-29T01:00:06Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (2 high-performing recent uploads; views/subs ratio 550.73).",
+      "deterministic_score": {
+        "deterministic_total": 51.6,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 28.0,
+          "breakout_max": 30.0,
+          "recent_performance": 20.0,
+          "recent_performance_max": 20.0,
+          "repeatability": 3.6,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "Medium",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube",
+          "Shorts status inferred from duration only (no native API flag)"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.157,
+        "recurring_title_phrases": [
+          "what if",
+          "had survive",
+          "so built",
+          "survive ice",
+          "ice age"
+        ],
+        "duration_stddev_seconds": 9.7,
+        "duration_cv": 0.24,
+        "duration_consistency": "tight",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 4.4,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 6.9,
+        "verdict_code": "worth_testing",
+        "verdict_ru": "Хорошо для входа — стоит тестировать",
+        "verdict_en": "Good to enter — worth testing",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Disproportionate reach (551x views-to-subscribers)",
+          "Tight video duration cluster (consistent repeatable structure)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCrIXCZdaSe3AIsU0eR8WLSw",
+        "title": "Proof Bloom",
+        "handle": "@proofbloom",
+        "url": "https://www.youtube.com/@proofbloom",
+        "published_at": "2026-10-05T11:59:25.630657Z",
+        "channel_age_days": 63,
+        "subscriber_count": 4390,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          4390,
+          4399
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 49,
+        "total_channel_views": 6083804,
+        "country": "TR",
+        "default_language": null,
+        "description_snippet": "Math animations in 60 seconds: visual proofs, paradoxes, fractals and paper-folding puzzles that show why the answer is true. Proofbloom turns one math idea into one short animation. No lecture, no memorising: watch the…"
+      },
+      "best_video": {
+        "video_id": "07FHmhGpp0U",
+        "url": "https://www.youtube.com/shorts/07FHmhGpp0U",
+        "title": "What Does 4D Actually Look Like? 🤯 #shorts #math",
+        "published_at": "2026-11-21T21:00:11Z",
+        "duration_seconds": 16,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 3160100,
+        "like_count": 35342,
+        "comment_count": 628,
+        "content_language": "en",
+        "language_source": "api_video_language",
+        "tags": [],
+        "description_snippet": "What Does 4D Actually Look Like? 🤯 #shorts #math #maths Dimensions are easy: drag a point and you get a line. Drag the line: a square. Drag the square: a cube, "
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 719.84,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 15.83,
+        "avg_views_per_day_since_pub": 199627.3,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 4,
+        "format_scope_note": "computed on 4 recent shorts uploads",
+        "median_recent_views": 38231,
+        "max_recent_views": 3160100,
+        "avg_recent_views": 816065.2,
+        "successful_recent_uploads_count": 1,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.968,
+        "consistency_score": 0.319,
+        "recent_upload_frequency_per_week": 14.4,
+        "recent_strategy_start_date": "2026-11-20",
+        "possible_niche_pivot": false,
+        "niche_pivot_note": null
+      },
+      "recent_sample_videos": [
+        {
+          "title": "90 Satisfying Simulations to Fall Asleep To",
+          "views": 17,
+          "duration_seconds": 3611,
+          "published_at": "2026-12-07T12:00:24Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "1 Hour of Satisfying Colour Races (90 in One Video)",
+          "views": 133,
+          "duration_seconds": 3611,
+          "published_at": "2026-12-05T11:00:37Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "1 Hour of Satisfying Physics Simulations",
+          "views": 209,
+          "duration_seconds": 3611,
+          "published_at": "2026-12-04T12:00:01Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "Physics Quiz: A, B or C? Watch the Simulation Decide",
+          "views": 3201,
+          "duration_seconds": 651,
+          "published_at": "2026-12-03T13:01:03Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "Calm Simulations to Watch Before Sleep",
+          "views": 107,
+          "duration_seconds": 687,
+          "published_at": "2026-11-30T22:00:25Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "100 Numbered Balls, 18 Physics Games. Which Number Wins?",
+          "views": 315,
+          "duration_seconds": 655,
+          "published_at": "2026-11-29T23:00:21Z",
+          "format_estimate": "long"
+        }
+      ],
+      "classification": "moderate_performer",
+      "classification_reason": "Recent uploads (4) show modest consistency (median 38,231 views).",
+      "deterministic_score": {
+        "deterministic_total": 49.6,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 29.0,
+          "breakout_max": 30.0,
+          "recent_performance": 18.2,
+          "recent_performance_max": 20.0,
+          "repeatability": 2.4,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.16,
+        "recurring_title_phrases": [
+          "satisfying physics",
+          "physics simulations",
+          "16 satisfying",
+          "hour satisfying",
+          "one ball"
+        ],
+        "duration_stddev_seconds": 1304.9,
+        "duration_cv": 1.243,
+        "duration_consistency": "wide",
+        "high_cadence_young_channel": true,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 3.9,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 6.5,
+        "verdict_code": "needs_validation",
+        "verdict_ru": "Средне — требуется дополнительный анализ",
+        "verdict_en": "Moderate — needs additional validation",
+        "green_flags": [
+          "Young channel (63 days old) gaining rapid traction",
+          "Disproportionate reach (720x views-to-subscribers)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UCTfLif2KGEQLgQskIOBFIYA",
+        "title": "ANIMOTIONNS",
+        "handle": "@animotionns",
+        "url": "https://www.youtube.com/@animotionns",
+        "published_at": "2026-11-25T12:28:43.158049Z",
+        "channel_age_days": 12,
+        "subscriber_count": 277,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          277,
+          277
+        ],
+        "subscriber_count_is_rounded": false,
+        "public_video_count": 25,
+        "total_channel_views": 303021,
+        "country": "IN",
+        "default_language": null,
+        "description_snippet": ""
+      },
+      "best_video": {
+        "video_id": "kRD5yyKZzIQ",
+        "url": "https://www.youtube.com/shorts/kRD5yyKZzIQ",
+        "title": "What If Your Bike NEVER Stopped Accelerating? 🚴💨",
+        "published_at": "2026-12-03T14:15:40Z",
+        "duration_seconds": 46,
+        "format_estimate": "shorts",
+        "format_confidence": "low",
+        "view_count": 214159,
+        "like_count": null,
+        "comment_count": 72,
+        "content_language": "en",
+        "language_source": "api_audio_language",
+        "tags": [
+          "what if",
+          "bicycle speed",
+          "bike acceleration",
+          "what happens if",
+          "physics animation",
+          "3d animation"
+        ],
+        "description_snippet": "What If Your Bike NEVER Stopped Accelerating? 🚴💨 1. What if your bike never stopped accelerating 2. What happens if you pedal forever 3. Fastest bicycle in the "
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 773.14,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 4.11,
+        "avg_views_per_day_since_pub": 52106.8,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 15,
+        "format_scope_note": "computed on 15 recent shorts uploads",
+        "median_recent_views": 1883,
+        "max_recent_views": 214159,
+        "avg_recent_views": 21397.7,
+        "successful_recent_uploads_count": 1,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.667,
+        "consistency_score": 0.421,
+        "recent_upload_frequency_per_week": 14.11,
+        "recent_strategy_start_date": "2026-11-30",
+        "possible_niche_pivot": false,
+        "niche_pivot_note": null
+      },
+      "recent_sample_videos": [
+        {
+          "title": "POV: What If You Fell Off a Rollercoaster? 🎢😱",
+          "views": 1198,
+          "duration_seconds": 55,
+          "published_at": "2026-12-07T12:25:25Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If You Could STOP TIME Forever? 😳⏸️",
+          "views": 1309,
+          "duration_seconds": 120,
+          "published_at": "2026-12-07T07:00:17Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If Your Punch Got 2X Stronger Every Second? 🤯👊",
+          "views": 2283,
+          "duration_seconds": 80,
+          "published_at": "2026-12-06T12:00:03Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If Your Speed DOUBLED Every 3 Seconds? 😳⚡",
+          "views": 15308,
+          "duration_seconds": 35,
+          "published_at": "2026-12-06T07:01:26Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What If a Tsunami Hit While You Were at the Beach With Your Dog? 🌊🐕",
+          "views": 41541,
+          "duration_seconds": 56,
+          "published_at": "2026-12-05T11:59:40Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "What Happens If You Laugh for 24 Hours Straight? 😂💀",
+          "views": 3168,
+          "duration_seconds": 22,
+          "published_at": "2026-12-05T07:44:03Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (1 high-performing recent uploads; views/subs ratio 773.14).",
+      "deterministic_score": {
+        "deterministic_total": 46.3,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 30.0,
+          "breakout_max": 30.0,
+          "recent_performance": 12.0,
+          "recent_performance_max": 20.0,
+          "repeatability": 4.3,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "Shorts status inferred from duration only (no native API flag)"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.275,
+        "recurring_title_phrases": [
+          "what if",
+          "changes everything",
+          "if could",
+          "every seconds",
+          "never stopped"
+        ],
+        "duration_stddev_seconds": 27.9,
+        "duration_cv": 0.654,
+        "duration_consistency": "wide",
+        "high_cadence_young_channel": true,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 5.0,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 6.5,
+        "verdict_code": "needs_validation",
+        "verdict_ru": "Средне — требуется дополнительный анализ",
+        "verdict_en": "Moderate — needs additional validation",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Young channel (12 days old) gaining rapid traction",
+          "Disproportionate reach (773x views-to-subscribers)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    }
+  ],
+  "relaxation_suggestions": [],
+  "api_error": null,
+  "warnings": [],
+  "limitations": [
+    "YouTube Data API v3 has no native isShort boolean; Shorts are inferred from duration <= 180s and #shorts cues.",
+    "Public subscriberCount is rounded down to 3 significant figures by YouTube; hidden counts are never treated as zero.",
+    "Public videoCount includes public Shorts and long-form uploads, excluding private/unlisted videos.",
+    "avg_views_per_day_since_pub is lifetime average since publication, not instantaneous live velocity.",
+    "Metadata-only automation analysis is qualitative and cannot prove AI or code usage without media inspection."
+  ]
+}
