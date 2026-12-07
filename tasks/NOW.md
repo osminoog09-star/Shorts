@@ -27,7 +27,7 @@
 
 ## Claude
 
-### «Биг-Бен и монетка» (Инж. парадоксы #2) на чт 10.12 14:00 + EN · начато 06.12 13:00 · обновлено 06.12 14:10
+### «Биг-Бен и монетка» (Инж. парадоксы #2) на чт 10.12 14:00 + EN · начато 06.12 13:00 · обновлено 07.12 06:20
 Цель: RU+EN ролик ~28 с голосом E, залит в Studio на 10.12 14:00 (оба канала).
 Шаги:
 - [x] 1. Сценарий 10 реплик, `jobs/voice/big_ben_main.json`, сцены `2d-video/projects/big_ben/scenes/shots/01_bigben.js`, паспорт `shorts/inzh_paradoksy/big_ben_penny/PUBLISH.md`, EN-спека `tools/en_mirror/specs/big_ben.json`.
@@ -38,6 +38,7 @@
 Следующий шаг: залить в Studio. RU (M1lash, канал UC919eyHbOIgjsnH8z70pmZw): файл `2d-video/projects/big_ben/out/Биг-Бен_и_монетка_up.mp4` (9,4 МБ), паспорт `shorts/inzh_paradoksy/big_ben_penny/PUBLISH.md`, дата чт 10.12 14:00, плейлист «Инженерные парадоксы», Образование, ИИ «Да». EN (M1lash93eng через /channel_switcher): `2d-video/projects/big_ben_en/out/big_ben_en_up.mp4`, тот же слот. Потом квитанции `publishing/receipts/inzh_paradoksy_02_big_ben.json` и `en_big_ben_20261210.json`, строка в `reports/videos.csv`.
 Где промежуточное: `C:/M1lash/Работа/2d/big_ben/`, `2d-video/projects/big_ben(_en)/`.
 Ждёт Дениса: нет (нужен только подключённый Claude in Chrome для заливки).
+07.12 06:20 UTC: облачный запуск «Продолжить и подстраховка» шаг 5 сделать не может (нет Chrome и файлов ПК). Квитанций big_ben ещё нет — вечерний цикл 06.12 заливку не сделал. Залить с ПК до 09.12.
 
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
 
