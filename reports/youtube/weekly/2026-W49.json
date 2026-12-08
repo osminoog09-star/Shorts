@@ -30,7 +30,7 @@
     },
     "4dxHfcyz5_U": {
       "video": "4dxHfcyz5_U",
-      "views": 1512,
+      "views": 1511,
       "engagedViews": 830,
       "averageViewPercentage": 74.89,
       "averageViewDuration": 15,
@@ -56,16 +56,16 @@
     },
     "C5wotTRprz0": {
       "video": "C5wotTRprz0",
-      "views": 1022,
-      "engagedViews": 234,
-      "averageViewPercentage": 74.75,
+      "views": 1017,
+      "engagedViews": 232,
+      "averageViewPercentage": 74.85,
       "averageViewDuration": 15,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 6,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 79
+      "estimatedMinutesWatched": 78
     },
     "5WfFJ3zjuuk": {
       "video": "5WfFJ3zjuuk",
@@ -200,6 +200,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-06",
-  "fetched_at": "2026-12-08T03:06:01.353524+00:00",
+  "fetched_at": "2026-12-08T19:37:22.682559+00:00",
   "provisional": true
 }

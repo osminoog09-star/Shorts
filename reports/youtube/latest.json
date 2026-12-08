@@ -1,6 +1,6 @@
 {
   "start": "2026-11-17",
-  "end": "2026-12-06",
+  "end": "2026-12-07",
   "videos": {
     "i2qeBhqMIag": {
       "video": "i2qeBhqMIag",
@@ -30,7 +30,7 @@
     },
     "4dxHfcyz5_U": {
       "video": "4dxHfcyz5_U",
-      "views": 1512,
+      "views": 1511,
       "engagedViews": 830,
       "averageViewPercentage": 74.89,
       "averageViewDuration": 15,
@@ -69,16 +69,16 @@
     },
     "C5wotTRprz0": {
       "video": "C5wotTRprz0",
-      "views": 1022,
-      "engagedViews": 234,
-      "averageViewPercentage": 74.75,
+      "views": 1017,
+      "engagedViews": 232,
+      "averageViewPercentage": 74.85,
       "averageViewDuration": 15,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 6,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 79
+      "estimatedMinutesWatched": 78
     },
     "AtrbxGBNn7M": {
       "video": "AtrbxGBNn7M",
@@ -379,6 +379,18 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "O0b2N1XgsIM": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "hMfZGcJgr7o": {
       "views": null,
       "engagedViews": null,
@@ -392,18 +404,6 @@
       "estimatedMinutesWatched": null
     },
     "_Jbl72Z8hec": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "O0b2N1XgsIM": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -432,8 +432,22 @@
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
   "snapshot_date": "2026-12-08",
-  "fetched_at": "2026-12-08T03:06:01.353524+00:00",
+  "fetched_at": "2026-12-08T19:37:22.682559+00:00",
   "inventory": [
+    {
+      "video_id": "O0b2N1XgsIM",
+      "title": "Колонка разучилась врать. Зря 💀 #shorts",
+      "published_at": "2026-12-08T11:00:36Z",
+      "duration": "PT26S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1101",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "QF2InYD6sig",
       "title": "Ледник построили вручную 🧊 #shorts",
@@ -441,7 +455,7 @@
       "duration": "PT44S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1185",
+        "viewCount": "1188",
         "likeCount": "15",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -455,8 +469,8 @@
       "duration": "PT32S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1175",
-        "likeCount": "6",
+        "viewCount": "1218",
+        "likeCount": "7",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -497,25 +511,11 @@
       "duration": "PT21S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1541",
+        "viewCount": "1543",
         "likeCount": "17",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
-      }
-    },
-    {
-      "video_id": "O0b2N1XgsIM",
-      "title": "Колонка разучилась врать. Зря 💀 #shorts",
-      "published_at": "2026-12-04T17:11:00Z",
-      "duration": "PT26S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
       }
     },
     {
@@ -553,7 +553,7 @@
       "duration": "PT27S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1224",
+        "viewCount": "1225",
         "likeCount": "20",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -567,7 +567,7 @@
       "duration": "PT25S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "2409",
+        "viewCount": "2415",
         "likeCount": "14",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -898,10 +898,10 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "14716",
-    "subscriberCount": "54",
+    "viewCount": "15977",
+    "subscriberCount": "55",
     "hiddenSubscriberCount": false,
-    "videoCount": "31"
+    "videoCount": "32"
   },
   "recent_daily_views": [
     {
@@ -984,8 +984,9 @@
   "last_observed_view_day": "2026-12-05",
   "traffic": {
     "start": "2026-11-17",
-    "end": "2026-12-06",
+    "end": "2026-12-07",
     "videos": {
+      "O0b2N1XgsIM": [],
       "QF2InYD6sig": [
         {
           "insightTrafficSourceType": "SUBSCRIBER",
@@ -1018,6 +1019,10 @@
           "views": 1
         },
         {
+          "insightTrafficSourceType": "NOTIFICATION",
+          "views": 2
+        },
+        {
           "insightTrafficSourceType": "SHORTS",
           "views": 1488
         },
@@ -1027,14 +1032,13 @@
         },
         {
           "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "views": 5
+          "views": 2
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
           "views": 17
         }
       ],
-      "O0b2N1XgsIM": [],
       "C5wotTRprz0": [
         {
           "insightTrafficSourceType": "EXT_URL",
@@ -1535,12 +1539,12 @@
       ]
     },
     "unsupported_metrics": {
+      "O0b2N1XgsIM": [],
       "QF2InYD6sig": [],
       "hMfZGcJgr7o": [],
       "zWyeANZenW4": [],
       "_Jbl72Z8hec": [],
       "4dxHfcyz5_U": [],
-      "O0b2N1XgsIM": [],
       "C5wotTRprz0": [],
       "5WfFJ3zjuuk": [],
       "gcp9uKUJxcI": [],
