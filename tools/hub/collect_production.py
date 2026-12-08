@@ -79,6 +79,8 @@ def main():
     out = {}
     for f in sorted((ROOT / "publishing" / "receipts").glob("*.json")):
         r = jload(f, {}) or {}
+        if isinstance(r, list):  # лабы: RU+EN в одном файле, берём последний объект
+            r = next((x for x in reversed(r) if isinstance(x, dict)), {})
         src = r.get("source") or ""
         m = re.search(r"2d-video/projects/([a-z_0-9]+)", src)
         vid = r.get("youtube_id")

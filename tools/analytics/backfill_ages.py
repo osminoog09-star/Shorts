@@ -63,13 +63,20 @@ def load_manifest_meta(root):
     for receipt_path in (Path(root) / 'publishing/receipts').glob('*.json'):
         try:
             receipt = json.loads(receipt_path.read_text(encoding='utf-8'))
-            vid, manifest = receipt.get('video_id'), receipt.get('manifest')
-            if not vid or not manifest:
-                continue
-            data = json.loads((Path(root) / manifest).read_text(encoding='utf-8'))
-            meta[vid] = data.get('metadata') or {}
         except (OSError, ValueError):
             continue
+        # квитанция бывает одним объектом или списком (лабы: RU + EN в одном файле)
+        for r in (receipt if isinstance(receipt, list) else [receipt]):
+            if not isinstance(r, dict):
+                continue
+            vid, manifest = r.get('video_id') or r.get('youtube_id'), r.get('manifest')
+            if not vid or not manifest:
+                continue
+            try:
+                data = json.loads((Path(root) / manifest).read_text(encoding='utf-8'))
+            except (OSError, ValueError):
+                continue
+            meta[vid] = data.get('metadata') or {}
     return meta
 
 

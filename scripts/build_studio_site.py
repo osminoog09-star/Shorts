@@ -189,6 +189,8 @@ def main():
     receipts = {}
     for p in sorted((ROOT / "publishing" / "receipts").glob("*.json")):
         r = load(str(p.relative_to(ROOT)), {}) or {}
+        if isinstance(r, list):  # лабы: RU+EN в одном файле, берём последний объект
+            r = next((x for x in reversed(r) if isinstance(x, dict)), {})
         receipts[p.stem] = r
     manifests = {p.stem: load(str(p.relative_to(ROOT)), {}) or {}
                  for p in (ROOT / "publishing/queue").glob("*.json")}

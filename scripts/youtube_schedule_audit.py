@@ -23,6 +23,8 @@ def main():
     receipts = {}
     for p in sorted((ROOT / "publishing/receipts").glob("*.json")):
         r = json.loads(p.read_text(encoding="utf-8"))
+        if isinstance(r, list):  # лабы: RU+EN в одном файле, берём последний объект
+            r = next((x for x in reversed(r) if isinstance(x, dict)), {})
         vid = r.get("video_id")
         if vid: receipts[p.stem] = (r, vid)
     ids = [v for _, v in receipts.values()]
