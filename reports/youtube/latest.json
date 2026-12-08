@@ -1,32 +1,58 @@
 {
   "start": "2026-11-17",
-  "end": "2026-12-04",
+  "end": "2026-12-06",
   "videos": {
     "i2qeBhqMIag": {
       "video": "i2qeBhqMIag",
-      "views": 2334,
-      "engagedViews": 1013,
-      "averageViewPercentage": 91.37,
+      "views": 2387,
+      "engagedViews": 1036,
+      "averageViewPercentage": 91.6,
       "averageViewDuration": 22,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 14,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 425
+      "estimatedMinutesWatched": 435
+    },
+    "zWyeANZenW4": {
+      "video": "zWyeANZenW4",
+      "views": 1890,
+      "engagedViews": 868,
+      "averageViewPercentage": 84.45,
+      "averageViewDuration": 15,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 7,
+      "comments": 1,
+      "shares": 0,
+      "estimatedMinutesWatched": 242
+    },
+    "4dxHfcyz5_U": {
+      "video": "4dxHfcyz5_U",
+      "views": 1512,
+      "engagedViews": 830,
+      "averageViewPercentage": 74.89,
+      "averageViewDuration": 15,
+      "subscribersGained": 1,
+      "subscribersLost": 0,
+      "likes": 17,
+      "comments": 1,
+      "shares": 0,
+      "estimatedMinutesWatched": 234
     },
     "gcp9uKUJxcI": {
       "video": "gcp9uKUJxcI",
-      "views": 1215,
-      "engagedViews": 577,
-      "averageViewPercentage": 79.69,
+      "views": 1222,
+      "engagedViews": 583,
+      "averageViewPercentage": 79.7,
       "averageViewDuration": 21,
       "subscribersGained": 1,
       "subscribersLost": 0,
-      "likes": 19,
+      "likes": 20,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 221
+      "estimatedMinutesWatched": 223
     },
     "I6o9cQgfFAA": {
       "video": "I6o9cQgfFAA",
@@ -40,6 +66,19 @@
       "comments": 0,
       "shares": 1,
       "estimatedMinutesWatched": 340
+    },
+    "C5wotTRprz0": {
+      "video": "C5wotTRprz0",
+      "views": 1022,
+      "engagedViews": 234,
+      "averageViewPercentage": 74.75,
+      "averageViewDuration": 15,
+      "subscribersGained": 1,
+      "subscribersLost": 0,
+      "likes": 6,
+      "comments": 1,
+      "shares": 0,
+      "estimatedMinutesWatched": 79
     },
     "AtrbxGBNn7M": {
       "video": "AtrbxGBNn7M",
@@ -56,22 +95,22 @@
     },
     "5WfFJ3zjuuk": {
       "video": "5WfFJ3zjuuk",
-      "views": 556,
-      "engagedViews": 178,
-      "averageViewPercentage": 65.55,
-      "averageViewDuration": 15,
+      "views": 1007,
+      "engagedViews": 382,
+      "averageViewPercentage": 70.19,
+      "averageViewDuration": 16,
       "subscribersGained": 0,
       "subscribersLost": 0,
-      "likes": 6,
-      "comments": 0,
+      "likes": 13,
+      "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 53
+      "estimatedMinutesWatched": 115
     },
     "kE5AwcjUIGs": {
       "video": "kE5AwcjUIGs",
-      "views": 499,
-      "engagedViews": 120,
-      "averageViewPercentage": 38.26,
+      "views": 502,
+      "engagedViews": 121,
+      "averageViewPercentage": 38.34,
       "averageViewDuration": 11,
       "subscribersGained": 0,
       "subscribersLost": 0,
@@ -82,7 +121,7 @@
     },
     "7rkj5AGS3Y8": {
       "video": "7rkj5AGS3Y8",
-      "views": 315,
+      "views": 316,
       "engagedViews": 180,
       "averageViewPercentage": 107.93000000000002,
       "averageViewDuration": 43,
@@ -288,19 +327,6 @@
       "shares": 0,
       "estimatedMinutesWatched": 16
     },
-    "C5wotTRprz0": {
-      "video": "C5wotTRprz0",
-      "views": 2,
-      "engagedViews": 1,
-      "averageViewPercentage": 159.52,
-      "averageViewDuration": 33,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "estimatedMinutesWatched": 0
-    },
     "PM9ry5Y10_o": {
       "video": "PM9ry5Y10_o",
       "views": 2,
@@ -313,6 +339,19 @@
       "comments": 0,
       "shares": 0,
       "estimatedMinutesWatched": 1
+    },
+    "QF2InYD6sig": {
+      "video": "QF2InYD6sig",
+      "views": 2,
+      "engagedViews": 1,
+      "averageViewPercentage": 103.73000000000002,
+      "averageViewDuration": 45,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
     },
     "AvdPatScY7k": {
       "video": "AvdPatScY7k",
@@ -340,7 +379,7 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
-    "zWyeANZenW4": {
+    "hMfZGcJgr7o": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -364,43 +403,7 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "4dxHfcyz5_U": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
     "O0b2N1XgsIM": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "QF2InYD6sig": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "hMfZGcJgr7o": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -428,9 +431,37 @@
   "unsupported_metrics": [],
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
-  "snapshot_date": "2026-12-05",
-  "fetched_at": "2026-12-05T16:27:43.154137+00:00",
+  "snapshot_date": "2026-12-08",
+  "fetched_at": "2026-12-08T03:06:01.353524+00:00",
   "inventory": [
+    {
+      "video_id": "QF2InYD6sig",
+      "title": "Ледник построили вручную 🧊 #shorts",
+      "published_at": "2026-12-07T12:00:07Z",
+      "duration": "PT44S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1185",
+        "likeCount": "15",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "hMfZGcJgr7o",
+      "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
+      "published_at": "2026-12-06T08:00:27Z",
+      "duration": "PT32S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1175",
+        "likeCount": "6",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "zWyeANZenW4",
       "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
@@ -438,7 +469,7 @@
       "duration": "PT18S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1497",
+        "viewCount": "1890",
         "likeCount": "7",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -466,7 +497,7 @@
       "duration": "PT21S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1412",
+        "viewCount": "1541",
         "likeCount": "17",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -488,27 +519,13 @@
       }
     },
     {
-      "video_id": "QF2InYD6sig",
-      "title": "Ледник построили вручную 🧊 #shorts",
-      "published_at": "2026-12-04T13:15:02Z",
-      "duration": "PT44S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
       "video_id": "C5wotTRprz0",
       "title": "Пылесос сменил код от двери. И пустил кота 💀 #shorts",
       "published_at": "2026-12-03T18:00:23Z",
       "duration": "PT21S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1012",
+        "viewCount": "1030",
         "likeCount": "6",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -522,25 +539,11 @@
       "duration": "PT23S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1005",
+        "viewCount": "1011",
         "likeCount": "13",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
-      }
-    },
-    {
-      "video_id": "hMfZGcJgr7o",
-      "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
-      "published_at": "2026-12-01T10:13:28Z",
-      "duration": "PT32S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
       }
     },
     {
@@ -550,7 +553,7 @@
       "duration": "PT27S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1229",
+        "viewCount": "1224",
         "likeCount": "20",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -564,7 +567,7 @@
       "duration": "PT25S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "2377",
+        "viewCount": "2409",
         "likeCount": "14",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -578,7 +581,7 @@
       "duration": "PT29S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "502",
+        "viewCount": "506",
         "likeCount": "3",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -816,7 +819,7 @@
       "duration": "PT40S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "315",
+        "viewCount": "318",
         "likeCount": "1",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -895,10 +898,10 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "10012",
-    "subscriberCount": "53",
+    "viewCount": "14716",
+    "subscriberCount": "54",
     "hiddenSubscriberCount": false,
-    "videoCount": "29"
+    "videoCount": "31"
   },
   "recent_daily_views": [
     {
@@ -963,33 +966,109 @@
     },
     {
       "day": "2026-12-02",
-      "views": 1284
+      "views": 1272
+    },
+    {
+      "day": "2026-12-03",
+      "views": 1423
+    },
+    {
+      "day": "2026-12-04",
+      "views": 1427
+    },
+    {
+      "day": "2026-12-05",
+      "views": 2098
     }
   ],
-  "last_observed_view_day": "2026-12-02",
+  "last_observed_view_day": "2026-12-05",
   "traffic": {
     "start": "2026-11-17",
-    "end": "2026-12-04",
+    "end": "2026-12-06",
     "videos": {
-      "zWyeANZenW4": [],
-      "_Jbl72Z8hec": [],
-      "4dxHfcyz5_U": [],
-      "O0b2N1XgsIM": [],
-      "QF2InYD6sig": [],
-      "C5wotTRprz0": [
+      "QF2InYD6sig": [
+        {
+          "insightTrafficSourceType": "SUBSCRIBER",
+          "views": 2
+        }
+      ],
+      "hMfZGcJgr7o": [],
+      "zWyeANZenW4": [
         {
           "insightTrafficSourceType": "NO_LINK_OTHER",
           "views": 2
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 1857
+        },
+        {
+          "insightTrafficSourceType": "YT_OTHER_PAGE",
+          "views": 10
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 21
+        }
+      ],
+      "_Jbl72Z8hec": [],
+      "4dxHfcyz5_U": [
+        {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 1488
+        },
+        {
+          "insightTrafficSourceType": "SUBSCRIBER",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "YT_OTHER_PAGE",
+          "views": 5
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 17
+        }
+      ],
+      "O0b2N1XgsIM": [],
+      "C5wotTRprz0": [
+        {
+          "insightTrafficSourceType": "EXT_URL",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 3
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 993
+        },
+        {
+          "insightTrafficSourceType": "YT_OTHER_PAGE",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 19
         }
       ],
       "5WfFJ3zjuuk": [
         {
           "insightTrafficSourceType": "NO_LINK_OTHER",
-          "views": 0
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "NOTIFICATION",
+          "views": 4
         },
         {
           "insightTrafficSourceType": "SHORTS",
-          "views": 548
+          "views": 989
         },
         {
           "insightTrafficSourceType": "YT_CHANNEL",
@@ -997,26 +1076,93 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 6
+          "views": 11
         }
       ],
-      "hMfZGcJgr7o": [],
       "gcp9uKUJxcI": [
         {
           "insightTrafficSourceType": "NO_LINK_OTHER",
-          "views": 1
+          "views": 2
         },
         {
           "insightTrafficSourceType": "NOTIFICATION",
-          "views": 3
+          "views": 4
         },
         {
           "insightTrafficSourceType": "SHORTS",
-          "views": 1181
+          "views": 1179
         },
         {
           "insightTrafficSourceType": "SOUND_PAGE",
           "views": 1
+        },
+        {
+          "insightTrafficSourceType": "SUBSCRIBER",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "YT_CHANNEL",
+          "views": 2
+        },
+        {
+          "insightTrafficSourceType": "YT_OTHER_PAGE",
+          "views": 3
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 30
+        }
+      ],
+      "i2qeBhqMIag": [
+        {
+          "insightTrafficSourceType": "HASHTAGS",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 2
+        },
+        {
+          "insightTrafficSourceType": "NOTIFICATION",
+          "views": 2
+        },
+        {
+          "insightTrafficSourceType": "PLAYLIST",
+          "views": 4
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 2206
+        },
+        {
+          "insightTrafficSourceType": "SOUND_PAGE",
+          "views": 2
+        },
+        {
+          "insightTrafficSourceType": "SUBSCRIBER",
+          "views": 11
+        },
+        {
+          "insightTrafficSourceType": "YT_CHANNEL",
+          "views": 2
+        },
+        {
+          "insightTrafficSourceType": "YT_OTHER_PAGE",
+          "views": 7
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 150
+        }
+      ],
+      "kE5AwcjUIGs": [
+        {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 0
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 473
         },
         {
           "insightTrafficSourceType": "SUBSCRIBER",
@@ -1033,70 +1179,6 @@
         {
           "insightTrafficSourceType": "YT_SEARCH",
           "views": 23
-        }
-      ],
-      "i2qeBhqMIag": [
-        {
-          "insightTrafficSourceType": "HASHTAGS",
-          "views": 1
-        },
-        {
-          "insightTrafficSourceType": "NO_LINK_OTHER",
-          "views": 1
-        },
-        {
-          "insightTrafficSourceType": "NOTIFICATION",
-          "views": 1
-        },
-        {
-          "insightTrafficSourceType": "PLAYLIST",
-          "views": 1
-        },
-        {
-          "insightTrafficSourceType": "SHORTS",
-          "views": 2191
-        },
-        {
-          "insightTrafficSourceType": "SOUND_PAGE",
-          "views": 2
-        },
-        {
-          "insightTrafficSourceType": "SUBSCRIBER",
-          "views": 7
-        },
-        {
-          "insightTrafficSourceType": "YT_CHANNEL",
-          "views": 2
-        },
-        {
-          "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "views": 6
-        },
-        {
-          "insightTrafficSourceType": "YT_SEARCH",
-          "views": 122
-        }
-      ],
-      "kE5AwcjUIGs": [
-        {
-          "insightTrafficSourceType": "NO_LINK_OTHER",
-          "views": 0
-        },
-        {
-          "insightTrafficSourceType": "SHORTS",
-          "views": 473
-        },
-        {
-          "insightTrafficSourceType": "YT_CHANNEL",
-          "views": 2
-        },
-        {
-          "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "views": 3
-        },
-        {
-          "insightTrafficSourceType": "YT_SEARCH",
-          "views": 21
         }
       ],
       "xSzrMYhY270": [
@@ -1386,7 +1468,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 3
+          "views": 4
         }
       ],
       "_FZeP_gpyHg": [
@@ -1453,14 +1535,14 @@
       ]
     },
     "unsupported_metrics": {
+      "QF2InYD6sig": [],
+      "hMfZGcJgr7o": [],
       "zWyeANZenW4": [],
       "_Jbl72Z8hec": [],
       "4dxHfcyz5_U": [],
       "O0b2N1XgsIM": [],
-      "QF2InYD6sig": [],
       "C5wotTRprz0": [],
       "5WfFJ3zjuuk": [],
-      "hMfZGcJgr7o": [],
       "gcp9uKUJxcI": [],
       "i2qeBhqMIag": [],
       "kE5AwcjUIGs": [],
