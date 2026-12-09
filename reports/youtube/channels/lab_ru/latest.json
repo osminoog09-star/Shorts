@@ -56,8 +56,8 @@
   "unsupported_metrics": [],
   "channel": "lab_ru",
   "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
-  "snapshot_date": "2026-12-09",
-  "fetched_at": "2026-12-09T17:52:17.491992+00:00",
+  "snapshot_date": "2026-12-10",
+  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
   "inventory": [
     {
       "video_id": "i3QNv_OkxFI",
@@ -66,7 +66,7 @@
       "duration": "PT22S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1235",
+        "viewCount": "1234",
         "likeCount": "9",
         "dislikeCount": "0",
         "favoriteCount": "0",

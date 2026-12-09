@@ -1,0 +1,151 @@
+{
+  "start": "2026-12-04",
+  "end": "2026-12-08",
+  "videos": {
+    "cpn1Oex8SyU": {
+      "video": "cpn1Oex8SyU",
+      "views": 3,
+      "engagedViews": 2,
+      "averageViewPercentage": 96.15,
+      "averageViewDuration": 21,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
+    "udqNPi-vdVo": {
+      "video": "udqNPi-vdVo",
+      "views": 3,
+      "engagedViews": 1,
+      "averageViewPercentage": 225.87,
+      "averageViewDuration": 47,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
+    "i3QNv_OkxFI": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "ax9FLJf43I4": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    }
+  },
+  "unsupported_metrics": [],
+  "channel": "lab_ru",
+  "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
+  "snapshot_date": "2026-12-10",
+  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
+  "inventory": [
+    {
+      "video_id": "i3QNv_OkxFI",
+      "title": "Накрутил 10 000 шагов лёжа. Часы сдали 💀 #shorts",
+      "published_at": "2026-12-08T11:00:10Z",
+      "duration": "PT22S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1234",
+        "likeCount": "9",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "video_id": "ax9FLJf43I4",
+      "title": "Кнопка «закрыть двери» в лифте не работает? 💀 #shorts",
+      "published_at": "2026-12-05T22:25:46Z",
+      "duration": "PT22S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "udqNPi-vdVo",
+      "title": "Кнопка «закрыть двери» в лифте не работает? 💀 #shorts",
+      "published_at": "2026-12-05T19:37:50Z",
+      "duration": "PT21S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "3",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "cpn1Oex8SyU",
+      "title": "Накрутил 10 000 шагов лёжа. Часы сдали 💀 #shorts",
+      "published_at": "2026-12-05T19:20:12Z",
+      "duration": "PT22S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "3",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "channel_statistics": {
+    "viewCount": "1235",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "1"
+  },
+  "deep": {
+    "start": "2026-12-04",
+    "end": "2026-12-08",
+    "retention": {
+      "i3QNv_OkxFI": []
+    },
+    "sharing": [],
+    "countries": [],
+    "age_gender": [],
+    "devices": [
+      {
+        "deviceType": "DESKTOP",
+        "views": 6
+      }
+    ],
+    "subs_daily": [
+      {
+        "day": "2026-12-05",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    ],
+    "errors": {
+      "subscribed_status": 500
+    }
+  }
+}

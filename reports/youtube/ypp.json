@@ -1,18 +1,13 @@
 {
- "as_of": "2026-12-06",
- "built": "2026-12-09T17:53:18.080097+00:00",
+ "as_of": "2026-12-07",
+ "built": "2026-12-09T22:35:48.308560+00:00",
  "engaged_views": true,
  "pace": {
-  "subs_per_day": 0.36,
-  "shorts_views_per_day": 643,
+  "subs_per_day": 0.39,
+  "shorts_views_per_day": 645,
   "long_hours_per_day": 0.0
  },
  "shorts_daily_90": [
-  {
-   "day": "2026-09-08",
-   "views": 0,
-   "all": 0
-  },
   {
    "day": "2026-09-09",
    "views": 0,
@@ -457,6 +452,11 @@
    "day": "2026-12-06",
    "views": 557,
    "all": 1208
+  },
+  {
+   "day": "2026-12-07",
+   "views": 635,
+   "all": 1250
   }
  ],
  "tiers": [
@@ -469,8 +469,8 @@
     "target": 500,
     "unit": "подп.",
     "pct": 11.0,
-    "eta_days": 1246,
-    "eta_date": "2030-05-08",
+    "eta_days": 1133,
+    "eta_date": "2030-01-16",
     "need": "нужно ~15/день, чтобы за месяц"
    },
    "uploads": {
@@ -481,7 +481,7 @@
    "paths": [
     {
      "name": "3 млн просмотров Shorts / 90 дн",
-     "current": 36278,
+     "current": 36913,
      "target": 3000000,
      "unit": "просм.",
      "pct": 1.2,
@@ -512,14 +512,14 @@
     "target": 1000,
     "unit": "подп.",
     "pct": 5.5,
-    "eta_days": 2646,
-    "eta_date": "2034-03-08",
+    "eta_days": 2406,
+    "eta_date": "2033-07-12",
     "need": "нужно ~32/день, чтобы за месяц"
    },
    "paths": [
     {
      "name": "10 млн просмотров Shorts / 90 дн",
-     "current": 36278,
+     "current": 36913,
      "target": 10000000,
      "unit": "просм.",
      "pct": 0.4,

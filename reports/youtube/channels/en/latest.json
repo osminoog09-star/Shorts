@@ -15,6 +15,19 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "Sx1DJ842KMU": {
+      "video": "Sx1DJ842KMU",
+      "views": 2,
+      "engagedViews": 1,
+      "averageViewPercentage": 14.81,
+      "averageViewDuration": 4,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
     "9qqjGFOzNgk": {
       "video": "9qqjGFOzNgk",
       "views": 1,
@@ -27,6 +40,43 @@
       "comments": 0,
       "shares": 0,
       "estimatedMinutesWatched": 0
+    },
+    "FFOyUhwlqTM": {
+      "video": "FFOyUhwlqTM",
+      "views": 1,
+      "engagedViews": 1,
+      "averageViewPercentage": 16.53,
+      "averageViewDuration": 8,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
+    "h_PsVpH_2lc": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "lYC7qhzmgYE": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
     },
     "pCrWFtayaqo": {
       "views": null,
@@ -88,31 +138,7 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "FFOyUhwlqTM": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
     "gL9AFHf5CgQ": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "Sx1DJ842KMU": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -164,9 +190,37 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-09",
-  "fetched_at": "2026-12-09T17:52:17.491992+00:00",
+  "snapshot_date": "2026-12-10",
+  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
   "inventory": [
+    {
+      "video_id": "h_PsVpH_2lc",
+      "title": "“Got a minute?” at 6 PM on Friday 💀 #shorts",
+      "published_at": "2026-12-09T18:28:00Z",
+      "duration": "PT24S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "lYC7qhzmgYE",
+      "title": "My friend is “leaving now” 💀 #shorts",
+      "published_at": "2026-12-09T18:24:19Z",
+      "duration": "PT25S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "pCrWFtayaqo",
       "title": "The Ottoman Empire on a Map: How a Border Village Took Constantinople and Lasted 600 Years",
@@ -381,12 +435,17 @@
       },
       {
         "deviceType": "MOBILE",
-        "views": 1
+        "views": 4
       }
     ],
     "subs_daily": [
       {
         "day": "2026-12-05",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-07",
         "subscribersGained": 0,
         "subscribersLost": 0
       }
