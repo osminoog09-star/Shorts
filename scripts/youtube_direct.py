@@ -170,6 +170,10 @@ def token_for(lang):
     client_id = os.environ.get("YOUTUBE_OAUTH_CLIENT_ID") or os.environ.get("YT_CLIENT_ID")
     client_secret = os.environ.get("YOUTUBE_OAUTH_CLIENT_SECRET") or os.environ.get("YT_CLIENT_SECRET")
     refresh = os.environ.get("YOUTUBE_REFRESH_TOKEN_" + lang.upper())
+    if lang != "ru" and os.environ.get("YOUTUBE_OAUTH_PC_CLIENT_ID"):
+        # EN/lab tokens were issued to the PC (Desktop) client by scripts/pc/youtube_connect.py
+        client_id = os.environ["YOUTUBE_OAUTH_PC_CLIENT_ID"]
+        client_secret = os.environ.get("YOUTUBE_OAUTH_PC_CLIENT_SECRET")
     if lang == "ru":
         refresh = refresh or os.environ.get("YT_REFRESH_TOKEN")
     if not all((client_id, client_secret, refresh)):
