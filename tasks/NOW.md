@@ -33,10 +33,10 @@
 - [x] 1–4. Факты, сценарий, карты, движок `films/films/map_ottoman/film.js`, картины SDXL.
 - [x] 5. RU: аудит фактов (исправлены Каспий 1683 → линия Зохаба, реплика 2 «до Кавказа», карта 1498), рендер v5, `C:/M1lash/Готово/ottoman_ru_20261212.mp4` check 0 FAIL.
 - [x] 6. RU залит приватно **CsNcIgwwsXs**, обложка, плейлист «История на карте», язык видео русский; **запланирован 12.12 10:00** (квитанция scheduled).
-- [ ] 7. RU субтитры `films/films/map_ottoman/render/ottoman_ru.srt` — Studio → Языки → «Загрузить вручную» (первая попытка во время обработки не встала, проверить).
+- [x] 7. RU субтитры `films/films/map_ottoman/render/ottoman_ru.srt` — Studio → Языки → «Загрузить вручную» (первая попытка во время обработки не встала, проверить).
 - [ ] 8. Закреп (текст — `pinned_comment` в `publishing/queue/map_ottoman.json`) — после выхода 12.12 (утренний цикл).
-- [~] 9. EN: голос `voice_en` (20) + `voice_en2` (фон, лог `voice_en2.log`, EXIT в конце) → слить в `voice_en/audio` → `make_timeline.py jobs/voice/map_ottoman_en.json voice_en films/films/map_ottoman/timeline_en.js` → cues_en (dump_cues для index_en.html) → mix EN → рендер PAGE=index_en.html → finish → check → `gen_publish_en.py` (обложка `thumb_en.jpg` готова). Заливка EN: токена EN нет, файл >10 МБ → путь Денису, дата 12.12 10:00.
-Следующий шаг: шаг 9 после EXIT в voice_en2.log; шаг 7.
+- [x] 9. EN собран → `C:/M1lash/Готово/ottoman_en_upload/` (ждёт ручной заливки Дениса). EN: голос `voice_en` (20) + `voice_en2` (фон, лог `voice_en2.log`, EXIT в конце) → слить в `voice_en/audio` → `make_timeline.py jobs/voice/map_ottoman_en.json voice_en films/films/map_ottoman/timeline_en.js` → cues_en (dump_cues для index_en.html) → mix EN → рендер PAGE=index_en.html → finish → check → `gen_publish_en.py` (обложка `thumb_en.jpg` готова). Заливка EN: токена EN нет, файл >10 МБ → путь Денису, дата 12.12 10:00.
+Следующий шаг: после заливки EN Денисом — заполнить Studio M1lash93eng по `publishing/queue/en_map_ottoman.json`, дата 12.12 10:00; 12.12 — закрепы RU/EN.
 Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `films/films/map_ottoman/`, `longform/map_ottoman/`.
 Ждёт Дениса: только ручная заливка EN-файла на M1lash93eng (нет EN-токена).
 

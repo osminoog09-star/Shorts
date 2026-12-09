@@ -1,3 +1,10 @@
+# 09.12 · Claude · «Османская империя на карте» (длинное 9:22) — RU запланирован, EN готов файлом
+
+- RU **CsNcIgwwsXs** запланирован **12.12 10:00** (квитанция `publishing/receipts/map_ottoman.json` scheduled): обложка, плейлист «История на карте» (создан), язык видео русский, свои субтитры (SRT) опубликованы. Закреп — после выхода (текст в `publishing/queue/map_ottoman.json → pinned_comment`).
+- Аудит фактов до заливки нашёл ошибку: в 1683 империя на карте и в реплике 2 доходила до Каспия. Исправлено: обрезка по линии Зохаба 1639, реплика «от Алжира до Кавказа», карта 1498. Уроки — `skills/map-documentary/SKILL.md`.
+- EN 9:12 собран (`bash longform/map_ottoman/build_en.sh`), check 0 FAIL: комплект `C:/M1lash/Готово/ottoman_en_upload/` (MP4 285 МБ, thumb_en.jpg, ottoman_en.srt, metadata.txt). Через API нельзя (нет `YOUTUBE_REFRESH_TOKEN_EN`), через расширение >10 МБ нельзя → Денис перетаскивает MP4 в Studio M1lash93eng, остальное (метаданные, обложка, субтитры, дата 12.12 10:00) заполняет Claude.
+- `scripts/studio_voice_tts.py` больше не падает на «é/ğ» (python -I игнорирует PYTHONIOENCODING, теперь reconfigure внутри).
+
 # 09.12 · Claude · утренний цикл: запас до 11.12, «Зарплата» сделана, закрепы
 
 - **Chrome работал.** Залито и запланировано: «Биг-Бен чинят монеткой» 10.12 14:00 — RU OIa3Mj_1jRE, EN 1QkREYICI2U; новый мультик «Зарплата каждую минуту» 11.12 14:00 — RU 06Mv8PL11XE (плейлист «Мультики M1lash»), EN cFHa8ibwxL0. Проверено в списках Studio обоих каналов. Квитанции `publishing/receipts/*big_ben*`, `*zarplata*`.
