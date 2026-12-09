@@ -26,6 +26,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--client', required=True, help='JSON клиента OAuth (Desktop) из Google Cloud, хранить приватно')
     ap.add_argument('--key', required=True, help='en / lab_ru / lab_en / ru')
+    ap.add_argument('--url-file', help='не открывать браузер, записать ссылку входа в файл')
     a = ap.parse_args()
     channels = json.loads((ROOT / 'publishing/channels.json').read_text(encoding='utf-8'))
     expected = channels.get(a.key)
@@ -53,7 +54,10 @@ def main():
         client_id=cid, redirect_uri=redirect, response_type='code', scope=' '.join(SCOPES),
         access_type='offline', prompt='consent select_account', state=state))
     print(f'Открываю окно Google. Выбери канал {a.key} ({expected}).')
-    webbrowser.open(url)
+    if a.url_file:
+        Path(a.url_file).write_text(url, encoding='utf-8')
+    else:
+        webbrowser.open(url)
     t.join(timeout=600)
     srv.server_close()
     if not got.get('code'):
