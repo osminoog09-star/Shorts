@@ -1,3 +1,10 @@
+## 09.12.2026 · Claude · Аналитика всех каналов через API
+
+- `scripts/youtube_analytics.py` (ежедневно `youtube-analytics.yml`): кроме просмотров теперь удержание по секундам, подписчики/неподписчики, страны, возраст-пол, устройства, репосты (`latest.json → deep`).
+- Подключены M1lash93eng, M1lash Lab, M1lash Lab EN: секреты `YOUTUBE_REFRESH_TOKEN_EN/_LAB_RU/_LAB_EN`, ключ ПК `YOUTUBE_OAUTH_PC_CLIENT_ID/SECRET` (Desktop-клиент «M1lash PC» в проекте Google Cloud «Youtube», JSON в `C:\M1lash\private\oauth_client_pc.json`). Цифры каналов — `reports/youtube/channels/<key>/latest.json`.
+- Переподключить канал: `python scripts/pc/youtube_connect.py --client C:/M1lash/private/oauth_client_pc.json --key en` (в окне Google лаборатории называются M1lash00Ru / M1lash00ENG; основной канал = сам аккаунт osminoog).
+- Отчёт W50: `reports/weekly/2026-W50.md`.
+
 # 09.12 · Claude · «Османская империя на карте» (длинное 9:22) — RU запланирован, EN готов файлом
 
 - RU **CsNcIgwwsXs** запланирован **12.12 10:00** (квитанция `publishing/receipts/map_ottoman.json` scheduled): обложка, плейлист «История на карте» (создан), язык видео русский, свои субтитры (SRT) опубликованы. Закреп — после выхода (текст в `publishing/queue/map_ottoman.json → pinned_comment`).
