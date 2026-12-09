@@ -168,7 +168,7 @@ def build(s):
     up = P / "out" / f"{slug}_up.mp4"
     for crf, mr in (("22", 3600), ("24", 2600), ("26", 2000)):  # Chrome extension upload limit: < 10 MB
         sh(["ffmpeg", "-v", "error", "-y", "-i", W / "loud.mp4", "-c:v", "libx264", "-preset", "slow", "-crf", crf, "-maxrate", f"{mr}k", "-bufsize", f"{2 * mr}k",
-            "-pix_fmt", "yuv420p", "-af", "volume=-0.6dB,alimiter=limit=0.84:level=false", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", up])
+            "-pix_fmt", "yuv420p", "-af", "volume=1.8dB,alimiter=limit=0.8:attack=2:release=60:level=false", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", up])
         if up.stat().st_size < 9.6e6:
             break
     r = subprocess.run([sys.executable, "skills/ext/ffmpeg-skill/scripts/check.py", str(up), "--platform", "youtube-shorts"], cwd=REPO, capture_output=True, text=True, env=ENV)

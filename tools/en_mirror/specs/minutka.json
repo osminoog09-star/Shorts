@@ -1,0 +1,29 @@
+{
+ "title": "Got a minute?",
+ "strings": {
+  "'КОГДА НАЧАЛЬНИК'": "'WHEN THE BOSS'",
+  "'«НА МИНУТКУ»'": "'NEEDS “A MINUTE”'",
+  "'Отметь коллегу'": "'Tag a coworker'",
+  "'с таким начальником'": "'with a boss like this'",
+  "'ВЫХОД'": "'EXIT'",
+  "'Есть минутка в субботу?'": "'Got a minute on Saturday?'",
+  "'Есть минутка?'": "'Got a minute?'",
+  "'Это быстро.'": "'This is quick.'",
+  "'Пункт 2 из 40'": "'Item 2 of 40'",
+  "'Всё, хороших'": "'Okay, have a'",
+  "'выходных!'": "'nice weekend!'",
+  "'Минутка на подписку M1lash?'": "'A minute to subscribe to M1lash?'",
+  "'Честно, одна.'": "'Honestly, just one.'",
+  "'Шеф'": "'Boss'",
+  "'Ш'": "'B'"
+ },
+ "lines": {
+  "l1": {"text": "Friday, six p.m. Freedom!", "aliases": ["Friday, 6 p.m. Freedom!", "Friday, six PM. Freedom!", "Friday, 6 PM. Freedom!", "Friday, 6pm. Freedom!", "Friday, six p.m., freedom!"], "rate": 1.04},
+  "l2": {"text": "Uh... sure, I've got a minute.", "aliases": ["Uh, sure, I've got a minute.", "Sure, I've got a minute.", "Uh... Sure, I've got a minute."], "rate": 1.0},
+  "l3": {"text": "It's night already! That's not a minute!", "aliases": ["It's night already. That's not a minute!", "It's night already, that's not a minute!", "It's night already. That's not a minute."], "rate": 1.04},
+  "l4": {"text": "Finally, going home!", "aliases": ["Finally going home!", "Finally, going home."], "rate": 1.04},
+  "l5": {"text": "No. No, no, no!", "aliases": ["No, no, no, no!", "No. No, no, no.", "No! No, no, no!"], "rate": 1.04}
+ },
+ "slug": "minutka",
+ "retime": true
+}

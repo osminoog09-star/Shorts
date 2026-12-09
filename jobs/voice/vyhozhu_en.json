@@ -1,0 +1,54 @@
+{
+  "job_id": "vyhozhu_en",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Movie starts in five minutes! Where are you?!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Movie starts in five minutes. Where are you?",
+        "Movie starts in 5 minutes! Where are you?",
+        "Movie starts in 5 minutes. Where are you?"
+      ]
+    },
+    {
+      "id": "l2",
+      "text": "The trailers are on. Where are you?",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "The trailers are on, where are you?"
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "The movie started! Where are you?!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "The movie started. Where are you?",
+        "The movie started, where are you?"
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "The movie... is over.",
+      "rate": 0.98,
+      "asr_text_aliases": [
+        "The movie is over.",
+        "The movie... Is over."
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "What do you mean, early?!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "What do you mean early?",
+        "What do you mean, early?",
+        "What do you mean early!"
+      ]
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}

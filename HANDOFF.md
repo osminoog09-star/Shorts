@@ -1,3 +1,9 @@
+## 09.12 вечер · Claude · два мульт-Shorts + EN-зеркала в расписании
+- «Друг «уже выходит»» RU t8ig-WlV6B8 / EN lYC7qhzmgYE → вс 13.12 10:00; «Есть минутка?» RU tJ3kp_GwDbs / EN h_PsVpH_2lc → пн 14.12 14:00. Квитанции `publishing/receipts/{mult,en}_{vyhozhu,minutka}_*.json`, паспорта `shorts/mult/*/PUBLISH.md`.
+- Гипотеза SHARE-TAG (плашка «Отметь друга/коллегу»). Проверки: антислоп ≈92/100, editor_check, check.py 0 FAIL, look.py.
+- Новое: `tools/mult/layout.py`, `tools/mult/build.py` (лимитер против −16 LUFS, тот же фикс в en_mirror). На EN-канале создан плейлист «M1lash Cartoons».
+- Решение Дениса: второй герой — свой голос (AGENTS §3). Осталось: закрепы 12–14.12 (RU/EN), Lab EN ждёт подтверждения телефона Денисом.
+
 ## 09.12.2026 · Claude · Аналитика всех каналов через API
 
 - `scripts/youtube_analytics.py` (ежедневно `youtube-analytics.yml`): кроме просмотров теперь удержание по секундам, подписчики/неподписчики, страны, возраст-пол, устройства, репосты (`latest.json → deep`).

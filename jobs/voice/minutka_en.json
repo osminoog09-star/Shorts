@@ -1,0 +1,59 @@
+{
+  "job_id": "minutka_en",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Friday, six p.m. Freedom!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Friday, 6 p.m. Freedom!",
+        "Friday, six PM. Freedom!",
+        "Friday, 6 PM. Freedom!",
+        "Friday, 6pm. Freedom!",
+        "Friday, six p.m., freedom!"
+      ]
+    },
+    {
+      "id": "l2",
+      "text": "Uh... sure, I've got a minute.",
+      "rate": 1.0,
+      "asr_text_aliases": [
+        "Uh, sure, I've got a minute.",
+        "Sure, I've got a minute.",
+        "Uh... Sure, I've got a minute."
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "It's night already! That's not a minute!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "It's night already. That's not a minute!",
+        "It's night already, that's not a minute!",
+        "It's night already. That's not a minute."
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "Finally, going home!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Finally going home!",
+        "Finally, going home."
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "No. No, no, no!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "No, no, no, no!",
+        "No. No, no, no.",
+        "No! No, no, no!"
+      ]
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}
