@@ -469,7 +469,7 @@
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
   "snapshot_date": "2026-12-09",
-  "fetched_at": "2026-12-09T17:13:11.431211+00:00",
+  "fetched_at": "2026-12-09T17:17:18.548304+00:00",
   "inventory": [
     {
       "video_id": "CsNcIgwwsXs",
@@ -520,7 +520,7 @@
       "duration": "PT23S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "8",
+        "viewCount": "6",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -1694,6 +1694,618 @@
       "GCqGnZYqyeI": [],
       "A6pjLh4MnBw": [],
       "EMrsQE5J1-k": []
+    }
+  },
+  "deep": {
+    "start": "2026-11-17",
+    "end": "2026-12-08",
+    "subscribed_status": {
+      "_Jbl72Z8hec": [],
+      "O0b2N1XgsIM": [],
+      "QF2InYD6sig": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 2,
+          "averageViewPercentage": 103.73000000000002
+        }
+      ],
+      "hMfZGcJgr7o": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1150,
+          "averageViewPercentage": 47.01
+        }
+      ],
+      "zWyeANZenW4": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1886,
+          "averageViewPercentage": 84.5
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 3,
+          "averageViewPercentage": 0
+        }
+      ],
+      "4dxHfcyz5_U": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1534,
+          "averageViewPercentage": 75.26
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 0,
+          "averageViewPercentage": 0
+        }
+      ],
+      "C5wotTRprz0": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1027,
+          "averageViewPercentage": 75.4
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 0
+        }
+      ],
+      "5WfFJ3zjuuk": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1010,
+          "averageViewPercentage": 70.17
+        }
+      ],
+      "gcp9uKUJxcI": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1221,
+          "averageViewPercentage": 79.66
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 2,
+          "averageViewPercentage": 102.22
+        }
+      ],
+      "i2qeBhqMIag": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 2401,
+          "averageViewPercentage": 91.59
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 0,
+          "averageViewPercentage": 0
+        }
+      ],
+      "kE5AwcjUIGs": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 504,
+          "averageViewPercentage": 38.43
+        }
+      ],
+      "xSzrMYhY270": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 138,
+          "averageViewPercentage": 42.14
+        }
+      ],
+      "Lb0LQN5lYYg": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 49,
+          "averageViewPercentage": 43.22
+        }
+      ],
+      "bPJvEP9W858": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 51,
+          "averageViewPercentage": 50.62
+        }
+      ],
+      "HryBj9vAaV8": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 82,
+          "averageViewPercentage": 67.83
+        }
+      ],
+      "oHbvqE7_7fE": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 66,
+          "averageViewPercentage": 79.48
+        }
+      ],
+      "G3otK6G2aWk": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 221,
+          "averageViewPercentage": 40.47
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 0
+        }
+      ],
+      "ihVQaRmsC4k": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 0,
+          "averageViewPercentage": 0
+        }
+      ],
+      "I6o9cQgfFAA": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1126,
+          "averageViewPercentage": 52.94
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 2,
+          "averageViewPercentage": 85.21
+        }
+      ],
+      "AvdPatScY7k": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 0.67
+        }
+      ],
+      "8FPw2oKcldI": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 92,
+          "averageViewPercentage": 50.06
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 31.230000000000004
+        }
+      ],
+      "ExPX8GxpDh4": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 79,
+          "averageViewPercentage": 40.89
+        }
+      ],
+      "RVK7-_8J23w": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 90,
+          "averageViewPercentage": 42.07
+        }
+      ],
+      "AtrbxGBNn7M": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1015,
+          "averageViewPercentage": 50.580000000000005
+        }
+      ],
+      "gJD5USTvhmw": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 144,
+          "averageViewPercentage": 50.519999999999996
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 0,
+          "averageViewPercentage": 0
+        }
+      ],
+      "k9BkSWFMeEI": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 271,
+          "averageViewPercentage": 44.81
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 51.46000000000001
+        }
+      ],
+      "PM9ry5Y10_o": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 2,
+          "averageViewPercentage": 5.89
+        }
+      ],
+      "7rkj5AGS3Y8": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 317,
+          "averageViewPercentage": 107.93000000000002
+        }
+      ],
+      "_FZeP_gpyHg": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 58,
+          "averageViewPercentage": 46.46
+        }
+      ],
+      "kGKZgAoiNgk": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 0.7
+        }
+      ],
+      "GCqGnZYqyeI": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 112,
+          "averageViewPercentage": 52.93
+        },
+        {
+          "subscribedStatus": "SUBSCRIBED",
+          "views": 1,
+          "averageViewPercentage": 0
+        }
+      ],
+      "A6pjLh4MnBw": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 2,
+          "averageViewPercentage": 36.36
+        }
+      ],
+      "EMrsQE5J1-k": [
+        {
+          "subscribedStatus": "UNSUBSCRIBED",
+          "views": 25,
+          "averageViewPercentage": 49.95
+        }
+      ]
+    },
+    "sharing": [
+      {
+        "sharingService": "OTHER",
+        "shares": 1
+      },
+      {
+        "sharingService": "SNAPCHAT",
+        "shares": 1
+      }
+    ],
+    "countries": [
+      {
+        "country": "AZ",
+        "views": 0,
+        "averageViewPercentage": 0
+      },
+      {
+        "country": "BY",
+        "views": 1169,
+        "averageViewPercentage": 67.35
+      },
+      {
+        "country": "CZ",
+        "views": 15,
+        "averageViewPercentage": 55.97
+      },
+      {
+        "country": "DE",
+        "views": 508,
+        "averageViewPercentage": 54.230000000000004
+      },
+      {
+        "country": "EE",
+        "views": 619,
+        "averageViewPercentage": 68.84
+      },
+      {
+        "country": "FI",
+        "views": 17,
+        "averageViewPercentage": 53.59
+      },
+      {
+        "country": "FR",
+        "views": 54,
+        "averageViewPercentage": 60.01
+      },
+      {
+        "country": "GB",
+        "views": 56,
+        "averageViewPercentage": 52.04
+      },
+      {
+        "country": "HK",
+        "views": 52,
+        "averageViewPercentage": 72.77
+      },
+      {
+        "country": "IR",
+        "views": 19,
+        "averageViewPercentage": 66.9
+      },
+      {
+        "country": "KG",
+        "views": 577,
+        "averageViewPercentage": 60.18
+      },
+      {
+        "country": "KZ",
+        "views": 1639,
+        "averageViewPercentage": 65.11
+      },
+      {
+        "country": "LT",
+        "views": 28,
+        "averageViewPercentage": 81.32
+      },
+      {
+        "country": "LV",
+        "views": 15,
+        "averageViewPercentage": 41.88
+      },
+      {
+        "country": "MD",
+        "views": 15,
+        "averageViewPercentage": 27.88
+      },
+      {
+        "country": "NL",
+        "views": 152,
+        "averageViewPercentage": 57.830000000000005
+      },
+      {
+        "country": "PL",
+        "views": 126,
+        "averageViewPercentage": 62.91
+      },
+      {
+        "country": "RO",
+        "views": 22,
+        "averageViewPercentage": 73.07
+      },
+      {
+        "country": "RU",
+        "views": 4437,
+        "averageViewPercentage": 68.95
+      },
+      {
+        "country": "SE",
+        "views": 26,
+        "averageViewPercentage": 55.03
+      },
+      {
+        "country": "TJ",
+        "views": 71,
+        "averageViewPercentage": 63.27
+      },
+      {
+        "country": "UA",
+        "views": 1760,
+        "averageViewPercentage": 60.57
+      },
+      {
+        "country": "US",
+        "views": 221,
+        "averageViewPercentage": 53.5
+      },
+      {
+        "country": "UZ",
+        "views": 797,
+        "averageViewPercentage": 58.46
+      },
+      {
+        "country": "VN",
+        "views": 18,
+        "averageViewPercentage": 29.59
+      }
+    ],
+    "age_gender": [
+      {
+        "ageGroup": "age13-17",
+        "gender": "female",
+        "viewerPercentage": 0.9
+      },
+      {
+        "ageGroup": "age13-17",
+        "gender": "male",
+        "viewerPercentage": 6
+      },
+      {
+        "ageGroup": "age18-24",
+        "gender": "female",
+        "viewerPercentage": 1.6
+      },
+      {
+        "ageGroup": "age18-24",
+        "gender": "male",
+        "viewerPercentage": 12.5
+      },
+      {
+        "ageGroup": "age25-34",
+        "gender": "female",
+        "viewerPercentage": 7.2
+      },
+      {
+        "ageGroup": "age25-34",
+        "gender": "male",
+        "viewerPercentage": 39.2
+      },
+      {
+        "ageGroup": "age35-44",
+        "gender": "female",
+        "viewerPercentage": 7.7
+      },
+      {
+        "ageGroup": "age35-44",
+        "gender": "male",
+        "viewerPercentage": 14
+      },
+      {
+        "ageGroup": "age45-54",
+        "gender": "female",
+        "viewerPercentage": 2.6
+      },
+      {
+        "ageGroup": "age45-54",
+        "gender": "male",
+        "viewerPercentage": 3.8
+      },
+      {
+        "ageGroup": "age55-64",
+        "gender": "female",
+        "viewerPercentage": 1.2
+      },
+      {
+        "ageGroup": "age55-64",
+        "gender": "male",
+        "viewerPercentage": 0.3
+      },
+      {
+        "ageGroup": "age65-",
+        "gender": "female",
+        "viewerPercentage": 2.4
+      },
+      {
+        "ageGroup": "age65-",
+        "gender": "male",
+        "viewerPercentage": 0.6
+      }
+    ],
+    "devices": [
+      {
+        "deviceType": "DESKTOP",
+        "views": 706
+      },
+      {
+        "deviceType": "MOBILE",
+        "views": 13251
+      },
+      {
+        "deviceType": "TABLET",
+        "views": 1089
+      },
+      {
+        "deviceType": "TV",
+        "views": 583
+      }
+    ],
+    "subs_daily": [
+      {
+        "day": "2026-11-17",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-18",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-19",
+        "subscribersGained": 0,
+        "subscribersLost": 1
+      },
+      {
+        "day": "2026-11-20",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-21",
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-22",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-23",
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-24",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-25",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-26",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-27",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-28",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-29",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-11-30",
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-01",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-02",
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-03",
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-04",
+        "subscribersGained": 1,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-05",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-06",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    ],
+    "errors": {
+      "retention": 412
     }
   },
   "limitations": [
