@@ -27,18 +27,18 @@
 
 ## Claude
 
-### «Османская империя на карте» 8–10 мин, основной канал + EN-зеркало · начато 09.12 14:10 · обновлено 09.12 16:10
-Цель: длинное видео 1920×1080 по скилу `map-documentary`, голос E; тема/длина/канал утверждены Денисом 09.12, черновик карты он смотрел («вроде норм»), просил довести всё до конца и сделать полный аудит.
+### «Османская империя на карте» 8–10 мин, основной канал + EN-зеркало · начато 09.12 14:10 · обновлено 09.12 16:50
+Цель: длинное видео 1920×1080 по скилу `map-documentary`, голос E; тема/длина/канал утверждены Денисом 09.12, просил довести до конца и сделать полный аудит.
 Шаги:
-- [x] 1. Факты `research.md`, сценарий `SCRIPT.md`, слоп ≈90/100.
-- [~] 2. Голос RU: `voice_ru/audio` (лог `voice.log`), затем автоматически EN (`jobs/voice/map_ottoman_en.json` → `voice_en`, лог `voice_en.log`).
-- [x] 3. Карты: `prep_geo.py` → `films/films/map_ottoman/geo.js` (historical-basemaps GPL-3.0 + Natural Earth).
-- [x] 4. Движок `films/films/map_ottoman/film.js` (VideoSpawner «Османская империя на карте»), EN через `index_en.html` + `i18n_en.js`, 4 картины SDXL (`sdxl_pics.py`, подписаны «Иллюстрация»).
-- [ ] 5. После голоса: `make_timeline.py` (реальные длительности) → `node dump_cues.js` → `mix.py` → рендер `render.js` (RU), то же для EN (`timeline_en.js`, PAGE=index_en.html) → check.py/look.py.
-- [ ] 6. `gen_publish.py` (главы по таймингам) → приватная заливка RU (release + youtube-direct) и EN → дата сб 12.12 10:00 (сверить Studio) → полный аудит.
-Следующий шаг: дождаться EXIT в voice.log, шаг 5.
+- [x] 1–4. Факты, сценарий, карты, движок `films/films/map_ottoman/film.js`, картины SDXL.
+- [x] 5. RU: аудит фактов (исправлены Каспий 1683 → линия Зохаба, реплика 2 «до Кавказа», карта 1498), рендер v5, `C:/M1lash/Готово/ottoman_ru_20261212.mp4` check 0 FAIL.
+- [x] 6. RU залит приватно **CsNcIgwwsXs**, обложка, плейлист «История на карте», язык видео русский; **запланирован 12.12 10:00** (квитанция scheduled).
+- [ ] 7. RU субтитры `films/films/map_ottoman/render/ottoman_ru.srt` — Studio → Языки → «Загрузить вручную» (первая попытка во время обработки не встала, проверить).
+- [ ] 8. Закреп (текст — `pinned_comment` в `publishing/queue/map_ottoman.json`) — после выхода 12.12 (утренний цикл).
+- [~] 9. EN: голос `voice_en` (20) + `voice_en2` (фон, лог `voice_en2.log`, EXIT в конце) → слить в `voice_en/audio` → `make_timeline.py jobs/voice/map_ottoman_en.json voice_en films/films/map_ottoman/timeline_en.js` → cues_en (dump_cues для index_en.html) → mix EN → рендер PAGE=index_en.html → finish → check → `gen_publish_en.py` (обложка `thumb_en.jpg` готова). Заливка EN: токена EN нет, файл >10 МБ → путь Денису, дата 12.12 10:00.
+Следующий шаг: шаг 9 после EXIT в voice_en2.log; шаг 7.
 Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `films/films/map_ottoman/`, `longform/map_ottoman/`.
-Ждёт Дениса: нет.
+Ждёт Дениса: только ручная заливка EN-файла на M1lash93eng (нет EN-токена).
 
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
 
