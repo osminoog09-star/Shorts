@@ -1,23 +1,23 @@
 {
   "start": "2026-11-17",
-  "end": "2026-12-07",
+  "end": "2026-12-08",
   "videos": {
     "i2qeBhqMIag": {
       "video": "i2qeBhqMIag",
-      "views": 2387,
-      "engagedViews": 1036,
-      "averageViewPercentage": 91.6,
+      "views": 2401,
+      "engagedViews": 1043,
+      "averageViewPercentage": 91.59,
       "averageViewDuration": 22,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 14,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 435
+      "estimatedMinutesWatched": 438
     },
     "zWyeANZenW4": {
       "video": "zWyeANZenW4",
-      "views": 1890,
+      "views": 1893,
       "engagedViews": 868,
       "averageViewPercentage": 84.45,
       "averageViewDuration": 15,
@@ -26,24 +26,24 @@
       "likes": 7,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 242
+      "estimatedMinutesWatched": 243
     },
     "4dxHfcyz5_U": {
       "video": "4dxHfcyz5_U",
-      "views": 1511,
-      "engagedViews": 830,
-      "averageViewPercentage": 74.89,
+      "views": 1534,
+      "engagedViews": 843,
+      "averageViewPercentage": 75.26,
       "averageViewDuration": 15,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 17,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 234
+      "estimatedMinutesWatched": 239
     },
     "gcp9uKUJxcI": {
       "video": "gcp9uKUJxcI",
-      "views": 1222,
+      "views": 1223,
       "engagedViews": 583,
       "averageViewPercentage": 79.7,
       "averageViewDuration": 21,
@@ -53,6 +53,19 @@
       "comments": 1,
       "shares": 0,
       "estimatedMinutesWatched": 223
+    },
+    "hMfZGcJgr7o": {
+      "video": "hMfZGcJgr7o",
+      "views": 1150,
+      "engagedViews": 532,
+      "averageViewPercentage": 47.01,
+      "averageViewDuration": 15,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "estimatedMinutesWatched": 155
     },
     "I6o9cQgfFAA": {
       "video": "I6o9cQgfFAA",
@@ -69,16 +82,16 @@
     },
     "C5wotTRprz0": {
       "video": "C5wotTRprz0",
-      "views": 1017,
-      "engagedViews": 232,
-      "averageViewPercentage": 74.85,
+      "views": 1028,
+      "engagedViews": 235,
+      "averageViewPercentage": 75.4,
       "averageViewDuration": 15,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 6,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 78
+      "estimatedMinutesWatched": 80
     },
     "AtrbxGBNn7M": {
       "video": "AtrbxGBNn7M",
@@ -95,9 +108,9 @@
     },
     "5WfFJ3zjuuk": {
       "video": "5WfFJ3zjuuk",
-      "views": 1007,
-      "engagedViews": 382,
-      "averageViewPercentage": 70.19,
+      "views": 1010,
+      "engagedViews": 383,
+      "averageViewPercentage": 70.17,
       "averageViewDuration": 16,
       "subscribersGained": 0,
       "subscribersLost": 0,
@@ -108,20 +121,20 @@
     },
     "kE5AwcjUIGs": {
       "video": "kE5AwcjUIGs",
-      "views": 502,
-      "engagedViews": 121,
-      "averageViewPercentage": 38.34,
+      "views": 504,
+      "engagedViews": 122,
+      "averageViewPercentage": 38.43,
       "averageViewDuration": 11,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 3,
       "comments": 0,
       "shares": 0,
-      "estimatedMinutesWatched": 31
+      "estimatedMinutesWatched": 32
     },
     "7rkj5AGS3Y8": {
       "video": "7rkj5AGS3Y8",
-      "views": 316,
+      "views": 317,
       "engagedViews": 180,
       "averageViewPercentage": 107.93000000000002,
       "averageViewDuration": 43,
@@ -379,7 +392,7 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
-    "O0b2N1XgsIM": {
+    "CsNcIgwwsXs": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -391,7 +404,19 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "hMfZGcJgr7o": {
+    "06Mv8PL11XE": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "OIa3Mj_1jRE": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -404,6 +429,18 @@
       "estimatedMinutesWatched": null
     },
     "_Jbl72Z8hec": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "O0b2N1XgsIM": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -431,9 +468,65 @@
   "unsupported_metrics": [],
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
-  "snapshot_date": "2026-12-08",
-  "fetched_at": "2026-12-08T19:37:22.682559+00:00",
+  "snapshot_date": "2026-12-09",
+  "fetched_at": "2026-12-09T17:13:11.431211+00:00",
   "inventory": [
+    {
+      "video_id": "CsNcIgwwsXs",
+      "title": "Османская империя на карте: как пограничное княжество взяло Константинополь и продержалось 600 лет",
+      "published_at": "2026-12-09T13:40:39Z",
+      "duration": "PT9M23S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "06Mv8PL11XE",
+      "title": "Зарплата каждую минуту. Сначала было круто 💀 #shorts",
+      "published_at": "2026-12-09T12:13:08Z",
+      "duration": "PT26S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "OIa3Mj_1jRE",
+      "title": "Биг-Бен чинят монеткой 🪙 #shorts",
+      "published_at": "2026-12-09T11:57:18Z",
+      "duration": "PT33S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "_Jbl72Z8hec",
+      "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
+      "published_at": "2026-12-09T10:00:12Z",
+      "duration": "PT23S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "8",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    },
     {
       "video_id": "O0b2N1XgsIM",
       "title": "Колонка разучилась врать. Зря 💀 #shorts",
@@ -441,11 +534,11 @@
       "duration": "PT26S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1101",
+        "viewCount": "1122",
         "likeCount": "11",
         "dislikeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
@@ -455,11 +548,11 @@
       "duration": "PT44S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1188",
+        "viewCount": "1190",
         "likeCount": "15",
         "dislikeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
@@ -469,8 +562,8 @@
       "duration": "PT32S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1218",
-        "likeCount": "7",
+        "viewCount": "1241",
+        "likeCount": "8",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -483,25 +576,11 @@
       "duration": "PT18S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1890",
+        "viewCount": "1891",
         "likeCount": "7",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
-      }
-    },
-    {
-      "video_id": "_Jbl72Z8hec",
-      "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
-      "published_at": "2026-12-04T23:28:42Z",
-      "duration": "PT23S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
       }
     },
     {
@@ -567,7 +646,7 @@
       "duration": "PT25S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "2415",
+        "viewCount": "2420",
         "likeCount": "14",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -581,7 +660,7 @@
       "duration": "PT29S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "506",
+        "viewCount": "508",
         "likeCount": "3",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -898,10 +977,10 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "15977",
+    "viewCount": "17128",
     "subscriberCount": "55",
     "hiddenSubscriberCount": false,
-    "videoCount": "32"
+    "videoCount": "33"
   },
   "recent_daily_views": [
     {
@@ -974,18 +1053,26 @@
     },
     {
       "day": "2026-12-04",
-      "views": 1427
+      "views": 1426
     },
     {
       "day": "2026-12-05",
       "views": 2098
+    },
+    {
+      "day": "2026-12-06",
+      "views": 1208
     }
   ],
-  "last_observed_view_day": "2026-12-05",
+  "last_observed_view_day": "2026-12-06",
   "traffic": {
     "start": "2026-11-17",
-    "end": "2026-12-07",
+    "end": "2026-12-08",
     "videos": {
+      "CsNcIgwwsXs": [],
+      "06Mv8PL11XE": [],
+      "OIa3Mj_1jRE": [],
+      "_Jbl72Z8hec": [],
       "O0b2N1XgsIM": [],
       "QF2InYD6sig": [
         {
@@ -993,26 +1080,50 @@
           "views": 2
         }
       ],
-      "hMfZGcJgr7o": [],
+      "hMfZGcJgr7o": [
+        {
+          "insightTrafficSourceType": "NO_LINK_OTHER",
+          "views": 0
+        },
+        {
+          "insightTrafficSourceType": "SHORTS",
+          "views": 1126
+        },
+        {
+          "insightTrafficSourceType": "YT_CHANNEL",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "YT_SEARCH",
+          "views": 23
+        }
+      ],
       "zWyeANZenW4": [
         {
           "insightTrafficSourceType": "NO_LINK_OTHER",
           "views": 2
         },
         {
+          "insightTrafficSourceType": "NOTIFICATION",
+          "views": 2
+        },
+        {
           "insightTrafficSourceType": "SHORTS",
-          "views": 1857
+          "views": 1850
+        },
+        {
+          "insightTrafficSourceType": "YT_CHANNEL",
+          "views": 1
         },
         {
           "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "views": 10
+          "views": 8
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 21
+          "views": 26
         }
       ],
-      "_Jbl72Z8hec": [],
       "4dxHfcyz5_U": [
         {
           "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -1024,10 +1135,14 @@
         },
         {
           "insightTrafficSourceType": "SHORTS",
-          "views": 1488
+          "views": 1508
         },
         {
           "insightTrafficSourceType": "SUBSCRIBER",
+          "views": 1
+        },
+        {
+          "insightTrafficSourceType": "YT_CHANNEL",
           "views": 1
         },
         {
@@ -1036,7 +1151,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 17
+          "views": 19
         }
       ],
       "C5wotTRprz0": [
@@ -1050,7 +1165,7 @@
         },
         {
           "insightTrafficSourceType": "SHORTS",
-          "views": 993
+          "views": 1003
         },
         {
           "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -1058,7 +1173,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 19
+          "views": 20
         }
       ],
       "5WfFJ3zjuuk": [
@@ -1072,7 +1187,7 @@
         },
         {
           "insightTrafficSourceType": "SHORTS",
-          "views": 989
+          "views": 992
         },
         {
           "insightTrafficSourceType": "YT_CHANNEL",
@@ -1114,7 +1229,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 30
+          "views": 31
         }
       ],
       "i2qeBhqMIag": [
@@ -1132,7 +1247,11 @@
         },
         {
           "insightTrafficSourceType": "PLAYLIST",
-          "views": 4
+          "views": 7
+        },
+        {
+          "insightTrafficSourceType": "RELATED_VIDEO",
+          "views": 1
         },
         {
           "insightTrafficSourceType": "SHORTS",
@@ -1156,7 +1275,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 150
+          "views": 160
         }
       ],
       "kE5AwcjUIGs": [
@@ -1182,7 +1301,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 23
+          "views": 25
         }
       ],
       "xSzrMYhY270": [
@@ -1472,7 +1591,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 4
+          "views": 5
         }
       ],
       "_FZeP_gpyHg": [
@@ -1539,11 +1658,14 @@
       ]
     },
     "unsupported_metrics": {
+      "CsNcIgwwsXs": [],
+      "06Mv8PL11XE": [],
+      "OIa3Mj_1jRE": [],
+      "_Jbl72Z8hec": [],
       "O0b2N1XgsIM": [],
       "QF2InYD6sig": [],
       "hMfZGcJgr7o": [],
       "zWyeANZenW4": [],
-      "_Jbl72Z8hec": [],
       "4dxHfcyz5_U": [],
       "C5wotTRprz0": [],
       "5WfFJ3zjuuk": [],
