@@ -40,21 +40,6 @@
 Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `longform/map_ottoman/`.
 Ждёт Дениса: нет.
 
-### «Биг-Бен и монетка» (Инж. парадоксы #2) на чт 10.12 14:00 + EN · начато 06.12 13:00 · обновлено 09.12 20:30
-Цель: RU+EN ролик ~28 с голосом E, залит в Studio на 10.12 14:00 (оба канала).
-Шаги:
-- [x] 1. Сценарий 10 реплик, `jobs/voice/big_ben_main.json`, сцены `2d-video/projects/big_ben/scenes/shots/01_bigben.js`, паспорт `shorts/inzh_paradoksy/big_ben_penny/PUBLISH.md`, EN-спека `tools/en_mirror/specs/big_ben.json`.
-- [x] 2. Голос RU → `C:/M1lash/Работа/2d/big_ben/voice_ru`; фоны `python tools/style_test/sdxl_plates_big_ben.py`; `python -I C:/M1lash/Работа/2d/big_ben/assemble.py ru`.
-- [x] 3. Рендер/микс/громкость/check/look (как `C:/M1lash/Работа/2d/kolobok/build.sh`), аудит `tools/voice/audit.py`.
-- [x] 4. EN: `python tools/en_mirror/mirror.py big_ben all` → `build`.
-- [ ] 5. Заливка RU (M1lash) и EN (M1lash93eng) в Studio — **Chrome-расширение 06.12 не подключено**.
-Следующий шаг: залить в Studio. RU (M1lash, канал UC919eyHbOIgjsnH8z70pmZw): файл `2d-video/projects/big_ben/out/Биг-Бен_и_монетка_up.mp4` (9,4 МБ), паспорт `shorts/inzh_paradoksy/big_ben_penny/PUBLISH.md`, дата чт 10.12 14:00, плейлист «Инженерные парадоксы», Образование, ИИ «Да». EN (M1lash93eng через /channel_switcher): `2d-video/projects/big_ben_en/out/big_ben_en_up.mp4`, тот же слот. Потом квитанции `publishing/receipts/inzh_paradoksy_02_big_ben.json` и `en_big_ben_20261210.json`, строка в `reports/videos.csv`.
-Где промежуточное: `C:/M1lash/Работа/2d/big_ben/`, `2d-video/projects/big_ben(_en)/`.
-Ждёт Дениса: нет (нужен только подключённый Claude in Chrome для заливки). **09.12 20:30: Chrome всё ещё не подключён (list_connected_browsers пусто) — слот 10.12 14:00 под угрозой; залить первым делом в утреннем цикле 10.12 до 14:00, иначе перенести на пт 11.12.** Также ждут Chrome: закреп-вопросы под «Кощей и Колобок» _Jbl72Z8hec (RU) и под прошлыми без закрепа, ответы на комментарии.
-07.12 06:20 UTC: облачный запуск «Продолжить и подстраховка» шаг 5 сделать не может (нет Chrome и файлов ПК). Квитанций big_ben ещё нет — вечерний цикл 06.12 заливку не сделал. Залить с ПК до 09.12.
-07.12 18:20 UTC: повторный облачный запуск — квитанций big_ben всё ещё нет, заливка не сделана. Нужен ПК с Claude in Chrome до 09.12.
-08.12 06:20 UTC: третий облачный запуск — квитанций big_ben нет, заливка не сделана. Слот чт 10.12 14:00; крайний срок заливки — 09.12. Денису отправлено уведомление.
-
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
 
 ## GPT/Codex

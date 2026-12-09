@@ -1,0 +1,49 @@
+{
+  "job_id": "zarplata_en",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "Now I get paid every minute!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Now I get paid every minute."
+      ]
+    },
+    {
+      "id": "l2",
+      "text": "Morning: I'm rich. Biggest coffee!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Morning, I'm rich. Biggest coffee!",
+        "Morning. I'm rich. Biggest coffee."
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "Wait. My mortgage is per minute too?",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Wait, my mortgage is per minute too?"
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "Fine. Then I'm going on vacation!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Fine, then I'm going on vacation!"
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "Give me my monthly paycheck back!",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Give me my monthly paycheck back."
+      ]
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}

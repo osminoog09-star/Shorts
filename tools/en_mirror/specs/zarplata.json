@@ -1,0 +1,37 @@
+{
+ "title": "Paid every minute",
+ "strings": {
+  "v.toFixed(2).replace('.', ',') + ' ₽'": "'$' + v.toFixed(2)",
+  "'А ЧТО ЕСЛИ ЗАРПЛАТА'": "'WHAT IF YOUR SALARY'",
+  "'КАЖДУЮ МИНУТУ?'": "'CAME EVERY MINUTE?'",
+  "'А вам бы'": "'Would you want'",
+  "'так платили?'": "'to be paid like this?'",
+  "'Баланс'": "'Balance'",
+  "'+0,83 ₽ / мин'": "'+$0.83 / min'",
+  "'каждую минуту'": "'every minute'",
+  "'+0,83 ₽'": "'+$0.83'",
+  "'БОГАЧ'": "'RICH'",
+  "'−0,91 ₽ / мин'": "'−$0.91 / min'",
+  "'Ипотека'": "'Mortgage'",
+  "'−0,91 ₽ каждую минуту'": "'−$0.91 every minute'",
+  "'БАНК'": "'BANK'",
+  "'И по секундам.'": "'And by the second.'",
+  "'Не моргайте —'": "'Don’t blink —'",
+  "'идёт начисление.'": "'interest is running.'",
+  "'Отпуск'": "'Vacation'",
+  "'зарплата на паузе ⏸'": "'salary paused ⏸'",
+  "'0 ₽ / мин'": "'$0 / min'",
+  "'Подписка на M1lash'": "'Subscribe to M1lash'",
+  "'бесплатно. Пока что.'": "'it’s free. For now.'",
+  "'₽'": "'$'"
+ },
+ "lines": {
+  "l1": {"text": "Now I get paid every minute!", "aliases": ["Now I get paid every minute."], "rate": 1.04},
+  "l2": {"text": "Morning: I'm rich. Biggest coffee!", "aliases": ["Morning, I'm rich. Biggest coffee!", "Morning. I'm rich. Biggest coffee."], "rate": 1.04},
+  "l3": {"text": "Wait. My mortgage is per minute too?", "aliases": ["Wait, my mortgage is per minute too?"], "rate": 1.04},
+  "l4": {"text": "Fine. Then I'm going on vacation!", "aliases": ["Fine, then I'm going on vacation!"], "rate": 1.04},
+  "l5": {"text": "Give me my monthly paycheck back!", "aliases": ["Give me my monthly paycheck back."], "rate": 1.04}
+ },
+ "slug": "zarplata",
+ "retime": true
+}

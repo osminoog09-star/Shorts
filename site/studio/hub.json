@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T11:35:17.265581+00:00",
- "api_fetched_at": "2026-12-05T16:27:43.154137+00:00",
+ "generated_at": "2026-12-09T12:20:57.159598+00:00",
+ "api_fetched_at": "2026-12-08T19:37:22.682559+00:00",
  "studio_snapshot": "2026-12-04",
  "channel": {
-  "subscribers": 53,
-  "views_current_videos": 10012,
-  "video_count": 29,
+  "subscribers": 55,
+  "views_current_videos": 15977,
+  "video_count": 32,
   "views_lifetime_studio": 65640,
   "facts": [
    "За всё время на канале 65,6 тыс. просмотров (YouTube Studio, 04.12). Около 53 тыс. из них дали кино- и ИИ-Shorts, которые убраны с канала 24–26.11. На роликах, которые есть сейчас, — ~12 тыс.",
@@ -76,31 +76,53 @@
   },
   {
    "day": "2026-12-02",
-   "views": 1284
+   "views": 1272
+  },
+  {
+   "day": "2026-12-03",
+   "views": 1423
+  },
+  {
+   "day": "2026-12-04",
+   "views": 1427
+  },
+  {
+   "day": "2026-12-05",
+   "views": 2098
   }
  ],
  "ypp": {
-  "subs_per_day": 0.39,
-  "shorts_views_per_day": 342,
+  "subs_per_day": 0.36,
+  "shorts_views_per_day": 565,
   "need_subs": 1000,
   "need_shorts_views_90d": 10000000,
-  "shorts_views_90d": 33556
+  "shorts_views_90d": 35721
  },
  "rubrics": [
   {
    "name": "Мультики M1lash",
-   "count": 6,
-   "views_total": 8532,
-   "views_median": 1320.5,
+   "count": 8,
+   "views_total": 11433,
+   "views_median": 1221.5,
    "avg_view_pct_median": 78.2,
    "stayed_median": 49.4,
-   "like_rate_pct": 0.9,
+   "like_rate_pct": 0.83,
    "about": "Короткие мультики 18–32 с про умную технику, которая издевается над героем DEN. Голос Дениса, движок 2d-video. Основной формат с 30.11."
+  },
+  {
+   "name": "Инженерные парадоксы",
+   "count": 1,
+   "views_total": 1188,
+   "views_median": 1188,
+   "avg_view_pct_median": 103.7,
+   "stayed_median": null,
+   "like_rate_pct": 1.26,
+   "about": "Научпоп-Shorts: вещь, которая «не должна работать», но работает. Эксперимент с 04.12."
   },
   {
    "name": "Игры: Active Matter",
    "count": 5,
-   "views_total": 2080,
+   "views_total": 2084,
    "views_median": 222,
    "avg_view_pct_median": 42.1,
    "stayed_median": 56.2,
@@ -110,7 +132,7 @@
   {
    "name": "Игры: Wardogs",
    "count": 14,
-   "views_total": 2362,
+   "views_total": 2365,
    "views_median": 80.5,
    "avg_view_pct_median": 50.5,
    "stayed_median": 59.0,
@@ -130,208 +152,21 @@
  ],
  "videos": [
   {
-   "id": "zWyeANZenW4",
-   "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
-   "published_at": "2026-12-05T08:00:37Z",
-   "publish_at": "2026-12-05T10:00:00+02:00",
-   "privacy": "public",
-   "duration_s": 18,
-   "kind": "short",
-   "rubric": "Мультики M1lash",
-   "views": 1497,
-   "likes": 7,
-   "comments": 1,
-   "an": {
-    "window": [
-     "2026-11-17",
-     "2026-12-04"
-    ],
-    "engaged_views": null,
-    "avg_view_pct": null,
-    "avg_view_s": null,
-    "subs": null,
-    "shares": null,
-    "minutes": null
-   },
-   "traffic": {},
-   "studio": null,
-   "production": {
-    "project": "girl",
-    "duration_s": 17.0,
-    "fps": 24,
-    "aspect": "9:16",
-    "style": "2D-код (dusk)",
-    "shots": 9,
-    "avg_shot_s": 1.89,
-    "sets": [
-     "room"
-    ],
-    "sfx_cues": 16,
-    "captions": true,
-    "music": true,
-    "first_shot": {
-     "line": "Почему гирлянда горит только красным?!",
-     "scene": "tree red only + trial ended popup + hook banner",
-     "end": 2.6
-    },
-    "script": [
-     {
-      "t": 0.3,
-      "text": "Почему гирлянда горит только красным?!"
-     },
-     {
-      "t": 4.3,
-      "text": "Платить за мигание?! Ну уж нет."
-     },
-     {
-      "t": 9.0,
-      "text": "Вот! Как у бабушки. Бесплатно!"
-     },
-     {
-      "t": 13.0,
-      "text": "Даже бабушкины?!"
-     }
-    ],
-    "logline": "умная гирлянда после пробного периода горит только красным: цвета — Premium 299 ₽/мес, мигание +99 ₽, на звезде реклама. Герой вешает бабушкины лампочки — тепло, бесплатно. Умная колонка: «Обнаружено устройство без подписки — отключено». «Даже бабушкины?!» Звезда предлагает: «Бабушкины лампочки всего 49 ₽/мес». 17 с, 9:16, голос Дениса. Сезон: декабрь.",
-    "receipt": "mult_girl_20261201.json",
-    "voice": "jobs/voice/girl_main.json, qwen3-tts-local denis, ASR 4/4 PASS",
-    "source_note": "2d-video/projects/girl (final , 17.0 s, -14.9 LUFS, check.py 0 fail, decode OK",
-    "hook_rules": null,
-    "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
-    "playlist": "Мультики M1lash"
-   },
-   "description": null,
-   "tags": null,
-   "note": null,
-   "stayed_pct": null,
-   "avg_pct": null
-  },
-  {
-   "id": "_Jbl72Z8hec",
-   "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
-   "published_at": "2026-12-04T23:28:42Z",
-   "publish_at": "2026-12-09T12:00:00+02:00",
-   "privacy": "private",
-   "duration_s": 23,
-   "kind": "short",
-   "rubric": "Другое",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "an": {
-    "window": [
-     "2026-11-17",
-     "2026-12-04"
-    ],
-    "engaged_views": null,
-    "avg_view_pct": null,
-    "avg_view_s": null,
-    "subs": null,
-    "shares": null,
-    "minutes": null
-   },
-   "traffic": {},
-   "studio": null,
-   "production": null,
-   "description": null,
-   "tags": null,
-   "note": null,
-   "stayed_pct": null,
-   "avg_pct": null
-  },
-  {
-   "id": "4dxHfcyz5_U",
-   "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
-   "published_at": "2026-12-04T18:00:31Z",
-   "publish_at": "2026-12-04T20:00:00+02:00",
-   "privacy": "public",
-   "duration_s": 21,
-   "kind": "short",
-   "rubric": "Мультики M1lash",
-   "views": 1412,
-   "likes": 17,
-   "comments": 1,
-   "an": {
-    "window": [
-     "2026-11-17",
-     "2026-12-04"
-    ],
-    "engaged_views": null,
-    "avg_view_pct": null,
-    "avg_view_s": null,
-    "subs": null,
-    "shares": null,
-    "minutes": null
-   },
-   "traffic": {},
-   "studio": null,
-   "production": {
-    "project": "cena",
-    "duration_s": 20.6,
-    "fps": 24,
-    "aspect": "9:16",
-    "style": "2D-код (dusk)",
-    "shots": 11,
-    "avg_shot_s": 1.87,
-    "sets": [
-     "room"
-    ],
-    "sfx_cues": 15,
-    "captions": true,
-    "music": true,
-    "first_shot": {
-     "line": "Почему у меня дороже?!",
-     "scene": "two phones: 1 990 vs 2 990 + hook banner",
-     "end": 2.0
-    },
-    "script": [
-     {
-      "t": 0.3,
-      "text": "Почему у меня дороже?! Это же одни и те же наушники!"
-     },
-     {
-      "t": 5.5,
-      "text": "Я платёжеспособный?! Ну, сейчас."
-     },
-     {
-      "t": 11.8,
-      "text": "Девятьсот девяносто! Беру!"
-     },
-     {
-      "t": 15.3,
-      "text": "А можно я снова буду богатым?"
-     }
-    ],
-    "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
-    "receipt": "mult_cena_20261201.json",
-    "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
-    "source_note": "2d-video/projects/cena v2 (04.12: new s001 = big angry hero face + both price tags from frame 0; s002 camera closer). Final , 20.6 s, audio unchanged from v1, check.py 0 fail",
-    "hook_rules": null,
-    "thumbnail": "custom thumb_cena.jpg (same as v1)",
-    "playlist": "Мультики M1lash"
-   },
-   "description": null,
-   "tags": null,
-   "note": "Версия 2 (04.12): с первого кадра крупное злое лицо героя и оба ценника. Первая версия SdzHKFVkWh4 начиналась с карточек без героя — снята с даты, приватная. Сравнить «продолжили смотреть» с «Пылесосом».",
-   "stayed_pct": null,
-   "avg_pct": null
-  },
-  {
    "id": "O0b2N1XgsIM",
    "title": "Колонка разучилась врать. Зря 💀 #shorts",
-   "published_at": "2026-12-04T17:11:00Z",
+   "published_at": "2026-12-08T11:00:36Z",
    "publish_at": "2026-12-08T13:00:00+02:00",
-   "privacy": "private",
+   "privacy": "public",
    "duration_s": 26,
    "kind": "short",
    "rubric": "Мультики M1lash",
-   "views": 0,
-   "likes": 0,
+   "views": 1101,
+   "likes": 11,
    "comments": 0,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": null,
     "avg_view_pct": null,
@@ -398,28 +233,30 @@
   {
    "id": "QF2InYD6sig",
    "title": "Ледник построили вручную 🧊 #shorts",
-   "published_at": "2026-12-04T13:15:02Z",
+   "published_at": "2026-12-07T12:00:07Z",
    "publish_at": "2026-12-07T14:00:00+02:00",
-   "privacy": "private",
+   "privacy": "public",
    "duration_s": 44,
    "kind": "short",
    "rubric": "Инженерные парадоксы",
-   "views": 2,
-   "likes": 0,
+   "views": 1188,
+   "likes": 15,
    "comments": 0,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
-    "engaged_views": null,
-    "avg_view_pct": null,
-    "avg_view_s": null,
-    "subs": null,
-    "shares": null,
-    "minutes": null
+    "engaged_views": 1,
+    "avg_view_pct": 103.7,
+    "avg_view_s": 45,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 0
    },
-   "traffic": {},
+   "traffic": {
+    "SUBSCRIBER": 2
+   },
    "studio": null,
    "production": {
     "project": "ice_stupa",
@@ -500,7 +337,325 @@
    "tags": null,
    "note": null,
    "stayed_pct": null,
+   "avg_pct": 103.7
+  },
+  {
+   "id": "hMfZGcJgr7o",
+   "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
+   "published_at": "2026-12-06T08:00:27Z",
+   "publish_at": "2026-12-06T10:00:00+02:00",
+   "privacy": "public",
+   "duration_s": 32,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 1218,
+   "likes": 7,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-07"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": {
+    "project": "dobro",
+    "duration_s": 31.0,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "гибрид: фоны SDXL + люди кодом",
+    "shots": 10,
+    "avg_shot_s": 3.1,
+    "sets": [
+     "city",
+     "street"
+    ],
+    "sfx_cues": 36,
+    "captions": false,
+    "music": true,
+    "first_shot": {
+     "line": "",
+     "scene": "manhole: lid kicked over the hole",
+     "end": 3
+    },
+    "script": [],
+    "logline": "Формат по референсу kIDylTl-toc (162 тыс. при 768 подписчиках): тихие сценки доброты по ~3 с, без речи, плашка сверху, финал-награда. Своё: герой DEN (красное худи, зелёные шапка/перчатки/длинный шарф-инструмент), зимний город, финал-связка с «Домофоном» (домофон сам открывает дверь, спасённый пылесос заезжает следом).",
+    "receipt": "mult_dobro_20261201.json",
+    "voice": "none (music + SFX only), music procedural (2d-video audio/music.py) — no attribution needed",
+    "source_note": "2d-video/projects/dobro (hybrid style: SDXL painted plates + code ink-outlined rig; final , 31.0 s, -14.1 LUFS, check.py 0 fail; upload copy 2200k 8.6 MB",
+    "hook_rules": null,
+    "thumbnail": null,
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
    "avg_pct": null
+  },
+  {
+   "id": "zWyeANZenW4",
+   "title": "Гирлянда по подписке. Даже бабушкина 💀 #shorts",
+   "published_at": "2026-12-05T08:00:37Z",
+   "publish_at": "2026-12-05T10:00:00+02:00",
+   "privacy": "public",
+   "duration_s": 18,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 1890,
+   "likes": 7,
+   "comments": 1,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-07"
+    ],
+    "engaged_views": 868,
+    "avg_view_pct": 84.5,
+    "avg_view_s": 15,
+    "subs": 0,
+    "shares": 0,
+    "minutes": 242
+   },
+   "traffic": {
+    "NO_LINK_OTHER": 2,
+    "SHORTS": 1857,
+    "YT_OTHER_PAGE": 10,
+    "YT_SEARCH": 21
+   },
+   "studio": null,
+   "production": {
+    "project": "girl",
+    "duration_s": 17.0,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 9,
+    "avg_shot_s": 1.89,
+    "sets": [
+     "room"
+    ],
+    "sfx_cues": 16,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Почему гирлянда горит только красным?!",
+     "scene": "tree red only + trial ended popup + hook banner",
+     "end": 2.6
+    },
+    "script": [
+     {
+      "t": 0.3,
+      "text": "Почему гирлянда горит только красным?!"
+     },
+     {
+      "t": 4.3,
+      "text": "Платить за мигание?! Ну уж нет."
+     },
+     {
+      "t": 9.0,
+      "text": "Вот! Как у бабушки. Бесплатно!"
+     },
+     {
+      "t": 13.0,
+      "text": "Даже бабушкины?!"
+     }
+    ],
+    "logline": "умная гирлянда после пробного периода горит только красным: цвета — Premium 299 ₽/мес, мигание +99 ₽, на звезде реклама. Герой вешает бабушкины лампочки — тепло, бесплатно. Умная колонка: «Обнаружено устройство без подписки — отключено». «Даже бабушкины?!» Звезда предлагает: «Бабушкины лампочки всего 49 ₽/мес». 17 с, 9:16, голос Дениса. Сезон: декабрь.",
+    "receipt": "mult_girl_20261201.json",
+    "voice": "jobs/voice/girl_main.json, qwen3-tts-local denis, ASR 4/4 PASS",
+    "source_note": "2d-video/projects/girl (final , 17.0 s, -14.9 LUFS, check.py 0 fail, decode OK",
+    "hook_rules": null,
+    "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": 84.5
+  },
+  {
+   "id": "_Jbl72Z8hec",
+   "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
+   "published_at": "2026-12-04T23:28:42Z",
+   "publish_at": "2026-12-09T12:00:00+02:00",
+   "privacy": "private",
+   "duration_s": 23,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-07"
+    ],
+    "engaged_views": null,
+    "avg_view_pct": null,
+    "avg_view_s": null,
+    "subs": null,
+    "shares": null,
+    "minutes": null
+   },
+   "traffic": {},
+   "studio": null,
+   "production": {
+    "project": "kolobok",
+    "duration_s": 22.7,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "гибрид: фоны SDXL + люди кодом",
+    "shots": 8,
+    "avg_shot_s": 2.83,
+    "sets": [],
+    "sfx_cues": 19,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "k1",
+     "scene": null,
+     "end": 3.0
+    },
+    "script": [
+     {
+      "t": 0.15,
+      "text": "Кощей, а зачем на джинсах крошечный карман?"
+     },
+     {
+      "t": 3.21,
+      "text": "Для часов. Карманных, на цепочке."
+     },
+     {
+      "t": 6.11,
+      "text": "Да ладно! Туда же монетка еле лезет!"
+     },
+     {
+      "t": 8.81,
+      "text": "Ему больше ста пятидесяти лет. Тогда часы на руке не носили."
+     },
+     {
+      "t": 13.6,
+      "text": "А сейчас-то он зачем?"
+     },
+     {
+      "t": 15.36,
+      "text": "Сейчас там моя игла лежит."
+     },
+     {
+      "t": 17.73,
+      "text": "С твоей смертью?!"
+     },
+     {
+      "t": 19.1,
+      "text": "Ты ничего не слышал."
+     }
+    ],
+    "logline": "Формат: «говорящие сказочные герои» (гайд @arkentikov, `skills/m1lash-studio/references/arkentikov-guides.md`), сделан нашим гибридом без Flow/Veo.",
+    "receipt": "mult_kolobok_20261205.json",
+    "voice": "jobs/voice/kolobok_main.json + kolobok_fix.json (k7) + kolobok_fix2.json (k4), qwen3-tts-local denis; роли — rubberband pitch (Колобок 1.22, Кощей 0.88 + эхо",
+    "source_note": "2d-video/projects/kolobok (Flow-фоны market/stall/castle + клип иглы Omni 1.2 Flash, герои кодом), 22.7 с, check.py 0 fail, -14.6 LUFS; финал",
+    "hook_rules": null,
+    "thumbnail": "custom thumb_k_18.1.jpg (Колобок в шоке, «С твоей смертью?!»)",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": null,
+   "stayed_pct": null,
+   "avg_pct": null
+  },
+  {
+   "id": "4dxHfcyz5_U",
+   "title": "У друга дешевле. Пришлось стать бедным 💀 #shorts",
+   "published_at": "2026-12-04T18:00:31Z",
+   "publish_at": "2026-12-04T20:00:00+02:00",
+   "privacy": "public",
+   "duration_s": 21,
+   "kind": "short",
+   "rubric": "Мультики M1lash",
+   "views": 1543,
+   "likes": 17,
+   "comments": 1,
+   "an": {
+    "window": [
+     "2026-11-17",
+     "2026-12-07"
+    ],
+    "engaged_views": 830,
+    "avg_view_pct": 74.9,
+    "avg_view_s": 15,
+    "subs": 1,
+    "shares": 0,
+    "minutes": 234
+   },
+   "traffic": {
+    "NO_LINK_OTHER": 1,
+    "NOTIFICATION": 2,
+    "SHORTS": 1488,
+    "SUBSCRIBER": 1,
+    "YT_OTHER_PAGE": 2,
+    "YT_SEARCH": 17
+   },
+   "studio": null,
+   "production": {
+    "project": "cena",
+    "duration_s": 20.6,
+    "fps": 24,
+    "aspect": "9:16",
+    "style": "2D-код (dusk)",
+    "shots": 11,
+    "avg_shot_s": 1.87,
+    "sets": [
+     "room"
+    ],
+    "sfx_cues": 15,
+    "captions": true,
+    "music": true,
+    "first_shot": {
+     "line": "Почему у меня дороже?!",
+     "scene": "two phones: 1 990 vs 2 990 + hook banner",
+     "end": 2.0
+    },
+    "script": [
+     {
+      "t": 0.3,
+      "text": "Почему у меня дороже?! Это же одни и те же наушники!"
+     },
+     {
+      "t": 5.5,
+      "text": "Я платёжеспособный?! Ну, сейчас."
+     },
+     {
+      "t": 11.8,
+      "text": "Девятьсот девяносто! Беру!"
+     },
+     {
+      "t": 15.3,
+      "text": "А можно я снова буду богатым?"
+     }
+    ],
+    "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
+    "receipt": "mult_cena_20261201.json",
+    "voice": "jobs/voice/cena_main.json + cena_l3.json, qwen3-tts-local denis, ASR 4/4 PASS",
+    "source_note": "2d-video/projects/cena v2 (04.12: new s001 = big angry hero face + both price tags from frame 0; s002 camera closer). Final , 20.6 s, audio unchanged from v1, check.py 0 fail",
+    "hook_rules": null,
+    "thumbnail": "custom thumb_cena.jpg (same as v1)",
+    "playlist": "Мультики M1lash"
+   },
+   "description": null,
+   "tags": null,
+   "note": "Версия 2 (04.12): с первого кадра крупное злое лицо героя и оба ценника. Первая версия SdzHKFVkWh4 начиналась с карточек без героя — снята с даты, приватная. Сравнить «продолжили смотреть» с «Пылесосом».",
+   "stayed_pct": null,
+   "avg_pct": 74.9
   },
   {
    "id": "C5wotTRprz0",
@@ -511,23 +666,27 @@
    "duration_s": 21,
    "kind": "short",
    "rubric": "Мультики M1lash",
-   "views": 1012,
+   "views": 1030,
    "likes": 6,
    "comments": 1,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
-    "engaged_views": 1,
-    "avg_view_pct": 159.5,
-    "avg_view_s": 33,
-    "subs": 0,
+    "engaged_views": 232,
+    "avg_view_pct": 74.8,
+    "avg_view_s": 15,
+    "subs": 1,
     "shares": 0,
-    "minutes": 0
+    "minutes": 78
    },
    "traffic": {
-    "NO_LINK_OTHER": 2
+    "EXT_URL": 1,
+    "NO_LINK_OTHER": 3,
+    "SHORTS": 993,
+    "YT_OTHER_PAGE": 1,
+    "YT_SEARCH": 19
    },
    "studio": {
     "stayed_pct": 20.9,
@@ -600,25 +759,27 @@
    "duration_s": 23,
    "kind": "short",
    "rubric": "Мультики M1lash",
-   "views": 1005,
+   "views": 1011,
    "likes": 13,
    "comments": 1,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
-    "engaged_views": 178,
-    "avg_view_pct": 65.5,
-    "avg_view_s": 15,
+    "engaged_views": 382,
+    "avg_view_pct": 70.2,
+    "avg_view_s": 16,
     "subs": 0,
     "shares": 0,
-    "minutes": 53
+    "minutes": 115
    },
    "traffic": {
-    "SHORTS": 548,
+    "NO_LINK_OTHER": 1,
+    "NOTIFICATION": 4,
+    "SHORTS": 989,
     "YT_CHANNEL": 2,
-    "YT_SEARCH": 6
+    "YT_SEARCH": 11
    },
    "studio": {
     "stayed_pct": 41.7,
@@ -683,67 +844,6 @@
    "avg_pct": 70.1
   },
   {
-   "id": "hMfZGcJgr7o",
-   "title": "Помогал всем просто так. Даже домофон оценил 💀 #shorts",
-   "published_at": "2026-12-01T10:13:28Z",
-   "publish_at": "2026-12-06T10:00:00+02:00",
-   "privacy": "private",
-   "duration_s": 32,
-   "kind": "short",
-   "rubric": "Мультики M1lash",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "an": {
-    "window": [
-     "2026-11-17",
-     "2026-12-04"
-    ],
-    "engaged_views": null,
-    "avg_view_pct": null,
-    "avg_view_s": null,
-    "subs": null,
-    "shares": null,
-    "minutes": null
-   },
-   "traffic": {},
-   "studio": null,
-   "production": {
-    "project": "dobro",
-    "duration_s": 31.0,
-    "fps": 24,
-    "aspect": "9:16",
-    "style": "гибрид: фоны SDXL + люди кодом",
-    "shots": 10,
-    "avg_shot_s": 3.1,
-    "sets": [
-     "city",
-     "street"
-    ],
-    "sfx_cues": 36,
-    "captions": false,
-    "music": true,
-    "first_shot": {
-     "line": "",
-     "scene": "manhole: lid kicked over the hole",
-     "end": 3
-    },
-    "script": [],
-    "logline": "Формат по референсу kIDylTl-toc (162 тыс. при 768 подписчиках): тихие сценки доброты по ~3 с, без речи, плашка сверху, финал-награда. Своё: герой DEN (красное худи, зелёные шапка/перчатки/длинный шарф-инструмент), зимний город, финал-связка с «Домофоном» (домофон сам открывает дверь, спасённый пылесос заезжает следом).",
-    "receipt": "mult_dobro_20261201.json",
-    "voice": "none (music + SFX only), music procedural (2d-video audio/music.py) — no attribution needed",
-    "source_note": "2d-video/projects/dobro (hybrid style: SDXL painted plates + code ink-outlined rig; final , 31.0 s, -14.1 LUFS, check.py 0 fail; upload copy 2200k 8.6 MB",
-    "hook_rules": null,
-    "thumbnail": null,
-    "playlist": "Мультики M1lash"
-   },
-   "description": null,
-   "tags": null,
-   "note": null,
-   "stayed_pct": null,
-   "avg_pct": null
-  },
-  {
    "id": "gcp9uKUJxcI",
    "title": "Попросил у нейросети рецепт блинов. Получил бан 💀 #shorts",
    "published_at": "2026-12-01T08:35:24Z",
@@ -752,30 +852,30 @@
    "duration_s": 27,
    "kind": "short",
    "rubric": "Мультики M1lash",
-   "views": 1229,
+   "views": 1225,
    "likes": 20,
    "comments": 1,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
-    "engaged_views": 577,
+    "engaged_views": 583,
     "avg_view_pct": 79.7,
     "avg_view_s": 21,
     "subs": 1,
     "shares": 0,
-    "minutes": 221
+    "minutes": 223
    },
    "traffic": {
-    "NO_LINK_OTHER": 1,
-    "NOTIFICATION": 3,
-    "SHORTS": 1181,
+    "NO_LINK_OTHER": 2,
+    "NOTIFICATION": 4,
+    "SHORTS": 1179,
     "SOUND_PAGE": 1,
     "SUBSCRIBER": 1,
     "YT_CHANNEL": 2,
     "YT_OTHER_PAGE": 3,
-    "YT_SEARCH": 23
+    "YT_SEARCH": 30
    },
    "studio": {
     "stayed_pct": 58.0,
@@ -852,32 +952,32 @@
    "duration_s": 25,
    "kind": "short",
    "rubric": "Мультики M1lash",
-   "views": 2377,
+   "views": 2415,
    "likes": 14,
    "comments": 1,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
-    "engaged_views": 1013,
-    "avg_view_pct": 91.4,
+    "engaged_views": 1036,
+    "avg_view_pct": 91.6,
     "avg_view_s": 22,
     "subs": 1,
     "shares": 0,
-    "minutes": 425
+    "minutes": 435
    },
    "traffic": {
     "HASHTAGS": 1,
-    "NO_LINK_OTHER": 1,
-    "NOTIFICATION": 1,
-    "PLAYLIST": 1,
-    "SHORTS": 2191,
+    "NO_LINK_OTHER": 2,
+    "NOTIFICATION": 2,
+    "PLAYLIST": 4,
+    "SHORTS": 2206,
     "SOUND_PAGE": 2,
-    "SUBSCRIBER": 7,
+    "SUBSCRIBER": 11,
     "YT_CHANNEL": 2,
-    "YT_OTHER_PAGE": 6,
-    "YT_SEARCH": 122
+    "YT_OTHER_PAGE": 7,
+    "YT_SEARCH": 150
    },
    "studio": {
     "stayed_pct": 57.0,
@@ -955,15 +1055,15 @@
    "duration_s": 29,
    "kind": "short",
    "rubric": "Игры: Active Matter",
-   "views": 502,
+   "views": 506,
    "likes": 3,
    "comments": 0,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
-    "engaged_views": 120,
+    "engaged_views": 121,
     "avg_view_pct": 38.3,
     "avg_view_s": 11,
     "subs": 0,
@@ -972,9 +1072,10 @@
    },
    "traffic": {
     "SHORTS": 473,
+    "SUBSCRIBER": 1,
     "YT_CHANNEL": 2,
     "YT_OTHER_PAGE": 3,
-    "YT_SEARCH": 21
+    "YT_SEARCH": 23
    },
    "studio": {
     "stayed_pct": 22.5,
@@ -1008,7 +1109,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 56,
     "avg_view_pct": 42.1,
@@ -1055,7 +1156,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 26,
     "avg_view_pct": 43.2,
@@ -1111,7 +1212,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 27,
     "avg_view_pct": 50.6,
@@ -1169,7 +1270,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 55,
     "avg_view_pct": 67.8,
@@ -1226,7 +1327,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 41,
     "avg_view_pct": 79.5,
@@ -1283,7 +1384,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 131,
     "avg_view_pct": 40.5,
@@ -1330,7 +1431,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": null,
     "avg_view_pct": null,
@@ -1374,7 +1475,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 777,
     "avg_view_pct": 53.0,
@@ -1422,7 +1523,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 1,
     "avg_view_pct": 0.7,
@@ -1476,7 +1577,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 56,
     "avg_view_pct": 49.7,
@@ -1533,7 +1634,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 51,
     "avg_view_pct": 40.9,
@@ -1591,7 +1692,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 58,
     "avg_view_pct": 42.1,
@@ -1636,7 +1737,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 548,
     "avg_view_pct": 50.6,
@@ -1694,7 +1795,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 96,
     "avg_view_pct": 50.5,
@@ -1751,7 +1852,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 146,
     "avg_view_pct": 44.9,
@@ -1807,7 +1908,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 2,
     "avg_view_pct": 5.9,
@@ -1856,13 +1957,13 @@
    "duration_s": 40,
    "kind": "short",
    "rubric": "Игры: Wardogs",
-   "views": 315,
+   "views": 318,
    "likes": 1,
    "comments": 0,
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 180,
     "avg_view_pct": 107.9,
@@ -1875,7 +1976,7 @@
     "SHORTS": 307,
     "SUBSCRIBER": 1,
     "YT_OTHER_PAGE": 4,
-    "YT_SEARCH": 3
+    "YT_SEARCH": 4
    },
    "studio": {
     "stayed_pct": null,
@@ -1919,7 +2020,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 37,
     "avg_view_pct": 46.5,
@@ -1975,7 +2076,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 1,
     "avg_view_pct": 0.7,
@@ -2019,7 +2120,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 64,
     "avg_view_pct": 52.9,
@@ -2074,7 +2175,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 2,
     "avg_view_pct": 36.4,
@@ -2131,7 +2232,7 @@
    "an": {
     "window": [
      "2026-11-17",
-     "2026-12-04"
+     "2026-12-07"
     ],
     "engaged_views": 18,
     "avg_view_pct": 50.0,
@@ -2174,58 +2275,40 @@
  ],
  "upcoming": [
   {
-   "id": "FFOyUhwlqTM",
-   "publish_at": "2026-12-07T14:00:00+02:00",
+   "id": "1QkREYICI2U",
+   "publish_at": "2026-12-10T14:00:00+02:00",
    "title": null,
    "playlist": null
   },
   {
-   "id": "QF2InYD6sig",
-   "publish_at": "2026-12-07T14:00:00+02:00",
-   "title": "Ледник построили вручную 🧊 #shorts",
-   "playlist": "Инженерные парадоксы (создан 04.12)"
-  },
-  {
-   "id": "6Lv5auiiAsY",
-   "publish_at": "2026-12-08T13:00:00+02:00",
+   "id": "OIa3Mj_1jRE",
+   "publish_at": "2026-12-10T14:00:00+02:00",
    "title": null,
-   "playlist": null
-  },
-  {
-   "id": "F5EQPeHoIIs",
-   "publish_at": "2026-12-08T13:00:00+02:00",
-   "title": null,
-   "playlist": "Experiments: style"
-  },
-  {
-   "id": "O0b2N1XgsIM",
-   "publish_at": "2026-12-08T13:00:00+02:00",
-   "title": "Колонка разучилась врать. Зря 💀 #shorts",
-   "playlist": "Мультики M1lash"
-  },
-  {
-   "id": "kGnEG6Qw32Y",
-   "publish_at": "2026-12-09T12:00:00+02:00",
-   "title": null,
-   "playlist": null
-  },
-  {
-   "id": "_Jbl72Z8hec",
-   "publish_at": "2026-12-09T12:00:00+02:00",
-   "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
-   "playlist": "Мультики M1lash"
+   "playlist": "Инженерные парадоксы"
   },
   {
    "id": "8tgfdmN4Zxo",
    "publish_at": "2026-12-10T14:00:00+02:00",
    "title": null,
    "playlist": "Experiments: format"
+  },
+  {
+   "id": "cFHa8ibwxL0",
+   "publish_at": "2026-12-11T14:00:00+02:00",
+   "title": null,
+   "playlist": null
+  },
+  {
+   "id": "06Mv8PL11XE",
+   "publish_at": "2026-12-11T14:00:00+02:00",
+   "title": null,
+   "playlist": "Мультики M1lash"
   }
  ],
  "analysis_md": "# Аудит канала M1lash · 04.12.2026\n\nИсточники (собрано 04.12, ~17:30 Таллин):\n- YouTube Studio в Chrome: расширенный режим за всё время, кривые удержания, вкладки «Охват» и «Аудитория».\n- YouTube API: `reports/youtube/latest.json`, запуск 47363783291.\n\nСвежие ролики (03.12 и позже) ещё набирают просмотры. Сырые данные — `reports/research/data/2026-12-04_channel_stats.tsv`.\n\n## 1. Канал в цифрах\n\n| Показатель | Значение |\n|---|---|\n| Подписчики | 52 (+13 за 28 дн., темп ≈ 0,4/день) |\n| Просмотры за всё время | 65 640, из них ~53 тыс. — с кино/ИИ-Shorts, убранных 24–26.11; на текущих 27 роликах ≈ 12 тыс. |\n| Просмотры за 28 дней | 23,3 тыс.; заинтересованные — 12,6 тыс. |\n| Продолжили смотреть (все Shorts, 28 дн.) | 55,4 % — почти каждый второй листает сразу |\n| Откуда смотрят | лента Shorts 96,6 %, поиск 2,7 %, остальное < 1 % |\n| Зрители | 93,5 % новые, 6,5 % случайные, **0 % постоянные**; подписчики дают 0,1 % времени просмотра |\n| Кто смотрит | мужчины 80 %, 25–34 лет 46 %, 35–44 лет 23 %; Россия 32 %, Украина 11 %, Казахстан 9 %, Беларусь 6 % |\n| Устройства | телефон 87 % |\n| Взаимодействие | лайки ≈ 1 % от просмотров, репостов 1, комментариев 3 на все текущие ролики |\n| Подписка на 1000 просмотров | ≈ 2 (5 подписок на ~7,4 тыс. просмотров мультиков) |\n| CTR значка | 3,4 % при 19 тыс. показов — для Shorts почти не важен: 97 % просмотров идут из ленты, где значок не показывается |\n| YPP | нужно 1000 подписчиков и 10 млн просмотров Shorts за 90 дней; при текущем темпе (~374 просмотра/день) — недостижимо без кратного роста |\n\n## 2. Ролики (Shorts, время жизни)\n\nКолонки таблицы:\n- **прод.** — продолжили смотреть, а не пролистали;\n- **досм.** — средний процент просмотра;\n- **уд.** — удержание из кривой Studio на 3 секунде, в середине и на последней секунде. Значения больше 100 % означают повторные просмотры: ролик зациклили.\n\n| Ролик | Тип | Длина | Просм. | Прод. | Досм. | Уд. 3 с / середина / конец | Лайки | Подп. |\n|---|---|---|---|---|---|---|---|---|\n| Домофон i2qeBhqMIag | мульт | 25 с | **2367** | 57 % | **91,6 %** | 127 / 86 / 66 | 14 | 1 |\n| Блины gcp9uKUJxcI | мульт | 27 с | 1225 | 58 % | 79,8 % | 122 / 72 / 48 | 20 | 1 |\n| Статуя I6o9cQgfFAA | игра AM | 48 с | 1128 | **68 %** | 53 % | 101 / 56 / **1** | 5 | 0 |\n| Миниган AtrbxGBNn7M | игра WD | 46 с | 1015 | 52 % | 50,6 % | 105 / 53 / **4** | 5 | 0 |\n| Похудеть 5WfFJ3zjuuk | мульт | 23 с | 1002 | 42 % | 70,1 % | 110 / 54 / 42 | 13 | 0 |\n| Пылесос C5wotTRprz0 | мульт (продолжение) | 21 с | 939 | **21 %** | 76,7 % | мало данных | 5 | 1 |\n| Гигахрущ kE5AwcjUIGs | игра AM | 29 с | 501 | 22 % | 38,3 % | 104 / **22** / 6 | 3 | 0 |\n| Алиса 7rkj5AGS3Y8 | игра WD | 40 с | 315 | — | **107,9 %** | 165 / 103 / 67 | 1 | 0 |\n| Урал k9BkSWFMeEI | игра WD | 41 с | 272 | — | 44,9 % | — | 1 | 0 |\n| Реплей G3otK6G2aWk | игра AM | 39 с | 222 | 56 % | 40,5 % | — | 1 | 0 |\n| ещё 11 игровых Shorts | игра | 35–59 с | 25–144 | 35–75 % | 41–79 % | — | 0–2 | 0–1 |\n| 4 длинные серии | игра | 12–23 мин | 1–2 | — | 0,7–36 % | — | 0 | 0 |\n\nГруппы:\n- **Мультики**, n = 4: медиана 1100 просмотров, досмотр 70–92 %.\n- **Игровые Shorts**, n = 17: медиана ~90 просмотров, досмотр 40–53 %, исключения — «Алиса» 108 % и «Тебя я могу» 79 %.\n\nМультики набирают в ~12 раз больше просмотров на ролик.\n\n## 3. Что не так (по степени вреда)\n\n1. **Пролистывают на первой секунде.**\n   - По каналу продолжают смотреть 55 %; в ленте Shorts этот показатель решает, сколько показов получит ролик.\n   - «Пылесос» лента показала ~940 раз, но остались только 21 % — и ролик сразу перестали показывать.\n   - Его первый кадр — экран-интерфейс «КОД ИЗМЕНЁН / Хозяин: ПЫЛЕСОС»: нет героя, нет действия. Без «Домофона» непонятно, что происходит, а зритель из ленты его не видел (новых зрителей 93 %).\n   - «Похудеть» (42 %) открывается героем, который просто сидит на диване: «ТАК...».\n   - «Домофон» (57 %) открывается действием: герой кричит на домофон «ОТКРЫВАЙ!».\n   - Уверенность средняя: тот же вывод, что 01.12 по «Домофону» и «Прописке».\n\n2. **Герой мелкий.**\n   - Во всех мультиках человечек занимает ~1/10 высоты кадра (контакт-лист первых 3 с). На телефоне, а это 87 % просмотров, лица и эмоции не видно.\n   - Всё держится на субтитрах. Самые сильные кадры — это крупные экраны (телефон, домофон).\n\n3. **Игровые Shorts длинные и без финала.**\n   - Длина 40–59 с, к концу удержание падает до 1–6 % («Статуя», «Миниган», «Гигахрущ»): досматривают единицы, повторов нет.\n   - Хук работает: на 3 секунде удержание ~100 %, а у «Статуи» продолжают смотреть 68 % — лучший показатель канала. Теряется середина: у «Гигахруща» 22 % уже к 15 секунде.\n   - Мультики по 21–27 с держат 42–66 % до конца.\n\n4. **Подписок и ядра нет.**\n   - 0 % постоянных зрителей; около 2 подписок на 1000 просмотров.\n   - Каждый ролик — отдельная разовая шутка: не видно, что это серия, нет повода подписаться. Рубрики идут вперемешку: игры, мультики, а теперь ещё и инженерия.\n\n5. **Комментариев и репостов почти нет.**\n   - 3 комментария и 1 репост на все текущие ролики.\n   - Вопросы в конце и закрепы не работают: вопрос звучит абстрактно («А у тебя так было?»), а не как спор с готовыми вариантами ответа.\n\n6. **Длинные игровые серии мертвы.** 1–2 просмотра на серию, CTR значка 0 %. Подтверждает прежний вывод (уверенность высокая).\n\n7. **Просмотры живут ~24–48 часов.** У каждого мультика ~1000 за первые сутки, потом ноль. Без регулярного выпуска график падает: 29.11 было 31 просмотр за день. Правило «1 видео в день» это закрывает.\n\n## 4. Что работает\n\n- **Короткий мультик 21–27 с про бытовую технику, которая издевается над героем.** В 12 раз больше игровых роликов, досмотр 70–92 %, лайков в 2–3 раза больше в процентах. Это основной формат.\n- **Действие и конфликт в первом кадре** («Домофон») плюс абсурдная ситуация, понятная одной строкой.\n- **Поиск.** «Домофон» получил 109 просмотров из поиска — понятное бытовое название ищут.\n- **Повтор и петля.** У «Алисы» досмотр 108 %, а удержание к концу 67 %: короткая реплика плюс узнаваемая фраза, которую пересматривают.\n\n## 5. Что делать (по приоритету)\n\n1. **Первый кадр (0,0–1,0 с) — герой крупно и в конфликте с предметом.** Без экранов-интерфейсов, без «сидит на диване». Фраза-хук до 0,8 с. Экран телефона или домофона — только вторым кадром.\n2. **Герой крупнее: ≥ 1/3 высоты кадра,** лицо и эмоция читаются на телефоне. Общий план — максимум на 1 с для места действия.\n3. **Продолжения делать самостоятельными.** Каждый ролик понятен без предыдущего; связь с прошлой серией — только бонус для своих. Название без «продолжения».\n4. **Длина мультиков 18–27 с,** финал закольцован на первый кадр — для повторов.\n5. **Игровые Shorts (если вернутся): 15–25 с,** один момент, без раскачки, конец сразу после панчлайна.\n6. **Один узнаваемый персонаж и одна рубрика в ленте.** «Мультики M1lash» — основная, «Инженерные парадоксы» — эксперимент. Через 5–7 выпусков сравнить по просмотрам за 48 ч и проценту «продолжили смотреть».\n7. **Вопрос в конце — спор с выбором:** «Ты бы впустил пылесос: да / нет?». В закрепе — то же; отвечать на первые комментарии в первый час.\n8. **Длинные игровые серии не делать,** пока нет ядра. Длинное — только сборник мультиков (план из `tasks/monetization_plan.md`), когда наберётся 10+ мультиков.\n9. **Метрика решения для каждого ролика:** «продолжили смотреть» через 24 ч. ≥ 60 % — формат удачный; < 40 % — разобрать первый кадр.\n\n## 6. Ограничения\n\n- Удержание для «Пылесоса» и роликов 04–07.12 ещё не готово.\n- Кривая снята из графика Studio, точность ±3 п.п.\n- Причины выше — гипотезы на 4 мультиках и 17 игровых роликах. Уверенность средняя там, где совпадают 2–3 случая.\n- Старые кино/ИИ-Shorts в анализ не входят: на канале их больше нет.\n",
  "analysis_file": "2026-12-04_channel_audit.md",
  "learnings": {
-  "works": "- [средняя, описательная] Два сильных кино-Shorts получают почти весь возвращённый source-охват из ленты — XANzL3z9wqY: 4386/4520 (97,04%), bpaR4hHC6YU: 2725/2787 (97,78%), traffic 04–31.10, fetched 01.11 08:54 UTC, данные ещё отстают — в следующем утверждённом кино делать завязку понятной без внешнего контекста; это не доказательство причины роста, влияния музыки или превосходства всех киноформатов.\n\n- [низкая] Movie-edit (сцена из фильма/сериала + кинетический текст на лицах + slowed/тёмная музыка) набирает много в чужих каналах — пример Дениса: «Лютер», 25 тыс. лайков, 179 комм. (25.10). Наши: XANzL3z9wqY 6398 и bpaR4hHC6YU 3258 — два крупнейших Shorts канала; следующие 15 кино-Shorts 847–1448 (на 24.11).\n\n- [средняя, описательная] Shorts собирают почти все просмотры за первые ~48 ч: у 16 роликов с обоими замерами медиана доли «48ч / 7д» = 99% (минимум 24%); замеры — счётчики ежедневных снимков, фактический возраст в `views_*_age_h` (`tools/analytics/backfill_ages.py`, 12.11) — судить ролик уже по 48 ч, не ждать недели; «дотянет позже» не закладывать. Это описание кривой, не причина.\n\n- [средняя] S9-D3 (премиальный 3D, контроль) — лучший стиль оригинальных Shorts — 5 роликов, медиана 1014 (индекс 1.13 к медиане окна 895), лайки 2.21 % против 1.25 % у кино-серии; 9Bhnbw5bFeE 1137, bp0jSmKuudA 1020, 2g_sQw71z7s 1014 (итоги 25.11) — для вечерних скетчей брать S9-D3 и бытовой предмет-персонаж с узнаваемой болью.\n- [средняя] Узнаваемость сцены важнее оформления в кино-Shorts — культовые XANzL3z9wqY 6398 и bpaR4hHC6YU 3258 против 12 роликов серии kino S6-D25 с медианой 942 при том же приёме текста — выбирать самые известные сцены с репликой-хуком до 1 с.\n- [низкая] Бытовая боль в названии/завязке тянет и в других стилях — кофемашина S4-D2 1031, «Зеркало, проверь рукой» S1 964 против абстрактных ИИ-тем 108–505; противоречат холодильник QS66i62EgJk 241 и машина-тёща uCqhnwWH6Uc 106 (оба не S9) — формулировать тему через бытовую ситуацию зрителя.\n\n- [средняя] Мультики 2d-video 21–27 с — основной формат: медиана ~1100 просм. против ~90 у игровых Shorts, досмотр 70–92 % (i2qeBhqMIag 2367/91,6 %, gcp9uKUJxcI 1225/79,8 %, 5WfFJ3zjuuk 1002/70,1 %, C5wotTRprz0 939/76,7 %; аудит 04.12) — делать их ежедневно.\n- [средняя] «Продолжили смотреть» решает судьбу ролика в ленте: Домофон 57 % → 2367, Похудеть 42 % → 1002, Пылесос 21 % → 939 почти все за сутки; первый кадр Пылесоса — экран-интерфейс без героя, Похудеть — герой сидит на диване, Домофон — герой кричит на домофон (аудит 04.12) — кадр 0,0–1,0 с: герой крупно в конфликте, без экранов и бездействия; продолжения понятны без предыдущей серии.\n- [средняя] Герой крупно в конфликте с 0 с поднимает «продолжили смотреть» в 2–3 раза — «Цена» 4dxHfcyz5_U (новое начало: злое лицо DEN + ценники с 0 с) 63,5 % / 1,4 тыс. / 3,8 ч / +1 подп. за 19 ч; «Гирлянда» zWyeANZenW4 56,5 % / 1,5 тыс. за 5 ч; против «Пылесоса» C5wotTRprz0 (экран без героя) 22,4 % / 1,0 тыс. / 1,3 ч за 43 ч (Studio 05.12 14:55; возраст разный, но доля «продолжили» стабилизируется в первые часы) — правило хука 04.12 держать во всех мультиках.\n- [средняя, описательная] Мультики по правилу хука набирают основное за первые ~6 ч, к суткам ещё +15–30 % — «Гирлянда» zWyeANZenW4 1470 (~6 ч) → 1889 (~27 ч), «Цена» 4dxHfcyz5_U 1294 (~5,5 ч) → 1493 (~27 ч), «Добро» hMfZGcJgr7o 731 за ~3 ч (pulse 06.12 10:57 UTC) — судить ролик по первым 6 ч; выход в 10:00 (сб) и 20:00 (чт) дал близкие первые 6 ч, время пока не главный рычаг (низкая по этой части, n=2).\n- [низкая] Герой в мультиках занимает ~1/10 высоты кадра, на телефоне (87 % просмотров) эмоций не видно — проверить: герой ≥ 1/3 высоты кадра, сравнить «продолжили смотреть».\n- [средняя] Игровые Shorts 40–59 с теряют почти всех к концу (удержание на последней секунде 1–6 % у I6o9cQgfFAA, AtrbxGBNn7M, kE5AwcjUIGs) при хорошем хуке (≈100 % на 3 с) — если вернутся, 15–25 с и конец сразу после панчлайна.",
+  "works": "- [средняя, описательная] Два сильных кино-Shorts получают почти весь возвращённый source-охват из ленты — XANzL3z9wqY: 4386/4520 (97,04%), bpaR4hHC6YU: 2725/2787 (97,78%), traffic 04–31.10, fetched 01.11 08:54 UTC, данные ещё отстают — в следующем утверждённом кино делать завязку понятной без внешнего контекста; это не доказательство причины роста, влияния музыки или превосходства всех киноформатов.\n\n- [низкая] Movie-edit (сцена из фильма/сериала + кинетический текст на лицах + slowed/тёмная музыка) набирает много в чужих каналах — пример Дениса: «Лютер», 25 тыс. лайков, 179 комм. (25.10). Наши: XANzL3z9wqY 6398 и bpaR4hHC6YU 3258 — два крупнейших Shorts канала; следующие 15 кино-Shorts 847–1448 (на 24.11).\n\n- [средняя, описательная] Shorts собирают почти все просмотры за первые ~48 ч: у 16 роликов с обоими замерами медиана доли «48ч / 7д» = 99% (минимум 24%); замеры — счётчики ежедневных снимков, фактический возраст в `views_*_age_h` (`tools/analytics/backfill_ages.py`, 12.11) — судить ролик уже по 48 ч, не ждать недели; «дотянет позже» не закладывать. Это описание кривой, не причина.\n\n- [средняя] S9-D3 (премиальный 3D, контроль) — лучший стиль оригинальных Shorts — 5 роликов, медиана 1014 (индекс 1.13 к медиане окна 895), лайки 2.21 % против 1.25 % у кино-серии; 9Bhnbw5bFeE 1137, bp0jSmKuudA 1020, 2g_sQw71z7s 1014 (итоги 25.11) — для вечерних скетчей брать S9-D3 и бытовой предмет-персонаж с узнаваемой болью.\n- [средняя] Узнаваемость сцены важнее оформления в кино-Shorts — культовые XANzL3z9wqY 6398 и bpaR4hHC6YU 3258 против 12 роликов серии kino S6-D25 с медианой 942 при том же приёме текста — выбирать самые известные сцены с репликой-хуком до 1 с.\n- [низкая] Бытовая боль в названии/завязке тянет и в других стилях — кофемашина S4-D2 1031, «Зеркало, проверь рукой» S1 964 против абстрактных ИИ-тем 108–505; противоречат холодильник QS66i62EgJk 241 и машина-тёща uCqhnwWH6Uc 106 (оба не S9) — формулировать тему через бытовую ситуацию зрителя.\n\n- [средняя] Мультики 2d-video 21–27 с — основной формат: медиана ~1100 просм. против ~90 у игровых Shorts, досмотр 70–92 % (i2qeBhqMIag 2367/91,6 %, gcp9uKUJxcI 1225/79,8 %, 5WfFJ3zjuuk 1002/70,1 %, C5wotTRprz0 939/76,7 %; аудит 04.12) — делать их ежедневно.\n- [средняя] «Продолжили смотреть» решает судьбу ролика в ленте: Домофон 57 % → 2367, Похудеть 42 % → 1002, Пылесос 21 % → 939 почти все за сутки; первый кадр Пылесоса — экран-интерфейс без героя, Похудеть — герой сидит на диване, Домофон — герой кричит на домофон (аудит 04.12) — кадр 0,0–1,0 с: герой крупно в конфликте, без экранов и бездействия; продолжения понятны без предыдущей серии.\n- [средняя] Герой крупно в конфликте с 0 с поднимает «продолжили смотреть» в 2–3 раза — «Цена» 4dxHfcyz5_U (новое начало: злое лицо DEN + ценники с 0 с) 63,5 % / 1,4 тыс. / 3,8 ч / +1 подп. за 19 ч; «Гирлянда» zWyeANZenW4 56,5 % / 1,5 тыс. за 5 ч; против «Пылесоса» C5wotTRprz0 (экран без героя) 22,4 % / 1,0 тыс. / 1,3 ч за 43 ч (Studio 05.12 14:55; возраст разный, но доля «продолжили» стабилизируется в первые часы) — правило хука 04.12 держать во всех мультиках.\n- [средняя, описательная] Мультики по правилу хука набирают основное за первые ~6 ч, к суткам ещё +15–30 % — «Гирлянда» zWyeANZenW4 1470 (~6 ч) → 1889 (~27 ч), «Цена» 4dxHfcyz5_U 1294 (~5,5 ч) → 1493 (~27 ч), «Добро» hMfZGcJgr7o 731 за ~3 ч (pulse 06.12 10:57 UTC) — судить ролик по первым 6 ч; выход в 10:00 (сб) и 20:00 (чт) дал близкие первые 6 ч, время пока не главный рычаг (низкая по этой части, n=2).\n- [высокая, описательная] У мультиков потолок одной волны 1–2,4 тыс.: 7 из 7 роликов 30.11–06.12 набрали 1003–2145 за 48 ч (медиана 1217), индекс 0,82–1,76, ни одного ≥ 2,0; после суток рост +0–5 % (pulse 07.12) — рост канала даст не ещё один такой же ролик, а повышение доли «смотрели» выше ~55 % (сейчас 23–55 %) и подписок (неделя W49, `reports/weekly/2026-W49.md`).\n- [средняя] Подписки — главный тормоз YPP: +5 на ~9 тыс. просмотров мультиков (0,55 на 1000), темп 0,39/день (ypp.json 08.12) — в каждый ролик повод подписаться (серийный герой, «часть 2 завтра», вопрос с ответом в следующем); цель ≥ 1,5 на 1000.\n- [низкая] Прямые продолжения одной темы подряд слабее оригинала — Домофон i2qeBhqMIag 2145 за 48 ч против продолжений Пылесос C5wotTRprz0 1014 и Добро hMfZGcJgr7o ~1173 (тот же домофон); часть разницы объясняет первый кадр Пылесоса без героя — новая бытовая боль в каждом ролике.\n- [низкая] «Инженерные парадоксы» стартовали на уровне мультиков — Ледник QF2InYD6sig 1183 за 12 ч, лайки 1,3 % (44 с, пн 14:00) — повторить 2 раза и сравнить 48 ч и подписки.\n- [низкая] Герой в мультиках занимает ~1/10 высоты кадра, на телефоне (87 % просмотров) эмоций не видно — проверить: герой ≥ 1/3 высоты кадра, сравнить «продолжили смотреть».\n- [низкая] «Инженерные парадоксы» №1 держится на уровне мультиков и к 48 ч: Ледник QF2InYD6sig 1189 за ~41 ч (44 с), Колонка O0b2N1XgsIM 1119 за ~18 ч (26 с; pulse 09.12 05:33 UTC); у обоих 0 зрительских комментариев — вопрос в описании без закрепа не работает, закреп ставить в день выхода (поставлен 09.12).\n- [низкая] Сказочный кроссовер «Кощей и Колобок» _Jbl72Z8hec стартовал аномально слабо: 5 просм. за 2 ч при обычных ~265 на канале (Studio 09.12 14:04), первые 3 из ленты Shorts — проверить к вечеру и к 48 ч; если подтвердится, сказочные герои вместо DEN в главной роли = минус (первый случай, сравнить с «Добро» 731 за 3 ч).\n- [средняя] Игровые Shorts 40–59 с теряют почти всех к концу (удержание на последней секунде 1–6 % у I6o9cQgfFAA, AtrbxGBNn7M, kE5AwcjUIGs) при хорошем хуке (≈100 % на 3 с) — если вернутся, 15–25 с и конец сразу после панчлайна.",
   "fails": "- [средняя] Кинетическая типографика без футажа и тушь/рисованный 2D в оригинальных скетчах не заходят — S6-D25 UTvk61Gos1M 243, CmOu0xXc0UI 264; S1-D25 QS66i62EgJk 241, R0y8D9MZanc 159 (кроме научпопа 6KgLv_omqao 964); часть провала объясняет абстрактная ИИ-тема — для скетчей не использовать S6 без кадров и S1.\n- [низкая] S5-D2 пиксель (tGpma37GZ0w 265) и S7-D25 неон (6wh9nvwtWT0 505, досмотр 35 %) ниже нормы — n = 1, в ротацию не возвращать без новой гипотезы.\n- [средняя] Абстрактные новости ИИ как скетч — шантаж UTvk61Gos1M 243, утечка данных -xjlegO4ZzQ 108, «вполсилы» kyfDKmGDfZo 195, приватность 6wh9nvwtWT0 505, отпуск ИИ R0y8D9MZanc 159 — нужна бытовая проекция на зрителя, иначе брать обычную комедию.\n- [высокая] Досмотр — общая слабость канала: медианы всех групп 47–62 % (ориентир ≥ 60–80 %), длина 28–77 с на просмотры не влияет — резать середину, смена кадра 2–4 с, панчлайн до 30 с.",
   "hypotheses": "- [низкая] Объяснение перед сильной репликой может ослаблять хук — dwPNCXCcu24 982 views / 39,25% за октябрь; в архивном wolf_wall_street/render.py две поясняющие надписи занимают 0,2–5,2с. Опубликованный файл с этим кодом не сверён, возраст/сюжет отличаются — проверить начало действующей публикации и следующий утверждённый монтаж, не менять опубликованное и не объявлять причинный эффект.\n\n\n- [низкая] Стиль сам по себе почти не меняет досмотр (47–62 % во всех группах) — итоги эксперимента 25.11 в `reports/style_experiment.md`; S2/S3/S8 не вышли и не проверены; S11-D25 (-l_Xunkg4yg, 2.98 по 48 ч) и S4-D2 дотестировать по 2–3 ролика.\n- Понятный конфликт с ИИ в первом кадре удерживает лучше, чем вступление (STRATEGY.md, 25.10)."
  },

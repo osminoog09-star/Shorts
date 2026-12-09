@@ -1,4 +1,609 @@
 {
+ "1QkREYICI2U": {
+  "project": "big_ben_en",
+  "duration_s": 34.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.4,
+  "sets": [],
+  "sfx_cues": 31,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.036
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Big Ben gets fixed with a penny."
+   },
+   {
+    "t": 2.04,
+    "text": "The world's most famous clock isn't adjusted with a screwdriver, but with old pennies."
+   },
+   {
+    "t": 7.09,
+    "text": "The huge pendulum has a tiny shelf."
+   },
+   {
+    "t": 9.38,
+    "text": "Add one penny, and the clock gains four tenths of a second a day."
+   },
+   {
+    "t": 14.05,
+    "text": "Take it off, and it runs slow again."
+   },
+   {
+    "t": 16.43,
+    "text": "How does a coin speed up a giant like that?"
+   },
+   {
+    "t": 19.33,
+    "text": "It raises the pendulum's centre of mass, just a little."
+   },
+   {
+    "t": 22.7,
+    "text": "The pendulum acts a bit shorter, and a shorter pendulum swings faster."
+   },
+   {
+    "t": 26.67,
+    "text": "So nobody takes the clock apart. They just add or remove pennies."
+   },
+   {
+    "t": 30.94,
+    "text": "Would you trust time to a penny?"
+   }
+  ],
+  "receipt": "en_big_ben_20261210.json",
+  "voice": "studio voice E, language en",
+  "source_note": "2d-video/projects/big_ben_en, tools/en_mirror/specs/big_ben.json; upload copy big_ben_en_upload.mp4 7.2 MB; check PASS",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "25qHUYfqBm4": {
+  "project": "cena_en",
+  "duration_s": 20.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 11,
+  "avg_shot_s": 1.87,
+  "sets": [
+   "room"
+  ],
+  "sfx_cues": 15,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Why is mine more expensive?!",
+   "scene": "two phones: 1 990 vs 2 990 + hook banner",
+   "end": 2.0
+  },
+  "script": [
+   {
+    "t": 0.3,
+    "text": "Why is mine more expensive?! It's the same headphones!"
+   },
+   {
+    "t": 5.5,
+    "text": "I look rich?! Oh, just watch."
+   },
+   {
+    "t": 12.26,
+    "text": "Nine ninety! I'll take it!"
+   },
+   {
+    "t": 15.3,
+    "text": "Can I be rich again?"
+   }
+  ],
+  "logline": "одни и те же наушники у друга 1 990, у героя 2 990: приложение «рассчитало цену лично» — «вы выглядите платёжеспособным». Герой сажает телефон до 1 %, надевает старую куртку, плачет в камеру — цена падает до 990. «Беру!» — «Вы выглядите бедным. Товар недоступен». «А можно я снова буду богатым?» 20,6 с, 9:16, голос Дениса.",
+  "receipt": "en_cena_20261205.json",
+  "voice": "jobs/voice/cena_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/cena_en, tools/en_mirror/specs/cena.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "gL9AFHf5CgQ": {
+  "project": "dobro_en",
+  "duration_s": 31.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.1,
+  "sets": [
+   "city",
+   "street"
+  ],
+  "sfx_cues": 36,
+  "captions": false,
+  "music": true,
+  "first_shot": {
+   "line": "",
+   "scene": "manhole: lid kicked over the hole",
+   "end": 3
+  },
+  "script": [],
+  "logline": "Формат по референсу kIDylTl-toc (162 тыс. при 768 подписчиках): тихие сценки доброты по ~3 с, без речи, плашка сверху, финал-награда. Своё: герой DEN (красное худи, зелёные шапка/перчатки/длинный шарф-инструмент), зимний город, финал-связка с «Домофоном» (домофон сам открывает дверь, спасённый пылесос заезжает следом).",
+  "receipt": "en_dobro_20261205.json",
+  "voice": "нет речи",
+  "source_note": "2d-video/projects/dobro_en, tools/en_mirror/specs/dobro.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "9qqjGFOzNgk": {
+  "project": "domofon_en",
+  "duration_s": 24.3,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 13,
+  "avg_shot_s": 1.87,
+  "sets": [
+   "street"
+  ],
+  "sfx_cues": 30,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Открывай! Это я!",
+   "scene": "wide: blizzard, hero hammers the intercom under the lamp",
+   "end": 1.9
+  },
+  "script": [
+   {
+    "t": 0.41,
+    "text": "Open up! It's me!"
+   },
+   {
+    "t": 4.22,
+    "text": "It's freezing! What hat?!"
+   },
+   {
+    "t": 9.61,
+    "text": "I live here! Ten years!"
+   },
+   {
+    "t": 13.17,
+    "text": "They're right there, the traffic lights!"
+   },
+   {
+    "t": 20.19,
+    "text": "You let the vacuum in?!"
+   }
+  ],
+  "logline": "зимняя ночь, −25. Умный домофон не узнаёт хозяина: «снимите шапку», «улыбнитесь», капча — и в итоге пускает домой робота-пылесоса. Комедия, 24 с, 9:16, голос Дениса.",
+  "why": "формула «умное устройство мешает человеку в быту» — хиты 1,3 млн («умный домофон не пускает мужчину домой», ×530 к подписчикам), 4,2 млн, 291 тыс.; на канале M1lash бытовые предметы-персонажи — лучшие оригинальные скетчи (~1000). Сезон: начало зимы.",
+  "music_plan": "playful 0.45 до пылесоса → tension 0.5 к развязке. Амбиент: wind.",
+  "receipt": "en_domofon_20261205.json",
+  "voice": "jobs/voice/domofon_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/domofon_en, tools/en_mirror/specs/domofon.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "U6CyJ31W06c": {
+  "project": "girl_en",
+  "duration_s": 17.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 9,
+  "avg_shot_s": 1.89,
+  "sets": [
+   "room"
+  ],
+  "sfx_cues": 16,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Почему гирлянда горит только красным?!",
+   "scene": "tree red only + trial ended popup + hook banner",
+   "end": 2.6
+  },
+  "script": [
+   {
+    "t": 0.3,
+    "text": "Why are my lights only red?!"
+   },
+   {
+    "t": 4.3,
+    "text": "Pay for blinking?! No way."
+   },
+   {
+    "t": 9.0,
+    "text": "There! Like grandma's. Free!"
+   },
+   {
+    "t": 13.0,
+    "text": "Even grandma's?!"
+   }
+  ],
+  "logline": "умная гирлянда после пробного периода горит только красным: цвета — Premium 299 ₽/мес, мигание +99 ₽, на звезде реклама. Герой вешает бабушкины лампочки — тепло, бесплатно. Умная колонка: «Обнаружено устройство без подписки — отключено». «Даже бабушкины?!» Звезда предлагает: «Бабушкины лампочки всего 49 ₽/мес». 17 с, 9:16, голос Дениса. Сезон: декабрь.",
+  "receipt": "en_girl_20261205.json",
+  "voice": "jobs/voice/girl_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/girl_en, tools/en_mirror/specs/girl.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "FFOyUhwlqTM": {
+  "project": "ice_stupa_en",
+  "duration_s": 48.5,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 15,
+  "avg_shot_s": 3.24,
+  "sets": [],
+  "sfx_cues": 44,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 1.723
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "A glacier, built by hand."
+   },
+   {
+    "t": 1.88,
+    "text": "Ladakh, a high-altitude desert in northern India."
+   },
+   {
+    "t": 5.16,
+    "text": "Farms need water in spring, but mountain glaciers only melt in summer."
+   },
+   {
+    "t": 9.49,
+    "text": "Engineer Sonam Wangchuk decided to build a glacier himself, right next to the village."
+   },
+   {
+    "t": 16.0,
+    "text": "In winter, water runs down a pipe from the mountains. No pump, just the slope."
+   },
+   {
+    "t": 21.7,
+    "text": "At the bottom, the pipe turns up, and water shoots out like a fountain into the freezing night."
+   },
+   {
+    "t": 27.02,
+    "text": "The spray freezes, and layer by layer an ice cone grows, like a Buddhist stupa."
+   },
+   {
+    "t": 32.24,
+    "text": "Why a cone?"
+   },
+   {
+    "t": 33.22,
+    "text": "It has little surface for the sun."
+   },
+   {
+    "t": 35.56,
+    "text": "Flat ice with the same water would melt about five times faster."
+   },
+   {
+    "t": 39.83,
+    "text": "So the cone melts slowly and gives water in spring, when the fields need it most."
+   },
+   {
+    "t": 44.69,
+    "text": "A hand-made glacier waters the fields."
+   }
+  ],
+  "logline": "Сценарий: shorts/inzh_paradoksy/ice_stupa/script.txt. Голос Дениса (Qwen3 1.7B ICL), 12 фраз.",
+  "receipt": "en_ice_stupa_20261205.json",
+  "voice": "jobs/voice/ice_stupa_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/ice_stupa_en, tools/en_mirror/specs/ice_stupa.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "kGnEG6Qw32Y": {
+  "project": "kolobok_en",
+  "duration_s": 22.7,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 8,
+  "avg_shot_s": 2.83,
+  "sets": [],
+  "sfx_cues": 19,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "k1",
+   "scene": null,
+   "end": 3.3
+  },
+  "script": [
+   {
+    "t": 0.75,
+    "text": "Koschei, why is there a tiny pocket on jeans?"
+   },
+   {
+    "t": 3.65,
+    "text": "For watches. Pocket watches, on a chain."
+   },
+   {
+    "t": 6.55,
+    "text": "No way! A coin barely fits in there!"
+   },
+   {
+    "t": 9.48,
+    "text": "It's over a hundred fifty years old. Nobody wore wristwatches back then."
+   },
+   {
+    "t": 13.91,
+    "text": "So what's it for now?"
+   },
+   {
+    "t": 15.36,
+    "text": "Now my needle lives there."
+   },
+   {
+    "t": 17.73,
+    "text": "With your death in it?!"
+   },
+   {
+    "t": 19.31,
+    "text": "You heard nothing."
+   }
+  ],
+  "logline": "Формат: «говорящие сказочные герои» (гайд @arkentikov, `skills/m1lash-studio/references/arkentikov-guides.md`), сделан нашим гибридом без Flow/Veo.",
+  "receipt": "en_kolobok_20261205.json",
+  "voice": "jobs/voice/kolobok_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/kolobok_en, tools/en_mirror/specs/kolobok.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "6Lv5auiiAsY": {
+  "project": "pravda_en",
+  "duration_s": 25.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.5,
+  "sets": [],
+  "sfx_cues": 22,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.0
+  },
+  "script": [
+   {
+    "t": 0.18,
+    "text": "Speaker, do I look okay?"
+   },
+   {
+    "t": 5.13,
+    "text": "Look, I made soup. Try it!"
+   },
+   {
+    "t": 10.83,
+    "text": "That's it. Gym starts Monday."
+   },
+   {
+    "t": 15.73,
+    "text": "Just lie to me once!"
+   },
+   {
+    "t": 19.73,
+    "text": "There. Am I a genius?"
+   }
+  ],
+  "logline": "Логлайн: умная колонка DEN вдруг начала отвечать только правду — про внешность, борщ и «зал с понедельника».",
+  "receipt": "en_pravda_20261205.json",
+  "voice": "jobs/voice/pravda_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/pravda_en, tools/en_mirror/specs/pravda.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "Sx1DJ842KMU": {
+  "project": "proverka_en",
+  "duration_s": 26.9,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 12,
+  "avg_shot_s": 2.24,
+  "sets": [
+   "kitchen"
+  ],
+  "sfx_cues": 26,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Я просто спросил у нейросети",
+   "scene": "wide kitchen evening, hero on phone",
+   "end": 1.9
+  },
+  "script": [
+   {
+    "t": 0.85,
+    "text": "I just asked the AI for a pancake recipe."
+   },
+   {
+    "t": 6.65,
+    "text": "What do you mean, suspicious?! I'm in my kitchen!"
+   },
+   {
+    "t": 13.17,
+    "text": "Uh... I'm Dutch. From Ohio."
+   },
+   {
+    "t": 18.11,
+    "text": "Fine. At least I'll have some tea."
+   },
+   {
+    "t": 23.46,
+    "text": "You've got to be kidding me!"
+   }
+  ],
+  "logline": "герой просит у нейросети рецепт блинов, а умный холодильник устраивает ему проверку региона: VPN, акцент, анкета, бан. Даже чайник «обновился». Комедия, 27 с, 9:16, голос Дениса.",
+  "music_plan": "playful 0.4 → tension 0.5 с бана. Амбиент roomtone.",
+  "receipt": "en_proverka_20261205.json",
+  "voice": "jobs/voice/proverka_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/proverka_en, tools/en_mirror/specs/proverka.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "YZtkgEjKP-M": {
+  "project": "pylesos_en",
+  "duration_s": 20.5,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 10,
+  "avg_shot_s": 2.05,
+  "sets": [
+   "street"
+  ],
+  "sfx_cues": 16,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Пылесос сменил код от двери.",
+   "scene": "intercom screen: vacuum face with crown, КОД ИЗМЕНЁН + hook banner",
+   "end": 2.3
+  },
+  "script": [
+   {
+    "t": 0.3,
+    "text": "The vacuum changed the door code. My vacuum!"
+   },
+   {
+    "t": 5.3,
+    "text": "Twelve brushes?! That's my money!"
+   },
+   {
+    "t": 9.1,
+    "text": "Fine. Let me in. Please."
+   },
+   {
+    "t": 15.3,
+    "text": "The cat?! You let the cat in?!"
+   }
+  ],
+  "logline": "продолжение «Домофона» (лучший ролик канала, 1,5 тыс.). Пылесос, которого домофон пустил домой, захватил квартиру: сменил код двери, пароль Wi-Fi, купил себе 12 щёток с карты героя. Герой на коленях просит пустить — дверь открывается… для кота. 20,5 с, 9:16, голос Дениса.",
+  "music_plan": "playful 0.45 → tension 0.4 с 12.8 (дверь) → playful 0.4 на финале.",
+  "receipt": "en_pylesos_20261205.json",
+  "voice": "jobs/voice/pylesos_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/pylesos_en, tools/en_mirror/specs/pylesos.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "IpYBGrmdpkc": {
+  "project": "vsluh_en",
+  "duration_s": 22.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "2D-код (dusk)",
+  "shots": 10,
+  "avg_shot_s": 2.26,
+  "sets": [
+   "room"
+  ],
+  "sfx_cues": 18,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "Так… надо бы похудеть.",
+   "scene": "wide: hero on the sofa with chips, whispers",
+   "end": 1.9
+  },
+  "script": [
+   {
+    "t": 0.25,
+    "text": "Hmm... I should lose some weight."
+   },
+   {
+    "t": 8.7,
+    "text": "Hey! I was just thinking out loud!"
+   },
+   {
+    "t": 13.0,
+    "text": "Fine. I want a million dollars."
+   },
+   {
+    "t": 18.4,
+    "text": "Of course."
+   }
+  ],
+  "logline": "герой на диване шепчет «надо бы похудеть» — и весь умный дом мгновенно ставит его на диету: реклама салатов, холодильник на замке, колонка зовёт на пробежку, весы приезжают сами. Он пробует загадать «миллион долларов» — все устройства молча гаснут. А потом телефон предлагает кредит. Комедия, 22,6 с, 9:16, голос Дениса.",
+  "music_plan": "playful 0.45 → пауза-тишина на «миллионе» (tension 0.25) → playful 0.5 на кредите. Амбиент roomtone.",
+  "receipt": "en_vsluh_20261205.json",
+  "voice": "jobs/voice/vsluh_en*.json (language en), qwen3-tts-local denis, ASR PASS",
+  "source_note": "2d-video/projects/vsluh_en, tools/en_mirror/specs/vsluh.json; финал ; check.py 0 fail",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
+ "cFHa8ibwxL0": {
+  "project": "zarplata_en",
+  "duration_s": 25.8,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.58,
+  "sets": [],
+  "sfx_cues": 34,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 1.794
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Now I get paid every minute!"
+   },
+   {
+    "t": 4.87,
+    "text": "Morning: I'm rich. Biggest coffee!"
+   },
+   {
+    "t": 10.44,
+    "text": "Wait. My mortgage is per minute too?"
+   },
+   {
+    "t": 15.89,
+    "text": "Fine. Then I'm going on vacation!"
+   },
+   {
+    "t": 20.68,
+    "text": "Give me my monthly paycheck back!"
+   }
+  ],
+  "receipt": "en_zarplata_20261211.json",
+  "voice": "studio voice E, language en, ASR PASS",
+  "source_note": "2d-video/projects/zarplata_en, tools/en_mirror/specs/zarplata.json; check 0 FAIL",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": null
+ },
  "QF2InYD6sig": {
   "project": "ice_stupa",
   "duration_s": 43.0,
@@ -73,6 +678,158 @@
   "hook_rules": null,
   "thumbnail": "auto (frame)",
   "playlist": "Инженерные парадоксы (создан 04.12)"
+ },
+ "OIa3Mj_1jRE": {
+  "project": "big_ben",
+  "duration_s": 32.8,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.28,
+  "sets": [],
+  "sfx_cues": 31,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 1.92
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Биг-Бен чинят монеткой."
+   },
+   {
+    "t": 1.92,
+    "text": "Самые известные часы Лондона подгоняют не отвёрткой, а старыми пенни."
+   },
+   {
+    "t": 6.42,
+    "text": "На огромном маятнике есть маленькая полочка."
+   },
+   {
+    "t": 9.37,
+    "text": "Положил одну монетку, и за сутки часы убегают вперёд на четыре десятых секунды."
+   },
+   {
+    "t": 14.05,
+    "text": "Убрал, и они снова отстают."
+   },
+   {
+    "t": 16.12,
+    "text": "Как монетка ускоряет такую махину?"
+   },
+   {
+    "t": 18.45,
+    "text": "Она чуть поднимает центр тяжести маятника."
+   },
+   {
+    "t": 20.88,
+    "text": "Маятник будто становится короче, а короткий маятник качается быстрее."
+   },
+   {
+    "t": 24.98,
+    "text": "Поэтому механизм не разбирают. Просто кладут или снимают пенни."
+   },
+   {
+    "t": 29.45,
+    "text": "А вы бы доверили время монетке?"
+   }
+  ],
+  "receipt": "inzh_paradoksy_02_big_ben.json",
+  "voice": "studio voice E m1lash-voice-e-v1, qwen3-tts-local, jobs/voice/big_ben_main.json",
+  "source_note": "2d-video/projects/big_ben (final , 32.8 s, -14.1 LUFS, check.py 0 FAIL); upload copy big_ben_ru_upload.mp4 9.4 MB",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Инженерные парадоксы"
+ },
+ "8tgfdmN4Zxo": {
+  "project": "lab_lift",
+  "duration_s": 21.3,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 8,
+  "avg_shot_s": 2.67,
+  "sets": [],
+  "sfx_cues": 15,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 1.97
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Ну! Закрывайся уже!"
+   },
+   {
+    "t": 5.07,
+    "text": "В смысле? Я её годами жму!"
+   },
+   {
+    "t": 10.91,
+    "text": "А зачем она тогда?"
+   },
+   {
+    "t": 15.38,
+    "text": "Всё равно буду жать."
+   }
+  ],
+  "logline": "Гипотеза: формат «почему так» (реальный факт, проверенный по ≥2 источникам) даёт больше «продолжили смотреть» и среднего % просмотра, чем выдуманный скетч-диалог (эксперимент 1).",
+  "receipt": "lab_lift_20261210.json",
+  "voice": "jobs/voice/lab_lift_en.json, qwen3-tts-local voice_e (m1lash-voice-e-v1) language en, аудит tools/voice/audit.py PASS 4/4",
+  "source_note": "2d-video/projects/lab_lift(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_lift.py, сборка ; check.py 0 fail; финал",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Experiments: format"
+ },
+ "F5EQPeHoIIs": {
+  "project": "lab_shagi",
+  "duration_s": 21.0,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 8,
+  "avg_shot_s": 2.62,
+  "sets": [],
+  "sfx_cues": 14,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.52
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Ещё десять шагов — и я спортсмен!"
+   },
+   {
+    "t": 5.12,
+    "text": "В смысле? Как ты понял?!"
+   },
+   {
+    "t": 9.16,
+    "text": "Ладно. Барсик, работай!"
+   },
+   {
+    "t": 15.23,
+    "text": "Хозяин тут я!"
+   }
+  ],
+  "logline": "Гипотеза: стиль S3 «комикс и стикеры» (толстая обводка, плоские цвета, полутоновые точки, белая вырубка вокруг героев, звуковые надписи, упругое движение) удерживает не хуже гибрида (SDXL-живопись + герой кодом) и даёт больше «продолжили смотреть».",
+  "receipt": "lab_shagi_20261208.json",
+  "voice": "jobs/voice/lab_shagi_en.json, qwen3-tts-local voice_e (m1lash-voice-e-v1) language en, аудит tools/voice/audit.py PASS 4/4",
+  "source_note": "2d-video/projects/lab_shagi(_en), SDXL-фоны tools/style_test/sdxl_plates_lab_shagi.py, сборка ; check.py 0 fail; финал",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Experiments: style"
  },
  "4dxHfcyz5_U": {
   "project": "cena",
@@ -242,6 +999,65 @@
   "source_note": "2d-video/projects/girl (final , 17.0 s, -14.9 LUFS, check.py 0 fail, decode OK",
   "hook_rules": null,
   "thumbnail": "custom: «ЁЛКА ПО ПОДПИСКЕ»",
+  "playlist": "Мультики M1lash"
+ },
+ "_Jbl72Z8hec": {
+  "project": "kolobok",
+  "duration_s": 22.7,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 8,
+  "avg_shot_s": 2.83,
+  "sets": [],
+  "sfx_cues": 19,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "k1",
+   "scene": null,
+   "end": 3.0
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Кощей, а зачем на джинсах крошечный карман?"
+   },
+   {
+    "t": 3.21,
+    "text": "Для часов. Карманных, на цепочке."
+   },
+   {
+    "t": 6.11,
+    "text": "Да ладно! Туда же монетка еле лезет!"
+   },
+   {
+    "t": 8.81,
+    "text": "Ему больше ста пятидесяти лет. Тогда часы на руке не носили."
+   },
+   {
+    "t": 13.6,
+    "text": "А сейчас-то он зачем?"
+   },
+   {
+    "t": 15.36,
+    "text": "Сейчас там моя игла лежит."
+   },
+   {
+    "t": 17.73,
+    "text": "С твоей смертью?!"
+   },
+   {
+    "t": 19.1,
+    "text": "Ты ничего не слышал."
+   }
+  ],
+  "logline": "Формат: «говорящие сказочные герои» (гайд @arkentikov, `skills/m1lash-studio/references/arkentikov-guides.md`), сделан нашим гибридом без Flow/Veo.",
+  "receipt": "mult_kolobok_20261205.json",
+  "voice": "jobs/voice/kolobok_main.json + kolobok_fix.json (k7) + kolobok_fix2.json (k4), qwen3-tts-local denis; роли — rubberband pitch (Колобок 1.22, Кощей 0.88 + эхо",
+  "source_note": "2d-video/projects/kolobok (Flow-фоны market/stall/castle + клип иглы Omni 1.2 Flash, герои кодом), 22.7 с, check.py 0 fail, -14.6 LUFS; финал",
+  "hook_rules": null,
+  "thumbnail": "custom thumb_k_18.1.jpg (Колобок в шоке, «С твоей смертью?!»)",
   "playlist": "Мультики M1lash"
  },
  "O0b2N1XgsIM": {
@@ -431,6 +1247,52 @@
   "source_note": "2d-video/projects/vsluh (final , -14.4 LUFS, check.py 12/0 fail; upload copy 2700k 8.3 MB",
   "hook_rules": null,
   "thumbnail": "custom: «ЗРЯ СКАЗАЛ ВСЛУХ» (set 01.12)",
+  "playlist": "Мультики M1lash"
+ },
+ "06Mv8PL11XE": {
+  "project": "zarplata",
+  "duration_s": 25.8,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.58,
+  "sets": [],
+  "sfx_cues": 34,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.15
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Мне теперь платят каждую минуту!"
+   },
+   {
+    "t": 4.87,
+    "text": "Утром я богач. Кофе — самый большой!"
+   },
+   {
+    "t": 10.44,
+    "text": "Стоп. Ипотека тоже по минутам?"
+   },
+   {
+    "t": 15.89,
+    "text": "Ладно. Тогда я — в отпуск!"
+   },
+   {
+    "t": 20.68,
+    "text": "Верните зарплату раз в месяц!"
+   }
+  ],
+  "receipt": "mult_zarplata_20261211.json",
+  "voice": "studio voice E m1lash-voice-e-v1, jobs/voice/zarplata_main.json + zarplata_fix.json (l2, l4), audit PASS",
+  "source_note": "2d-video/projects/zarplata (final , 25.8 s, -14.8 LUFS, check.py 0 FAIL); upload copy zarplata_ru_upload.mp4 8.5 MB",
+  "hook_rules": null,
+  "thumbnail": null,
   "playlist": "Мультики M1lash"
  }
 }
