@@ -93,9 +93,9 @@ if pk > .97: mix *= .97 / pk
 out = film / 'audio/mix_raw.wav'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', str(out)], input=mix.astype(np.float32).tobytes(), check=True)
 # громкость −14 LUFS, true peak −1 dBTP (двухпроходный loudnorm)
-m = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(out), '-af', 'loudnorm=I=-14:TP=-1:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+m = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(out), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
 js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
-af = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
+af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
       f":measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(out), '-af', af, '-ar', str(SR), str(film / 'audio/mix.wav')], check=True)
 m_rms = float(np.sqrt(np.mean(music[:int(DUR * SR)][speech[:int(DUR * SR)]] ** 2)))

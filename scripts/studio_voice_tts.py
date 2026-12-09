@@ -8,6 +8,9 @@ m1lash-voice-e-v1. Локально на видеокарте: Qwen3-TTS 1.7B Ba
 usage: python -I scripts/studio_voice_tts.py --job jobs/voice/X.json --out DIR [--takes 6]
 """
 import argparse, hashlib, json, re, subprocess, sys, unicodedata
+for _st in (sys.stdout, sys.stderr):  # консоль Windows cp1251 роняла озвучку на «Söğüt», «Mohács»
+    try: _st.reconfigure(encoding='utf-8', errors='replace')
+    except Exception: pass
 from difflib import SequenceMatcher
 from pathlib import Path
 
