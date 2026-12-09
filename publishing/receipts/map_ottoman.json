@@ -1,10 +1,13 @@
 {
-  "status": "uploaded",
+  "status": "scheduled",
   "manifest": "publishing/queue/map_ottoman.json",
   "manifest_sha256": "1a134898224db559de54c8729ad76ddb812cca44ef5af01f4067563749ad9edd",
   "channel": "ru",
-  "publish_at_utc": null,
+  "publish_at_utc": "2026-12-12T08:00:00Z",
   "note": "A reserved attempt must NEVER be automatically retried.",
   "video_id": "CsNcIgwwsXs",
-  "video_url": "https://youtu.be/CsNcIgwwsXs"
+  "video_url": "https://youtu.be/CsNcIgwwsXs",
+  "privacy_status": "private",
+  "schedule_confirmed_at": "2026-12-09T13:44:47.887854+00:00",
+  "schedule_request_id": null
 }
