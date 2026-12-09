@@ -192,6 +192,42 @@ def summary(data, videos):
     return '\n'.join(lines) + '\n'
 
 
+def deep_data(client, videos, start, end):
+    """Extra read-only reports. Each block fails alone: a missing report is recorded, never fatal."""
+    out, errors = {}, {}
+    def safe(key, fn):
+        try:
+            out[key] = fn()
+        except (ApiError, requests.RequestException, KeyError, ValueError) as exc:
+            errors[key] = getattr(exc, 'status', type(exc).__name__)
+    w28 = max(start, end - timedelta(days=27))
+    recent = [v for v in videos if v.get('privacy') == 'public'
+              and date.fromisoformat(v['published_at'][:10]) >= end - timedelta(days=45)]
+    def retention():
+        res = {}
+        for v in recent:
+            rows = client.query(date.fromisoformat(v['published_at'][:10]), end, 'elapsedVideoTimeRatio',
+                                ['audienceWatchRatio', 'relativeRetentionPerformance'],
+                                filters='video==' + v['video_id'] + ';audienceType==ORGANIC')
+            res[v['video_id']] = [[r['elapsedVideoTimeRatio'], r.get('audienceWatchRatio'),
+                                   r.get('relativeRetentionPerformance')] for r in rows]
+        return res
+    def by_video(dim, metrics):
+        res = {}
+        for v in recent:
+            res[v['video_id']] = client.query(w28, end, dim, metrics, filters='video==' + v['video_id'])
+        return res
+    safe('retention', retention)
+    safe('subscribed_status', lambda: by_video('subscribedStatus', ['views', 'averageViewPercentage']))
+    safe('sharing', lambda: client.query(w28, end, 'sharingService', ['shares']))
+    safe('countries', lambda: client.query(w28, end, 'country', ['views', 'averageViewPercentage']))
+    safe('age_gender', lambda: client.query(w28, end, 'ageGroup,gender', ['viewerPercentage']))
+    safe('devices', lambda: client.query(w28, end, 'deviceType', ['views']))
+    safe('subs_daily', lambda: client.query(max(start, end - timedelta(days=34)), end, 'day',
+                                            ['subscribersGained', 'subscribersLost']))
+    return dict(start=str(w28), end=str(end), **out, errors=errors)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', type=date.fromisoformat, help='Дата снимка Europe/Tallinn')
@@ -219,6 +255,7 @@ def main():
                 last_observed_view_day=max([r['day'] for r in history], default=None),
                 traffic=dict(start=str(max(start, end - timedelta(days=27))), end=str(end), videos=traffic,
                              unsupported_metrics=traffic_missing),
+                deep=deep_data(client, videos, start, end),
                 limitations=['Analytics days use Pacific time; data may lag and be revised.',
                              'Missing rows are null, not zero; empty API response is not evidence of zero activity.',
                              'Journal views_48h/views_7d are lifetime counters from the daily snapshot nearest to that age; '
