@@ -27,6 +27,19 @@
 
 ## Claude
 
+### «Османская империя на карте» 8–10 мин, основной канал · начато 09.12 14:10 · обновлено 09.12 14:20
+Цель: длинное видео 1920×1080 по скилу `map-documentary`, голос E, тема/длина/канал утверждены Денисом 09.12 («Османы», «8–10 мин, основной канал»).
+Шаги:
+- [x] 1. Факты `longform/map_ottoman/research.md`, сценарий `longform/map_ottoman/SCRIPT.md` (3 главы, 125 реплик, ~1190 слов), проверка `prevent-script-from-ai-slop` ≈90/100.
+- [ ] 2. Голос: `python -I scripts/studio_voice_tts.py --job jobs/voice/map_ottoman_ru.json --out C:/M1lash/Работа/map_ottoman/voice_ru` (лог `voice.log` там же).
+- [ ] 3. Данные карт скачаны с разрешения Дениса: `C:/M1lash/Работа/map_ottoman/data` (historical-basemaps GPL-3.0, Natural Earth 50m). Препроцесс → `films/films/map_ottoman/geo.json`.
+- [ ] 4. Движок карты VideoSpawner `films/films/map_ottoman/film.js`, события по таймингам реплик, картины SDXL (масло), заметки Дениса.
+- [ ] 5. Музыка Kevin MacLeod + SFX earshot, микс −14 LUFS, рендер главами, check.py/look.py.
+- [ ] 6. Паспорт (атрибуции: музыка, historical-basemaps GPL-3.0, Natural Earth), заливка приватно → дата по сетке.
+Следующий шаг: дождаться голоса (шаг 2), затем препроцесс карт (шаг 3).
+Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `longform/map_ottoman/`.
+Ждёт Дениса: нет.
+
 ### «Биг-Бен и монетка» (Инж. парадоксы #2) на чт 10.12 14:00 + EN · начато 06.12 13:00 · обновлено 09.12 20:30
 Цель: RU+EN ролик ~28 с голосом E, залит в Studio на 10.12 14:00 (оба канала).
 Шаги:
