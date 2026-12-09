@@ -1,0 +1,8 @@
+{
+  "status": "reserved",
+  "manifest": "publishing/queue/map_ottoman.json",
+  "manifest_sha256": "1a134898224db559de54c8729ad76ddb812cca44ef5af01f4067563749ad9edd",
+  "channel": "ru",
+  "publish_at_utc": null,
+  "note": "A reserved attempt must NEVER be automatically retried."
+}
