@@ -1,0 +1,759 @@
+{
+ "job_id": "map_ottoman_en",
+ "speaker": "voice_e",
+ "voice_id": "m1lash-voice-e-v1",
+ "engine": "qwen3-tts-local",
+ "language": "en",
+ "utterances": [
+  {
+   "id": "c1_001",
+   "text": "In sixteen eighty-three, this empire stands on three continents.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_002",
+   "text": "From the walls of Vienna to the Persian Gulf, from Algiers to the Caspian Sea.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_003",
+   "text": "Historians estimate it at more than five million square kilometers.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_004",
+   "text": "And it started as a tiny principality on the very edge of someone else's country.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_005",
+   "text": "It will end with the last sultan secretly sailing away from his own capital on a British ship.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_006",
+   "text": "How did a band of border warriors take Constantinople?",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_007",
+   "text": "Why did the empire last more than six centuries?",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_008",
+   "text": "And why did it fall apart in the end?",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_009",
+   "text": "Let's go back to the late thirteenth century.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_010",
+   "text": "Anatolia is torn into dozens of small Turkish principalities, called beyliks.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_011",
+   "text": "The Mongols have crushed the Seljuks, and there is no strong power here anymore.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_012",
+   "text": "At the very edge, on the Byzantine border, sits the beylik of a warrior named Osman.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_013",
+   "text": "His capital, Söğüt, is more of a big village than a town.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_014",
+   "text": "There is no exact founding date; by convention it's twelve ninety-nine.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_015",
+   "text": "The chronicles about Osman were written a hundred years after his death, so historians argue even about his origins.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_016",
+   "text": "But one thing is clear: Osman has something his neighbors don't.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_017",
+   "text": "His land runs straight into rich and weakening Byzantium.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_018",
+   "text": "That gives the first goal that will drive the empire for six centuries: the border must keep moving.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_019",
+   "text": "So warriors come to Osman on their own, for loot and land.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_020",
+   "text": "New land brings new warriors, and new warriors take new land.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_021",
+   "text": "Already in thirteen oh two, at Bapheus, Osman's men beat a Byzantine force.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_022",
+   "text": "Osman's son Orhan takes Bursa in thirteen twenty-six and makes it his capital.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_023",
+   "text": "Now the beylik has a real city, a market and its own coins.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_024",
+   "text": "And a second goal appears: the straits.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_025",
+   "text": "Between Asia and Europe lies a narrow strip of water, the Dardanelles.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_026",
+   "text": "Whoever holds the straits holds the trade between the Black Sea and the Mediterranean.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_027",
+   "text": "March, thirteen fifty-four.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_028",
+   "text": "An earthquake brings down the walls of the fortress of Gallipoli on the European shore.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_029",
+   "text": "The people leave, and Orhan's son, Suleyman Pasha, simply moves into the empty town.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_030",
+   "text": "That's how the Ottomans get a foothold in Europe, and they have no plans to leave.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_031",
+   "text": "The next sultan, Murad the First, pushes deep into Thrace.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_032",
+   "text": "Around thirteen sixty-nine he takes Adrianople and moves the capital there.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_033",
+   "text": "The capital is now in Europe, and Constantinople is surrounded by Ottoman land on two sides.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_034",
+   "text": "Under Murad the Janissary corps appears, the sultan's own paid infantry.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_035",
+   "text": "Later it will be recruited from Christian boys taken from the Balkans.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_036",
+   "text": "Kosovo Field, thirteen eighty-nine.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_037",
+   "text": "The Ottomans defeat the Serbian army, but Murad himself dies in that battle.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_038",
+   "text": "Murad's son Bayezid gets the nickname Yildirim, which means Lightning.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_039",
+   "text": "He fights now in Europe, now in Asia, and almost always wins.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_040",
+   "text": "At Nicopolis, in thirteen ninety-six, he smashes a large European crusade.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_041",
+   "text": "Bayezid is already preparing to besiege Constantinople.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c1_042",
+   "text": "And then Timur arrives from the east.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_043",
+   "text": "The plain near Ankara, fourteen oh two.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_044",
+   "text": "Timur's army defeats the Ottomans, and part of Bayezid's troops switch sides.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_045",
+   "text": "Bayezid is captured, the only sultan ever taken alive by an enemy.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_046",
+   "text": "He will die in captivity less than a year later.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_047",
+   "text": "The empire splits: Bayezid's four sons fight each other for eleven years.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_048",
+   "text": "It looks like it's all over.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_049",
+   "text": "But the border still feeds the army, and the machine doesn't break.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_050",
+   "text": "Only in fourteen thirteen does Mehmed the First bring the lands back under one ruler.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_051",
+   "text": "Forty years later his grandson is on the throne, he is twenty-one, and his name is also Mehmed.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_052",
+   "text": "April sixth, fourteen fifty-three.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_053",
+   "text": "The Ottoman army stands before the walls of Constantinople.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_054",
+   "text": "The city is protected by triple walls that held off enemies for a thousand years.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_055",
+   "text": "The Golden Horn bay is closed off by an iron chain, and no fleet can get in.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_056",
+   "text": "So Mehmed brings in huge cannons whose stone balls weigh hundreds of kilograms.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_057",
+   "text": "And on April twenty-second he does something nobody expects.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_058",
+   "text": "He drags his ships over land, across a hill, on greased logs.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_059",
+   "text": "Seventy or eighty ships, the sources disagree, slide into the bay behind the chain.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_060",
+   "text": "The chain no longer holds anything.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_061",
+   "text": "On May twenty-ninth, after fifty-three days of siege, the city falls.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_062",
+   "text": "The last Byzantine emperor dies fighting at the walls.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_063",
+   "text": "Constantinople becomes the new capital, Istanbul.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_064",
+   "text": "In the end the straits are entirely in Ottoman hands.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_065",
+   "text": "Both goals are met: the border keeps moving, and trade flows through their city.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_066",
+   "text": "Mehmed's grandson, Selim the First, turns east.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_067",
+   "text": "At Chaldiran, in fifteen fourteen, his cannons crush the army of the Persian shah.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_068",
+   "text": "Two years later he marches south, against the Mamluk Sultanate.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_069",
+   "text": "Syria, Egypt, Mecca and Medina become Ottoman.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_070",
+   "text": "In Selim's eight years on the throne, the empire reaches the Nile and the Red Sea.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_071",
+   "text": "Selim's son Suleiman takes it almost to its peak.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_072",
+   "text": "Fifteen twenty-one, Belgrade.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_073",
+   "text": "Fifteen twenty-two, the island of Rhodes.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_074",
+   "text": "Fifteen twenty-six, Mohács.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_075",
+   "text": "The Hungarian army is destroyed, and King Louis drowns in a swamp during the retreat.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_076",
+   "text": "Three years later, in fifteen twenty-nine, Suleiman reaches Vienna for the first time.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_077",
+   "text": "But autumn comes, the roads turn to mud, and he takes the army home.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_078",
+   "text": "Europeans call him the Magnificent, his own people call him Kanuni, the Lawgiver.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_079",
+   "text": "At sea, Admiral Hayreddin Barbarossa defeats the fleet of the European allies at Preveza.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_080",
+   "text": "After that, the Ottoman navy rules the Mediterranean for decades.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c2_081",
+   "text": "Suleiman dies in fifteen sixty-six, on campaign, at the Hungarian fortress of Szigetvár.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_082",
+   "text": "And here the first goal starts working against the empire.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_083",
+   "text": "The whole system depends on the border bringing new land and loot.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_084",
+   "text": "But growing further gets harder and harder.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_085",
+   "text": "To the west stand the Habsburgs, to the east Persia, to the south the desert.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_086",
+   "text": "Back in fourteen ninety-eight Vasco da Gama had sailed to India around Africa.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_087",
+   "text": "Part of the trade with the East slowly moves to the ocean, past Ottoman ports.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_088",
+   "text": "Historians argue about how hard this hit the treasury.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_089",
+   "text": "But the straits no longer bring in the money they used to.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_090",
+   "text": "And here we are again in sixteen eighty-three, where we started.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_091",
+   "text": "The empire is at its largest and marches on Vienna once more.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_092",
+   "text": "Grand Vizier Kara Mustafa keeps the city under siege for two months.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_093",
+   "text": "On September twelfth, the army of the Polish king Jan Sobieski comes down from the hills.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_094",
+   "text": "Heavy Polish cavalry, the hussars, sweeps through the Ottoman camp.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_095",
+   "text": "The camp is abandoned.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_096",
+   "text": "For this defeat, Kara Mustafa is executed on the sultan's orders.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_097",
+   "text": "Sixteen years later the empire signs the Treaty of Karlowitz.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_098",
+   "text": "For the first time the empire gives up huge lands by treaty, almost all of Hungary.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_099",
+   "text": "The border is moving again, only now it's moving backwards.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_100",
+   "text": "No new land means nothing to pay the warriors with.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_101",
+   "text": "Nothing to pay the warriors with means the army weakens and loses land.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_102",
+   "text": "The eighteenth century brings a new threat from the north, Russia.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_103",
+   "text": "Under the peace of seventeen seventy-four, the Crimean Khanate leaves the sultan's rule.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_104",
+   "text": "Nine years later Russia annexes Crimea.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_105",
+   "text": "The nineteenth century, and in the Balkans one nation after another rises up.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_106",
+   "text": "Greece is the first to win independence, in eighteen thirty.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_107",
+   "text": "Almost half a century later, in eighteen seventy-eight, Serbia, Romania and Montenegro follow.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_108",
+   "text": "Now the empire is called the sick man of Europe.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_109",
+   "text": "The sultans try to catch up with the West: a new army, railways, a constitution.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_110",
+   "text": "But all of it runs on borrowed money, and in eighteen seventy-five the treasury declares default.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_111",
+   "text": "The Balkan Wars of nineteen twelve and nineteen thirteen take almost everything left in Europe.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_112",
+   "text": "In nineteen fourteen the empire enters the First World War on Germany's side.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_113",
+   "text": "And loses: the British march into Baghdad, Jerusalem and Damascus.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_114",
+   "text": "The Allies occupy Istanbul and plan to divide what is left of the empire.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_115",
+   "text": "But in Anatolia a war of independence begins, led by Mustafa Kemal.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_116",
+   "text": "On November first, nineteen twenty-two, the new Turkish assembly abolishes the sultanate.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_117",
+   "text": "Early in the morning of November seventeenth, the last sultan, Mehmed the Sixth, boards the British battleship Malaya.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_118",
+   "text": "The ship takes him to Malta.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_119",
+   "text": "A year later Ankara proclaims the Republic of Turkey.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_120",
+   "text": "So how did a border principality take Constantinople?",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_121",
+   "text": "It lived by war: every new piece of land fed new warriors.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_122",
+   "text": "Why did it last six centuries?",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_123",
+   "text": "Because it held the straits between two seas and two continents.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_124",
+   "text": "And why did it fall apart?",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  },
+  {
+   "id": "c3_125",
+   "text": "The border stopped moving, trade went to the ocean, and an empire that lived by war started losing its wars.",
+   "rate": 1.0,
+   "asr_text_aliases": []
+  }
+ ]
+}
