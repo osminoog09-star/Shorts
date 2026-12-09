@@ -206,9 +206,12 @@ def deep_data(client, videos, start, end):
     def retention():
         res = {}
         for v in recent:
-            rows = client.query(date.fromisoformat(v['published_at'][:10]), end, 'elapsedVideoTimeRatio',
-                                ['audienceWatchRatio', 'relativeRetentionPerformance'],
-                                filters='video==' + v['video_id'] + ';audienceType==ORGANIC')
+            result = client.get(ANALYTICS, dict(
+                ids='channel==MINE', startDate=v['published_at'][:10], endDate=str(end),
+                dimensions='elapsedVideoTimeRatio', metrics='audienceWatchRatio,relativeRetentionPerformance',
+                filters='video==' + v['video_id'], sort='elapsedVideoTimeRatio'))
+            names = [x['name'] for x in result.get('columnHeaders', [])]
+            rows = [dict(zip(names, r)) for r in result.get('rows', [])]
             res[v['video_id']] = [[r['elapsedVideoTimeRatio'], r.get('audienceWatchRatio'),
                                    r.get('relativeRetentionPerformance')] for r in rows]
         return res
