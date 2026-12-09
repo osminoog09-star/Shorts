@@ -198,7 +198,7 @@ def deep_data(client, videos, start, end):
     def safe(key, fn):
         try:
             out[key] = fn()
-        except (ApiError, requests.RequestException, KeyError, ValueError) as exc:
+        except Exception as exc:  # noqa: BLE001 - only the type/status is kept, never the message
             errors[key] = getattr(exc, 'status', type(exc).__name__)
     w28 = max(start, end - timedelta(days=27))
     recent = [v for v in videos if v.get('privacy') == 'public'
