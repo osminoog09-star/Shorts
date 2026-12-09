@@ -204,16 +204,30 @@ def deep_data(client, videos, start, end):
     recent = [v for v in videos if v.get('privacy') == 'public'
               and date.fromisoformat(v['published_at'][:10]) >= end - timedelta(days=45)]
     def retention():
-        res = {}
+        res, bad = {}, {}
         for v in recent:
-            result = client.get(ANALYTICS, dict(
-                ids='channel==MINE', startDate=v['published_at'][:10], endDate=str(end),
-                dimensions='elapsedVideoTimeRatio', metrics='audienceWatchRatio,relativeRetentionPerformance',
-                filters='video==' + v['video_id'], sort='elapsedVideoTimeRatio'))
-            names = [x['name'] for x in result.get('columnHeaders', [])]
-            rows = [dict(zip(names, r)) for r in result.get('rows', [])]
-            res[v['video_id']] = [[r['elapsedVideoTimeRatio'], r.get('audienceWatchRatio'),
-                                   r.get('relativeRetentionPerformance')] for r in rows]
+            rows = None
+            for metrics in ('audienceWatchRatio,relativeRetentionPerformance', 'audienceWatchRatio'):
+                for start_day in (v['published_at'][:10], str(w28)):
+                    try:
+                        result = client.get(ANALYTICS, dict(
+                            ids='channel==MINE', startDate=max(start_day, str(w28)) if start_day == str(w28) else start_day,
+                            endDate=str(end), dimensions='elapsedVideoTimeRatio', metrics=metrics,
+                            filters='video==' + v['video_id']))
+                    except ApiError as exc:
+                        bad[v['video_id']] = exc.status
+                        continue
+                    names = [x['name'] for x in result.get('columnHeaders', [])]
+                    rows = [dict(zip(names, r)) for r in result.get('rows', [])]
+                    break
+                if rows is not None:
+                    break
+            if rows is not None:
+                bad.pop(v['video_id'], None)
+                res[v['video_id']] = [[r['elapsedVideoTimeRatio'], r.get('audienceWatchRatio'),
+                                       r.get('relativeRetentionPerformance')] for r in rows]
+        if bad:
+            errors['retention_videos'] = bad
         return res
     def by_video(dim, metrics):
         res = {}
