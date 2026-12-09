@@ -27,17 +27,17 @@
 
 ## Claude
 
-### «Османская империя на карте» 8–10 мин, основной канал · начато 09.12 14:10 · обновлено 09.12 14:20
-Цель: длинное видео 1920×1080 по скилу `map-documentary`, голос E, тема/длина/канал утверждены Денисом 09.12 («Османы», «8–10 мин, основной канал»).
+### «Османская империя на карте» 8–10 мин, основной канал + EN-зеркало · начато 09.12 14:10 · обновлено 09.12 16:10
+Цель: длинное видео 1920×1080 по скилу `map-documentary`, голос E; тема/длина/канал утверждены Денисом 09.12, черновик карты он смотрел («вроде норм»), просил довести всё до конца и сделать полный аудит.
 Шаги:
-- [x] 1. Факты `longform/map_ottoman/research.md`, сценарий `longform/map_ottoman/SCRIPT.md` (3 главы, 125 реплик, ~1190 слов), проверка `prevent-script-from-ai-slop` ≈90/100.
-- [ ] 2. Голос: `python -I scripts/studio_voice_tts.py --job jobs/voice/map_ottoman_ru.json --out C:/M1lash/Работа/map_ottoman/voice_ru` (лог `voice.log` там же).
-- [ ] 3. Данные карт скачаны с разрешения Дениса: `C:/M1lash/Работа/map_ottoman/data` (historical-basemaps GPL-3.0, Natural Earth 50m). Препроцесс → `films/films/map_ottoman/geo.json`.
-- [ ] 4. Движок карты VideoSpawner `films/films/map_ottoman/film.js`, события по таймингам реплик, картины SDXL (масло), заметки Дениса.
-- [ ] 5. Музыка Kevin MacLeod + SFX earshot, микс −14 LUFS, рендер главами, check.py/look.py.
-- [ ] 6. Паспорт (атрибуции: музыка, historical-basemaps GPL-3.0, Natural Earth), заливка приватно → дата по сетке.
-Следующий шаг: дождаться голоса (шаг 2), затем препроцесс карт (шаг 3).
-Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `longform/map_ottoman/`.
+- [x] 1. Факты `research.md`, сценарий `SCRIPT.md`, слоп ≈90/100.
+- [~] 2. Голос RU: `voice_ru/audio` (лог `voice.log`), затем автоматически EN (`jobs/voice/map_ottoman_en.json` → `voice_en`, лог `voice_en.log`).
+- [x] 3. Карты: `prep_geo.py` → `films/films/map_ottoman/geo.js` (historical-basemaps GPL-3.0 + Natural Earth).
+- [x] 4. Движок `films/films/map_ottoman/film.js` (VideoSpawner «Османская империя на карте»), EN через `index_en.html` + `i18n_en.js`, 4 картины SDXL (`sdxl_pics.py`, подписаны «Иллюстрация»).
+- [ ] 5. После голоса: `make_timeline.py` (реальные длительности) → `node dump_cues.js` → `mix.py` → рендер `render.js` (RU), то же для EN (`timeline_en.js`, PAGE=index_en.html) → check.py/look.py.
+- [ ] 6. `gen_publish.py` (главы по таймингам) → приватная заливка RU (release + youtube-direct) и EN → дата сб 12.12 10:00 (сверить Studio) → полный аудит.
+Следующий шаг: дождаться EXIT в voice.log, шаг 5.
+Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `films/films/map_ottoman/`, `longform/map_ottoman/`.
 Ждёт Дениса: нет.
 
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
