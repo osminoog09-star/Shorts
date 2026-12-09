@@ -1,0 +1,28 @@
+{
+  "channel": "en",
+  "mirror_of": "map_ottoman",
+  "metadata": {
+    "type": "long",
+    "title": "The Ottoman Empire on a Map: How a Border Village Took Constantinople and Lasted 600 Years",
+    "description": "How a tiny frontier principality on the edge of Byzantium reached Constantinople in 150 years, why the empire lasted more than six centuries, and why it fell apart in the end. The whole story on a map, year by year.\n\nWhat do you think finished the empire off: lost wars or trade moving to the ocean? Tell me in the comments.\n\nChapters:\n0:00 The empire at its peak: 1683\n0:33 Chapter 1. The border must move\n1:58 Gallipoli: the first step into Europe\n2:39 Kosovo and Nicopolis\n3:08 Chapter 2. Ankara: a sultan in captivity\n3:47 The siege of Constantinople, 1453\n4:45 Selim I: Persia, Egypt, Mecca\n5:06 Suleiman the Magnificent\n5:53 Chapter 3. The border turns back\n6:27 Vienna, 1683\n7:17 Russia and the Balkans\n7:59 World War I\n8:25 The end of the sultanate\n8:44 Answering the three questions\n\nDisputed points (founding date, number of ships, area at the peak are historians' estimates) are in the pinned comment.\n\nMaps: historical-basemaps by A. Ourednik, GPL-3.0 (https://github.com/aourednik/historical-basemaps); Natural Earth (public domain). Some early borders are approximate and drawn dashed.\nIllustrations are AI-generated (Stable Diffusion XL) and labelled \"Illustration\" on screen.\nNarration: M1lash studio synthetic voice.\n\nMusic:\n\"Echoes of Time v2\", \"Gathering Darkness\", \"Lightless Dawn\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#history #ottomanempire #maps",
+    "tags": [
+      "Ottoman Empire",
+      "history on a map",
+      "fall of Constantinople",
+      "Suleiman the Magnificent",
+      "Turkish history",
+      "siege of Vienna 1683",
+      "historical maps",
+      "history",
+      "M1lash",
+      "documentary"
+    ],
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": true,
+    "playlist": "History on a Map",
+    "pinned_comment": "Sources and disputed points:\n• The 1299 founding date is conventional; chronicles about Osman were written ~100 years later.\n• Gallipoli 1354: taken after an earthquake; details differ between sources.\n• Adrianople fell between 1361 and 1371, most often given as ~1369.\n• Battle of Ankara: July 20 or 28, 1402.\n• Ships hauled overland in 1453: 70 or 80 depending on the source.\n• Area at the peak (~5.2 million km²) is an estimate.\nWhat do you think finished the empire off: wars or trade?",
+    "thumbnail": "films/films/map_ottoman/thumb_en.jpg"
+  },
+  "publish_at": "2026-12-12T10:00:00+02:00"
+}
