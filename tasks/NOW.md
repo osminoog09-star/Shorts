@@ -36,9 +36,9 @@
 - [x] 7. RU субтитры `films/films/map_ottoman/render/ottoman_ru.srt` — Studio → Языки → «Загрузить вручную» (первая попытка во время обработки не встала, проверить).
 - [ ] 8. Закреп (текст — `pinned_comment` в `publishing/queue/map_ottoman.json`) — после выхода 12.12 (утренний цикл).
 - [x] 9. EN собран → `C:/M1lash/Готово/ottoman_en_upload/` (ждёт ручной заливки Дениса). EN: голос `voice_en` (20) + `voice_en2` (фон, лог `voice_en2.log`, EXIT в конце) → слить в `voice_en/audio` → `make_timeline.py jobs/voice/map_ottoman_en.json voice_en films/films/map_ottoman/timeline_en.js` → cues_en (dump_cues для index_en.html) → mix EN → рендер PAGE=index_en.html → finish → check → `gen_publish_en.py` (обложка `thumb_en.jpg` готова). Заливка EN: токена EN нет, файл >10 МБ → путь Денису, дата 12.12 10:00.
-Следующий шаг: после заливки EN Денисом — заполнить Studio M1lash93eng по `publishing/queue/en_map_ottoman.json`, дата 12.12 10:00; 12.12 — закрепы RU/EN.
+EN залит Claude (Chrome, файл кусками по 9,5 МБ, SHA сверен) **pCrWFtayaqo**, запланирован 12.12 10:00 GMT+2, плейлист History on a Map, Education, EN, теги, ИИ=да. Следующий шаг: EN субтитры `films/films/map_ottoman_en/render/ottoman_en.srt` (Языки, приём из урока 09.12); 12.12 — закрепы RU/EN. Обложка EN не встала: канал не подтверждён по телефону (делает Денис), потом поставить `thumb_en.jpg`.
 Где промежуточное: `C:/M1lash/Работа/map_ottoman/`, `films/films/map_ottoman/`, `longform/map_ottoman/`.
-Ждёт Дениса: только ручная заливка EN-файла на M1lash93eng (нет EN-токена).
+Ждёт Дениса: подтверждение M1lash93eng по телефону (для обложки и ссылок).
 
 **06.11 Денис прослушал тест голоса Qwen3 1.7B ICL (run 42101115487, 3 WAV) — «Да ок»: тембр утверждён для production-синтеза.**
 
