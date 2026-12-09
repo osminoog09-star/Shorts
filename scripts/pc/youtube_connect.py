@@ -12,6 +12,9 @@ YOUTUBE_REFRESH_TOKEN_<KEY> через `gh secret set` (stdin).
 import argparse, http.server, json, secrets, subprocess, sys, threading, urllib.parse, webbrowser
 from pathlib import Path
 import requests
+for _s in (sys.stdout, sys.stderr):
+    try: _s.reconfigure(encoding="utf-8", errors="replace")
+    except Exception: pass
 
 ROOT = Path(__file__).resolve().parents[2]
 SCOPES = ['https://www.googleapis.com/auth/youtube',
