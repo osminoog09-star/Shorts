@@ -245,6 +245,33 @@ def deep_data(client, videos, start, end):
     return dict(start=str(w28), end=str(end), **out, errors=errors)
 
 
+def collect_extra(today, end, now):
+    """EN and lab channels: same read-only data, saved per channel. Skipped when no token."""
+    import os
+    channels = json.loads((ROOT / 'publishing/channels.json').read_text())
+    for key, channel_id in channels.items():
+        if key == 'ru' or not channel_id or not os.environ.get('YOUTUBE_REFRESH_TOKEN_' + key.upper()):
+            continue
+        try:
+            token = token_for(key)
+            verify_channel(token, channel_id)
+            client = Client(token)
+            videos, statistics = inventory(client, channel_id)
+            start = min([date.fromisoformat(v['published_at'][:10]) - timedelta(days=1) for v in videos] + [end])
+            data = period_data(client, start, end)
+            for video in videos:
+                data['videos'].setdefault(video['video_id'], dict.fromkeys(METRICS))
+            data.update(channel=key, channel_id=channel_id, snapshot_date=str(today), fetched_at=now.isoformat(),
+                        inventory=videos, channel_statistics=statistics,
+                        deep=deep_data(client, videos, start, end))
+            out = ROOT / 'reports/youtube/channels' / key
+            save_json(out / 'latest.json', data)
+            save_json(out / 'daily' / f'{today}.json', data)
+            print(f'Channel {key}: inventory={len(videos)}')
+        except Exception as exc:  # noqa: BLE001 - one channel never breaks the others
+            print(f'Channel {key}: skipped ({type(exc).__name__})')
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', type=date.fromisoformat, help='Дата снимка Europe/Tallinn')
@@ -298,6 +325,7 @@ def main():
         save_json(ROOT / f'reports/youtube/{kind}/{label}.json', period)
         atomic(ROOT / f'reports/youtube/{kind}/{label}.md', '# M1lash — цифры периода\n\n' + summary(period, videos))
     print(f'Analytics snapshot saved: {today}; inventory={len(videos)}; API end={end}')
+    collect_extra(today, end, now)
 
 
 if __name__ == '__main__':

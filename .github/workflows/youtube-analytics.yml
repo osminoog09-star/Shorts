@@ -35,6 +35,9 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_EN }}
+          YOUTUBE_REFRESH_TOKEN_LAB_RU: ${{ secrets.YOUTUBE_REFRESH_TOKEN_LAB_RU }}
+          YOUTUBE_REFRESH_TOKEN_LAB_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_LAB_EN }}
         run: python scripts/youtube_analytics.py
       - name: Monetization progress (YPP) + forecast
         continue-on-error: true
