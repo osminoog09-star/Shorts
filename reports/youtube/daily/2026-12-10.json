@@ -1,6 +1,6 @@
 {
   "start": "2026-11-17",
-  "end": "2026-12-08",
+  "end": "2026-12-09",
   "videos": {
     "i2qeBhqMIag": {
       "video": "i2qeBhqMIag",
@@ -17,16 +17,16 @@
     },
     "zWyeANZenW4": {
       "video": "zWyeANZenW4",
-      "views": 1894,
-      "engagedViews": 869,
-      "averageViewPercentage": 84.39,
+      "views": 1890,
+      "engagedViews": 867,
+      "averageViewPercentage": 84.44,
       "averageViewDuration": 15,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 7,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 243
+      "estimatedMinutesWatched": 242
     },
     "4dxHfcyz5_U": {
       "video": "4dxHfcyz5_U",
@@ -392,6 +392,18 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "OIa3Mj_1jRE": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "tJ3kp_GwDbs": {
       "views": null,
       "engagedViews": null,
@@ -429,18 +441,6 @@
       "estimatedMinutesWatched": null
     },
     "06Mv8PL11XE": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "OIa3Mj_1jRE": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -493,8 +493,22 @@
   "schema_version": 1,
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
   "snapshot_date": "2026-12-10",
-  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
+  "fetched_at": "2026-12-10T17:03:23.325626+00:00",
   "inventory": [
+    {
+      "video_id": "OIa3Mj_1jRE",
+      "title": "Биг-Бен чинят монеткой 🪙 #shorts",
+      "published_at": "2026-12-10T12:00:15Z",
+      "duration": "PT33S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "755",
+        "likeCount": "41",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    },
     {
       "video_id": "tJ3kp_GwDbs",
       "title": "«Есть минутка?» в пятницу в 18:00 💀 #shorts",
@@ -552,27 +566,13 @@
       }
     },
     {
-      "video_id": "OIa3Mj_1jRE",
-      "title": "Биг-Бен чинят монеткой 🪙 #shorts",
-      "published_at": "2026-12-09T11:57:18Z",
-      "duration": "PT33S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "1",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
       "video_id": "_Jbl72Z8hec",
       "title": "Зачем на джинсах крошечный карман? Кощей знает 💀 #shorts",
       "published_at": "2026-12-09T10:00:12Z",
       "duration": "PT23S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "8",
+        "viewCount": "9",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -586,7 +586,7 @@
       "duration": "PT26S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1120",
+        "viewCount": "1123",
         "likeCount": "11",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -600,7 +600,7 @@
       "duration": "PT44S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1190",
+        "viewCount": "1191",
         "likeCount": "15",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -614,7 +614,7 @@
       "duration": "PT32S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1256",
+        "viewCount": "1276",
         "likeCount": "7",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -684,7 +684,7 @@
       "duration": "PT27S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1225",
+        "viewCount": "1226",
         "likeCount": "20",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -698,8 +698,8 @@
       "duration": "PT25S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "2420",
-        "likeCount": "14",
+        "viewCount": "2421",
+        "likeCount": "13",
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -1029,10 +1029,10 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "17135",
-    "subscriberCount": "55",
+    "viewCount": "17176",
+    "subscriberCount": "56",
     "hiddenSubscriberCount": false,
-    "videoCount": "33"
+    "videoCount": "34"
   },
   "recent_daily_views": [
     {
@@ -1123,13 +1123,13 @@
   "last_observed_view_day": "2026-12-07",
   "traffic": {
     "start": "2026-11-17",
-    "end": "2026-12-08",
+    "end": "2026-12-09",
     "videos": {
+      "OIa3Mj_1jRE": [],
       "tJ3kp_GwDbs": [],
       "t8ig-WlV6B8": [],
       "CsNcIgwwsXs": [],
       "06Mv8PL11XE": [],
-      "OIa3Mj_1jRE": [],
       "_Jbl72Z8hec": [],
       "O0b2N1XgsIM": [],
       "QF2InYD6sig": [
@@ -1156,8 +1156,12 @@
           "views": 0
         },
         {
+          "insightTrafficSourceType": "NOTIFICATION",
+          "views": 3
+        },
+        {
           "insightTrafficSourceType": "SHORTS",
-          "views": 1160
+          "views": 1154
         },
         {
           "insightTrafficSourceType": "YT_CHANNEL",
@@ -1165,7 +1169,7 @@
         },
         {
           "insightTrafficSourceType": "YT_SEARCH",
-          "views": 24
+          "views": 26
         }
       ],
       "zWyeANZenW4": [
@@ -1728,11 +1732,11 @@
       ]
     },
     "unsupported_metrics": {
+      "OIa3Mj_1jRE": [],
       "tJ3kp_GwDbs": [],
       "t8ig-WlV6B8": [],
       "CsNcIgwwsXs": [],
       "06Mv8PL11XE": [],
-      "OIa3Mj_1jRE": [],
       "_Jbl72Z8hec": [],
       "O0b2N1XgsIM": [],
       "QF2InYD6sig": [],
@@ -1770,8 +1774,9 @@
   },
   "deep": {
     "start": "2026-11-17",
-    "end": "2026-12-08",
+    "end": "2026-12-09",
     "retention": {
+      "OIa3Mj_1jRE": [],
       "_Jbl72Z8hec": [],
       "O0b2N1XgsIM": [],
       "QF2InYD6sig": [
@@ -14768,6 +14773,7 @@
       ]
     },
     "subscribed_status": {
+      "OIa3Mj_1jRE": [],
       "_Jbl72Z8hec": [],
       "O0b2N1XgsIM": [],
       "QF2InYD6sig": [
@@ -14785,7 +14791,7 @@
       "hMfZGcJgr7o": [
         {
           "subscribedStatus": "UNSUBSCRIBED",
-          "views": 1185,
+          "views": 1184,
           "averageViewPercentage": 46.47
         }
       ],
@@ -15268,7 +15274,7 @@
       },
       {
         "deviceType": "TABLET",
-        "views": 1128
+        "views": 1127
       },
       {
         "deviceType": "TV",

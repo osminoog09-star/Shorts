@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-08",
+  "end": "2026-12-09",
   "videos": {
     "cpn1Oex8SyU": {
       "video": "cpn1Oex8SyU",
@@ -28,7 +28,7 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
-    "i3QNv_OkxFI": {
+    "ax9FLJf43I4": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -40,7 +40,7 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "ax9FLJf43I4": {
+    "i3QNv_OkxFI": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -57,8 +57,22 @@
   "channel": "lab_ru",
   "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
   "snapshot_date": "2026-12-10",
-  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
+  "fetched_at": "2026-12-10T17:03:23.325626+00:00",
   "inventory": [
+    {
+      "video_id": "ax9FLJf43I4",
+      "title": "Кнопка «закрыть двери» в лифте не работает? 💀 #shorts",
+      "published_at": "2026-12-10T12:00:24Z",
+      "duration": "PT22S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "855",
+        "likeCount": "14",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    },
     {
       "video_id": "i3QNv_OkxFI",
       "title": "Накрутил 10 000 шагов лёжа. Часы сдали 💀 #shorts",
@@ -71,20 +85,6 @@
         "dislikeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
-      }
-    },
-    {
-      "video_id": "ax9FLJf43I4",
-      "title": "Кнопка «закрыть двери» в лифте не работает? 💀 #shorts",
-      "published_at": "2026-12-05T22:25:46Z",
-      "duration": "PT22S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
       }
     },
     {
@@ -117,15 +117,16 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "1235",
+    "viewCount": "1234",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "1"
+    "videoCount": "2"
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-08",
+    "end": "2026-12-09",
     "retention": {
+      "ax9FLJf43I4": [],
       "i3QNv_OkxFI": []
     },
     "sharing": [],

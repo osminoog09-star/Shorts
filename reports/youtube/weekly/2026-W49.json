@@ -17,16 +17,16 @@
     },
     "zWyeANZenW4": {
       "video": "zWyeANZenW4",
-      "views": 1893,
-      "engagedViews": 868,
-      "averageViewPercentage": 84.45,
+      "views": 1889,
+      "engagedViews": 866,
+      "averageViewPercentage": 84.5,
       "averageViewDuration": 15,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 7,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 243
+      "estimatedMinutesWatched": 242
     },
     "4dxHfcyz5_U": {
       "video": "4dxHfcyz5_U",
@@ -213,6 +213,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-06",
-  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
+  "fetched_at": "2026-12-10T17:03:23.325626+00:00",
   "provisional": true
 }

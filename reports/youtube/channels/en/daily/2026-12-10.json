@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-08",
+  "end": "2026-12-09",
   "videos": {
     "25qHUYfqBm4": {
       "video": "25qHUYfqBm4",
@@ -54,6 +54,18 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "1QkREYICI2U": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "h_PsVpH_2lc": {
       "views": null,
       "engagedViews": null,
@@ -91,18 +103,6 @@
       "estimatedMinutesWatched": null
     },
     "cFHa8ibwxL0": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "1QkREYICI2U": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -191,8 +191,22 @@
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
   "snapshot_date": "2026-12-10",
-  "fetched_at": "2026-12-09T22:34:45.805190+00:00",
+  "fetched_at": "2026-12-10T17:03:23.325626+00:00",
   "inventory": [
+    {
+      "video_id": "1QkREYICI2U",
+      "title": "A penny fixes Big Ben 🪙 #shorts",
+      "published_at": "2026-12-10T12:00:29Z",
+      "duration": "PT35S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "h_PsVpH_2lc",
       "title": "“Got a minute?” at 6 PM on Friday 💀 #shorts",
@@ -240,20 +254,6 @@
       "title": "Paid every minute. It was great at first 💀 #shorts",
       "published_at": "2026-12-09T12:18:27Z",
       "duration": "PT26S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "video_id": "1QkREYICI2U",
-      "title": "A penny fixes Big Ben 🪙 #shorts",
-      "published_at": "2026-12-09T12:00:18Z",
-      "duration": "PT35S",
       "privacy": "private",
       "statistics": {
         "viewCount": "0",
@@ -408,12 +408,13 @@
     "viewCount": "6",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "10"
+    "videoCount": "11"
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-08",
+    "end": "2026-12-09",
     "retention": {
+      "1QkREYICI2U": [],
       "kGnEG6Qw32Y": [],
       "6Lv5auiiAsY": [],
       "FFOyUhwlqTM": [],
