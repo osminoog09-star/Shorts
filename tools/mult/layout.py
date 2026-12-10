@@ -1,5 +1,5 @@
 """Lay a 2d-video cartoon out from its voice takes.
-story/plan.json: {"voice_dir": "C:/M1lash/Работа/2d/<slug>/voice", "language": "ru", "lead": 0.05,
+story/plan.json: {"voice_dir": "C:/M1lash/Работа/2d/<slug>/voice" | "voice_dirs": [dir_hero1, dir_hero2], "language": "ru", "lead": 0.05,
                   "shots": [{"id": "s01", "line": "l1", "tail": 0.3, "min": 2.0, "in": {...}, "sfx": [...], "amb": {...}},
                             {"id": "s02", "dur": 2.3, ...}, ...]}
 A line shot lasts lead + speech + tail (at least "min"); a silent shot lasts "dur".
@@ -10,8 +10,13 @@ from pathlib import Path
 import numpy as np
 
 P = Path(sys.argv[1]); plan = json.loads((P / "story/plan.json").read_text(encoding="utf-8"))
-V = Path(plan["voice_dir"]); SR = 24000; lang = plan.get("language", "ru"); lead = plan.get("lead", 0.05)
-man = {u["id"]: u for u in json.loads((V / "manifest.json").read_text(encoding="utf-8"))["utterances"]}
+SR = 24000; lang = plan.get("language", "ru"); lead = plan.get("lead", 0.05)
+# one voice ("voice_dir") or several heroes, each with its own voice ("voice_dirs": [dir, ...]; line ids must be unique)
+man = {}
+for vd in plan.get("voice_dirs") or [plan["voice_dir"]]:
+    mf = json.loads((Path(vd) / "manifest.json").read_text(encoding="utf-8"))
+    for u in mf["utterances"]:
+        man[u["id"]] = {**u, "_dir": Path(vd), "speaker": u.get("speaker") or mf.get("speaker")}
 from faster_whisper import WhisperModel
 m = WhisperModel("C:/M1lash/models/faster-whisper-small", device="cpu", compute_type="int8")
 norm = lambda x: re.sub(r"[^0-9a-zа-яё]", "", x.lower())
@@ -22,7 +27,7 @@ for sh in plan["shots"]:
     s["line"] = sh.get("line"); s["start"] = round(t, 3)
     if sh.get("line"):
         k = sh["line"]; u = man[k]
-        a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(V / u["source_file"]), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
+        a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(u["_dir"] / u["source_file"]), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                                          capture_output=True, check=True).stdout, dtype=np.int16).astype(np.float32)
         idx = np.where(np.abs(a) > 300)[0]; a = a[max(0, idx[0] - int(0.03 * SR)):idx[-1] + int(0.06 * SR)]
         t0 = t + (sh.get("lead", lead)); clips.append((t0, a))
@@ -35,8 +40,8 @@ for sh in plan["shots"]:
         text = u["text"]; sw = text.split(); sl = [max(1, len(norm(x))) for x in sw]; T = sum(sl); c = 0; lw = []
         for x, l in zip(sw, sl):
             a0 = float(np.interp(c / T, cx, ct)); b0 = float(np.interp((c + l) / T, cx, ct)); c += l
-            lw.append({"word": x, "start": round(t0 + a0, 3), "end": round(t0 + b0, 3)})
-        words += lw; sents.append({"id": k, "text": text, "start": lw[0]["start"], "end": lw[-1]["end"]})
+            lw.append({"word": x, "start": round(t0 + a0, 3), "end": round(t0 + b0, 3), "speaker": u["speaker"]})
+        words += lw; sents.append({"id": k, "speaker": u["speaker"], "text": text, "start": lw[0]["start"], "end": lw[-1]["end"]})
         d = max(sh.get("min", 0), (t0 - t) + len(a) / SR + sh.get("tail", 0.3))
         print(f"{sh['id']} {k}: {t:.2f}-{t + d:.2f} speech {len(a) / SR:.2f}s  «{text}»  asr={' '.join(x.word for x in ww)}")
     else:

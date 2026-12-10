@@ -1,0 +1,94 @@
+{
+ "slug": "operator",
+ "title": "Representative!",
+ "retime": true,
+ "strings": {
+  "'КОГДА ЗВОНИШЬ'": "'WHEN YOU CALL'",
+  "'В БАНК'": "'YOUR BANK'",
+  "'Сколько ты ждал'": "'How long did you wait'",
+  "'оператора?'": "'for a human?'",
+  "'Помощник банка'": "'Bank Assistant'",
+  "'Банк'": "'Bank'",
+  "'звонит…'": "'calling…'",
+  "'Вызов'": "'Call'",
+  "'завершён'": "'ended'",
+  "'Без оператора и кредита.'": "'No hold music. No loans.'",
+  "'Подписка на M1lash'": "'Subscribing to M1lash'"
+ },
+ "lines": {
+  "d1": {
+   "text": "Representative!",
+   "aliases": [
+    "Representative.",
+    "Representative"
+   ],
+   "rate": 1.0
+  },
+  "g1": {
+   "text": "Sorry, I didn't get that. Would you like a loan?",
+   "aliases": [
+    "Sorry, I didn't get that, would you like a loan?"
+   ],
+   "rate": 1.04,
+   "voice_id": "m1lash-voice-g-v1"
+  },
+  "d2": {
+   "text": "No! My card is blocked! Representative!",
+   "aliases": [
+    "No, my card is blocked. Representative!",
+    "No! My card is blocked. Representative!"
+   ],
+   "rate": 1.04
+  },
+  "g2": {
+   "text": "Great news! A brand new card is ready for you!",
+   "aliases": [
+    "Great news, a brand new card is ready for you!"
+   ],
+   "rate": 1.06,
+   "voice_id": "m1lash-voice-g-v1"
+  },
+  "d3": {
+   "text": "Rep. Re. Sen. Ta. Tive.",
+   "aliases": [
+    "Representative.",
+    "Rep re sen ta tive.",
+    "Rep, re, sen, ta, tive."
+   ],
+   "rate": 0.85
+  },
+  "g3": {
+   "text": "Connecting you now. Your call is very important to us.",
+   "aliases": [
+    "Connecting you now, your call is very important to us."
+   ],
+   "rate": 1.04,
+   "voice_id": "m1lash-voice-g-v1"
+  },
+  "g4": {
+   "text": "Please rate this call from one to five.",
+   "aliases": [
+    "Please rate this call from 1 to 5.",
+    "Please rate this call from one to 5."
+   ],
+   "rate": 1.02,
+   "voice_id": "m1lash-voice-g-v1"
+  },
+  "d4": {
+   "text": "Zero.",
+   "aliases": [
+    "Zero",
+    "0."
+   ],
+   "rate": 0.95
+  },
+  "g5": {
+   "text": "Sorry, I didn't get that.",
+   "aliases": [
+    "Sorry, I didn't get that"
+   ],
+   "rate": 1.0,
+   "voice_id": "m1lash-voice-g-v1"
+  }
+ }
+}

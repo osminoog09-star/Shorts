@@ -1,3 +1,10 @@
+## 10.12 вечер — Claude: 3 новых ролика (чекпоинт, лимит)
+- Готово (C:/M1lash/Готово/2026-12-09_2d): **tipscreen.mp4** (EN-оригинал M1lash93eng, 24,2 с, −14,5 LUFS, 0 FAIL; голоса E + новый F), **kansai.mp4** («Аэропорт тонет», Парадоксы №3, 32,9 с, −12,9 LUFS, 0 FAIL).
+- В работе: «Оператор!» (2d-video/projects/operator, сцены написаны; голос бота G — tools/voice_casting/voice_g, озвучка и фоны в фоне по scratchpad chain_g.sh → C:/M1lash/Работа/2d/operator/*.log). Затем: layout.py → sheet → build.py → `mirror.py operator init/voice/assemble/build`.
+- EN-зеркало kansai: после цепочки GPU автоматически `mirror.py kansai voice/assemble/build` (логи Работа/2d/kansai/en_*.log).
+- Инструменты: layout.py принимает `voice_dirs` (два героя, speaker в words.json); mirror.py — `voice_id` на реплику; studio_voice_tts.py знает голоса E/F/G.
+- Заливка (не сделана): tipscreen → M1lash93eng вт 15.12 22:00 (паспорт shorts/mult/tipscreen/PUBLISH.md); kansai RU+EN → вт 15.12 13:00; operator RU+EN → ср 16.12 12:00. Затем квитанции, videos.csv, уроки.
+
 ## 10.12 10:20 · Claude · утренний цикл
 - Studio: претензий нет, комментариев без ответа нет. «Биг-Бен» RU/EN выходит сегодня 14:00 (Отложенная). Запас RU до пн 14.12 (11 Зарплата, 12 Османская империя 10:00, 13 «уже выходит», 14 «Есть минутка?») = 4 дня, норма — новый ролик не делал.
 - «Кощей» _Jbl72Z8hec: 8 просм. за ~22 ч (норма канала 602), из ленты Shorts 1, «продолжили» 80 % — лента не дала показов. Вывод в learnings: дальше DEN в главной роли, без вставок Google Flow. Не перезаливать.

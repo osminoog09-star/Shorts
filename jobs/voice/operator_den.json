@@ -1,0 +1,6 @@
+{"job_id":"operator_den","speaker":"voice_e","voice_id":"m1lash-voice-e-v1","language":"ru","utterances":[
+ {"id":"d1","text":"Оператор!","rate":1.0,"asr_text_aliases":["Оператор.","Оператор"]},
+ {"id":"d2","text":"Нет! Карту заблокировали! Оператор!","rate":1.04,"asr_text_aliases":["Нет, карту заблокировали. Оператор!","Нет. Карту заблокировали. Оператор."]},
+ {"id":"d3","text":"О-пе-ра-тор.","rate":0.85,"asr_text_aliases":["Оператор.","О пе ра тор.","Опе-ра-тор."]},
+ {"id":"d4","text":"Ноль.","rate":0.95,"asr_text_aliases":["Ноль","0."]}
+]}

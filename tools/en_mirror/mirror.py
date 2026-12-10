@@ -52,29 +52,36 @@ def init(s):
 def voice(s):
     if not s.get("lines"):
         return print("no speech")
-    utt = [{"id": k, "text": v["text"], "rate": v.get("rate", 1.04), "asr_text_aliases": v.get("aliases", [])} for k, v in s["lines"].items()]
+    VOICES = {"m1lash-voice-e-v1": "voice_e", "m1lash-voice-f-v1": "voice_f", "m1lash-voice-g-v1": "voice_g"}
     out = WORK / (s["slug"] + "_en") / "voice"
     shutil.rmtree(out, ignore_errors=True)
-    parts = [utt[i:i + 8] for i in range(0, len(utt), 8)]  # denis_voice_tts.py: at most 8 lines per job
+    denis = s.get("voice") == "denis"  # AGENTS §3 (05.12): new videos use studio voice E; "denis" only for old films voiced by Denis
+    # two heroes (Denis 09.12): a line may name its own "voice_id"; each voice gets its own job and sub-folder
+    groups = {}
+    for k, v in s["lines"].items():
+        vid = "denis-qwen3tts-reference-v1" if denis else v.get("voice_id", "m1lash-voice-e-v1")
+        groups.setdefault(vid, []).append({"id": k, "text": v["text"], "rate": v.get("rate", 1.04), "asr_text_aliases": v.get("aliases", [])})
     merged = []
-    for n, chunk in enumerate(parts):
-        suf = "" if len(parts) == 1 else f"_p{n + 1}"
-        denis = s.get("voice") == "denis"  # AGENTS §3 (05.12): new videos use studio voice E; "denis" only for old films voiced by Denis
-        job = {"job_id": s["slug"] + "_en" + suf, "language": "en", "utterances": chunk,
-               **({"speaker": "denis", "voice_id": "denis-qwen3tts-reference-v1"} if denis else {"speaker": "voice_e", "voice_id": "m1lash-voice-e-v1"})}
-        jp = REPO / "jobs/voice" / f"{s['slug']}_en{suf}.json"
-        jp.write_text(json.dumps(job, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        po = out if len(parts) == 1 else out / f"p{n + 1}"
-        if denis:
-            sh([sys.executable, "scripts/pc/local_jobs.py", "voice", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
-        else:
-            sh([sys.executable, "-I", "scripts/studio_voice_tts.py", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
-        for u in json.loads((po / "manifest.json").read_text(encoding="utf-8"))["utterances"]:
-            if len(parts) > 1:
-                u["source_file"] = f"p{n + 1}/" + u["source_file"]
-            merged.append(u)
-    if len(parts) > 1:
-        (out / "manifest.json").write_text(json.dumps({"utterances": merged}, ensure_ascii=False, indent=1), encoding="utf-8")
+    for vid, utt in groups.items():
+        spk = "denis" if denis else VOICES[vid]
+        parts = [utt[i:i + 8] for i in range(0, len(utt), 8)]  # at most 8 lines per job
+        for n, chunk in enumerate(parts):
+            tag = ("" if len(groups) == 1 else f"_{spk}") + ("" if len(parts) == 1 else f"_p{n + 1}")
+            job = {"job_id": s["slug"] + "_en" + tag, "language": "en", "utterances": chunk, "speaker": spk, "voice_id": vid}
+            jp = REPO / "jobs/voice" / f"{s['slug']}_en{tag}.json"
+            jp.write_text(json.dumps(job, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            sub = tag.lstrip("_").replace("_", "/")
+            po = out / sub if sub else out
+            if denis:
+                sh([sys.executable, "scripts/pc/local_jobs.py", "voice", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
+            else:
+                sh([sys.executable, "-I", "scripts/studio_voice_tts.py", "--job", jp.relative_to(REPO), "--out", po], cwd=REPO)
+            for u in json.loads((po / "manifest.json").read_text(encoding="utf-8"))["utterances"]:
+                if sub:
+                    u["source_file"] = sub + "/" + u["source_file"]
+                u.setdefault("speaker", spk)
+                merged.append(u)
+    (out / "manifest.json").write_text(json.dumps({"utterances": merged}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def assemble(s):
@@ -114,8 +121,8 @@ def assemble(s):
         text = s["lines"][k]["text"]; sw = text.split(); sl = [max(1, len(norm(x))) for x in sw]; T = sum(sl); c = 0; lw = []
         for x, l in zip(sw, sl):
             a0 = float(np.interp(c / T, cx, ct)); b0 = float(np.interp((c + l) / T, cx, ct)); c += l
-            lw.append({"word": x, "start": round(t0 + a0, 3), "end": round(t0 + b0, 3)})
-        words += lw; sents.append({"id": k, "text": text, "start": lw[0]["start"], "end": lw[-1]["end"]})
+            lw.append({"word": x, "start": round(t0 + a0, 3), "end": round(t0 + b0, 3), "speaker": man[k].get("speaker", "voice_e")})
+        words += lw; sents.append({"id": k, "speaker": man[k].get("speaker", "voice_e"), "text": text, "start": lw[0]["start"], "end": lw[-1]["end"]})
     if retime:
         # piecewise-linear map RU time -> EN time, anchored on every line start/end; tail after the last line kept
         xs = [0.0]; ys = [0.0]

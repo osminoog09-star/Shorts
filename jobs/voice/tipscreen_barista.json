@@ -1,0 +1,5 @@
+{"job_id":"tipscreen_barista","speaker":"voice_f","voice_id":"m1lash-voice-f-v1","language":"en","utterances":[
+ {"id":"b1","text":"I'm just gonna flip this around.","rate":1.02,"asr_text_aliases":["I'm just going to flip this around.","I'm gonna flip this around."]},
+ {"id":"b2","text":"Are you sure?","rate":0.95,"asr_text_aliases":["Are you sure."]},
+ {"id":"b3","text":"Okay... that's fair.","rate":1.0,"asr_text_aliases":["Okay, that's fair.","OK, that's fair."]}
+]}

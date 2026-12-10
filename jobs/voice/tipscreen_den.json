@@ -1,0 +1,46 @@
+{
+ "job_id": "tipscreen_den",
+ "speaker": "voice_e",
+ "voice_id": "m1lash-voice-e-v1",
+ "language": "en",
+ "utterances": [
+  {
+   "id": "d1",
+   "text": "Two-dollar black coffee. You poured it.",
+   "rate": 1.02,
+   "asr_text_aliases": [
+    "2 dollar black coffee. You poured it.",
+    "$2 black coffee. You poured it.",
+    "Two dollar black coffee, you poured it."
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "I scanned it. I bagged it. Twenty percent?!",
+   "rate": 1.04,
+   "asr_text_aliases": [
+    "I scanned it, I bagged it, 20%?",
+    "I scanned it. I bagged it. 20 percent?",
+    "I scanned it. I bagged it. Twenty percent?"
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "Kevin. You're a fridge.",
+   "rate": 1.0,
+   "asr_text_aliases": [
+    "Kevin, you're a fridge.",
+    "Kevin, you are a fridge."
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "I'm just gonna flip this around.",
+   "rate": 1.0,
+   "asr_text_aliases": [
+    "I'm just going to flip this around.",
+    "I'm gonna flip this around."
+   ]
+  }
+ ]
+}

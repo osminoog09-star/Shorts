@@ -1,0 +1,99 @@
+{
+ "slug": "kansai",
+ "title": "This airport is sinking",
+ "retime": true,
+ "strings": {
+  "'АЭРОПОРТ ТОНЕТ'": "'THIS AIRPORT SINKS'",
+  "'И ТАК ЗАДУМАНО'": "'ON PURPOSE'",
+  "'Полетели бы'": "'Would you fly'",
+  "'через такой аэропорт?'": "'through this airport?'",
+  "'Кансай, Япония'": "'Kansai, Japan'",
+  "'остров насыпали в заливе'": "'an island built in a bay'",
+  "'ОСТРОВ'": "'ISLAND'",
+  "'ГЛИНА'": "'CLAY'",
+  "'ПЕРВЫЙ ГОД'": "'FIRST YEAR'",
+  "'−0,5 м'": "'−0.5 m'",
+  "'−4 м'": "'−4 m'",
+  "'≈ два меня'": "'≈ two of me'",
+  "'ДОМКРАТ'": "'A JACK'",
+  "'под каждой колонной'": "'under every column'",
+  "'+ стальная пластина'": "'+ a steel plate'"
+ },
+ "lines": {
+  "l1": {
+   "text": "This airport is sinking. On purpose.",
+   "aliases": [
+    "This airport is sinking, on purpose."
+   ],
+   "rate": 1.04
+  },
+  "l2": {
+   "text": "Japan built Kansai Airport on a man-made island in the middle of a bay.",
+   "aliases": [
+    "Japan built Kansai airport on a man-made island in the middle of a bay.",
+    "Japan built Kansai Airport on a manmade island in the middle of a bay."
+   ],
+   "rate": 1.06
+  },
+  "l3": {
+   "text": "Under the island is soft sea clay. Under that weight, it squeezes.",
+   "aliases": [
+    "Under the island is soft sea clay. Under that weight it squeezes."
+   ],
+   "rate": 1.06
+  },
+  "l4": {
+   "text": "In the first year, the island dropped half a meter.",
+   "aliases": [
+    "In the first year the island dropped half a meter.",
+    "In the first year, the island dropped half a metre."
+   ],
+   "rate": 1.04
+  },
+  "l5": {
+   "text": "Since opening, it's gone down almost four meters.",
+   "aliases": [
+    "Since opening, it's gone down almost 4 meters.",
+    "Since opening it's gone down almost four meters.",
+    "Since opening, it's gone down almost four metres."
+   ],
+   "rate": 1.04
+  },
+  "l6": {
+   "text": "But the terminal doesn't crack. Why?",
+   "aliases": [
+    "But the terminal doesn't crack, why?"
+   ],
+   "rate": 1.02
+  },
+  "l7": {
+   "text": "It stands on columns with jacks.",
+   "aliases": [
+    "It stands on columns with jacks"
+   ],
+   "rate": 1.04
+  },
+  "l8": {
+   "text": "If a column sinks, they lift it and slide in a steel plate.",
+   "aliases": [
+    "If a column sinks, they lift it and slide in a steel plate"
+   ],
+   "rate": 1.06
+  },
+  "l9": {
+   "text": "Like a wobbly wardrobe on a crooked floor.",
+   "aliases": [
+    "Like a wobbly wardrobe on a crooked floor"
+   ],
+   "rate": 1.02
+  },
+  "l10": {
+   "text": "It sinks every year. And every year, they shim it up.",
+   "aliases": [
+    "It sinks every year, and every year they shim it up.",
+    "It sinks every year. And every year they shim it up."
+   ],
+   "rate": 1.04
+  }
+ }
+}

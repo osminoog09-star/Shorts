@@ -14,8 +14,10 @@ for _st in (sys.stdout, sys.stderr):  # консоль Windows cp1251 ронял
 from difflib import SequenceMatcher
 from pathlib import Path
 
-VOICE_ID = "m1lash-voice-e-v1"
-REF = Path("C:/M1lash/private/voice_ref_e")
+# голоса студии: voice_id -> (speaker, образец). F — второй герой (решение Дениса 09.12), синтетический, design_f.py
+VOICES = {"m1lash-voice-e-v1": ("voice_e", Path("C:/M1lash/private/voice_ref_e")),
+          "m1lash-voice-f-v1": ("voice_f", Path("C:/M1lash/private/voice_ref_f")),
+          "m1lash-voice-g-v1": ("voice_g", Path("C:/M1lash/private/voice_ref_g"))}
 M = Path("C:/M1lash/models")
 LANGS = {"ru": "Russian", "en": "English"}
 RULES = Path(__file__).resolve().parents[1] / "tools" / "voice" / "pronunciation_rules.json"
@@ -44,8 +46,10 @@ def main():
     ap.add_argument("--takes", type=int, default=6)
     a = ap.parse_args()
     job = json.loads(Path(a.job).read_text(encoding="utf-8"))
-    if job.get("voice_id") != VOICE_ID or job.get("speaker") != "voice_e":
-        raise SystemExit("NO-GO: job must have voice_id " + VOICE_ID + ", speaker voice_e")
+    VOICE_ID = job.get("voice_id")
+    if VOICE_ID not in VOICES or job.get("speaker") != VOICES[VOICE_ID][0]:
+        raise SystemExit("NO-GO: job voice_id/speaker must be one of " + str({k: v[0] for k, v in VOICES.items()}))
+    SPK, REF = VOICES[VOICE_ID]
     params = json.loads((REF / "params.json").read_text(encoding="utf-8"))
     if params.get("voice_id") != VOICE_ID:
         raise SystemExit("NO-GO: wrong reference in " + str(REF))
@@ -101,12 +105,12 @@ def main():
             f.unlink()
         if s < 0.80:
             bad.append(u["id"])
-        rows.append({"id": u["id"], "text": text, "rate": u.get("rate", 1.0), "speaker": "voice_e", "voice_id": VOICE_ID,
+        rows.append({"id": u["id"], "text": text, "rate": u.get("rate", 1.0), "speaker": SPK, "voice_id": VOICE_ID,
                      "engine": "qwen3-tts-local", "source_file": f"audio/{u['id']}.wav", "asr_text": got,
                      "asr_similarity": round(s, 4), "asr_pass": s >= 0.80, "duration_raw": round(dur, 2),
                      "sha256": hashlib.sha256(wav.read_bytes()).hexdigest()})
-    (out / "manifest.json").write_text(json.dumps({"job_id": job["job_id"], "speaker": "voice_e", "voice_id": VOICE_ID,
-        "engine": "qwen3-tts-local", "model": "Qwen3-TTS-12Hz-1.7B-Base", "reference": "C:/M1lash/private/voice_ref_e (synthetic)",
+    (out / "manifest.json").write_text(json.dumps({"job_id": job["job_id"], "speaker": SPK, "voice_id": VOICE_ID,
+        "engine": "qwen3-tts-local", "model": "Qwen3-TTS-12Hz-1.7B-Base", "reference": str(REF) + " (synthetic)",
         "language": lang, "utterances": rows}, ensure_ascii=False, indent=2), encoding="utf-8")
     print("TTS_ASR_PASS" if not bad else "TTS_ASR_FAIL " + ",".join(bad), job["job_id"], flush=True)
     return 1 if bad else 0
