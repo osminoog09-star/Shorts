@@ -1,3 +1,6 @@
+## 11.12 01:30 · Claude · вечерний цикл 10.12 (поздний запуск, Chrome не подключён)
+- «Биг-Бен» RU/EN открыты; «Зарплата» RU/EN по API стоит на 11.12 14:00. Аудит расписания теперь читает и `youtube_id` из квитанций Studio-заливок. Закрепы и ответы не сделаны (нет браузера), перенесены в `tasks/NOW.md` → утренний цикл.
+
 ## 10.12 вечер — Claude: 3 новых ролика (чекпоинт, лимит)
 - Готово (C:/M1lash/Готово/2026-12-09_2d): **tipscreen.mp4** (EN-оригинал M1lash93eng, 24,2 с, −14,5 LUFS, 0 FAIL; голоса E + новый F), **kansai.mp4** («Аэропорт тонет», Парадоксы №3, 32,9 с, −12,9 LUFS, 0 FAIL).
 - В работе: «Оператор!» (2d-video/projects/operator, сцены написаны; голос бота G — tools/voice_casting/voice_g, озвучка и фоны в фоне по scratchpad chain_g.sh → C:/M1lash/Работа/2d/operator/*.log). Затем: layout.py → sheet → build.py → `mirror.py operator init/voice/assemble/build`.
