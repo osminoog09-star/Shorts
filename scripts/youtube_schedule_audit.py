@@ -25,7 +25,8 @@ def main():
         r = json.loads(p.read_text(encoding="utf-8"))
         if isinstance(r, list):  # лабы: RU+EN в одном файле, берём последний объект
             r = next((x for x in reversed(r) if isinstance(x, dict)), {})
-        vid = r.get("video_id")
+        vid = r.get("video_id") or r.get("youtube_id")
+        if r.get("channel", "").startswith("M1lash93eng") or r.get("mirror_of"): vid = None  # EN-канал — другой токен
         if vid: receipts[p.stem] = (r, vid)
     ids = [v for _, v in receipts.values()]
     live = {}
