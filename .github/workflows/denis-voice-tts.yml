@@ -14,7 +14,7 @@ on:
     paths: ['jobs/voice/*.json']
 
 permissions:
-  contents: read
+  contents: write   # only the mux step pushes silent QA images to branch qa/<job>
 concurrency:
   group: denis-voice-${{ github.event_name == 'push' && 'auto' || inputs.job_path }}
   cancel-in-progress: false
@@ -167,6 +167,34 @@ jobs:
           print('PRIVATE VOICE RESULT:',j['folder_url'])
           print('Uploaded files:',len(j['files']),'(no voice reference, no embedding)')
           PY
+      - name: Mux voice into a finished body (jobs/mux/<job>.json) → QA → private Drive
+        if: success() && hashFiles(format('jobs/mux/{0}.json', env.VOICE_JOB_ID)) != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          set -euo pipefail
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          O="$RUNNER_TEMP/mux"; Q="$RUNNER_TEMP/mux_qa"; mkdir -p "$Q"
+          python scripts/voice_mux.py "jobs/mux/$VOICE_JOB_ID.json" "$VOICE_RESULT_DIR" "$VOICE_RESULT_DIR/manifest.json" "$O"
+          F=$(ls "$O"/*.mp4)
+          ffmpeg -v error -xerror -i "$F" -f null - && echo "DECODE PASS" | tee "$Q/decode.txt"
+          python skills/ext/ffmpeg-skill/scripts/check.py "$F" --platform youtube-shorts --json > "$Q/check.json" || true
+          cat "$Q/check.json"
+          python skills/ext/ffmpeg-skill/scripts/look.py "$F" --tiles 4x3 --width 1600 --safe youtube-shorts -o "$Q/look_sheet.png" || true
+          ffmpeg -v error -y -i "$F" -vf "fps=2,scale=216:384,tile=11x4" -frames:v 1 "$Q/sheet_2fps.jpg"
+          ffmpeg -hide_banner -i "$F" -af ebur128=peak=true -f null - 2>&1 | tail -12 | tee "$Q/loudness.txt"
+          cp "$O/mux_report.json" "$Q/"; sha256sum "$F" | tee "$Q/sha.txt"
+          python scripts/drive_private_upload.py --folder "${VOICE_JOB_ID}_review_${{ github.run_number }}" "$F" "$Q/check.json" "$Q/mux_report.json"
+          python -c "import json;print(json.load(open('drive_review_receipt.json'))['folder_url'])" | tee "$Q/drive_folder.txt"
+          cd "$RUNNER_TEMP"; rm -rf qab && mkdir qab && cd qab
+          git init -q && git checkout -q -b "qa/$VOICE_JOB_ID" && cp "$Q"/* . && git add .
+          git -c user.name=qa-bot -c user.email=qa-bot@users.noreply.github.com commit -qm "QA mux $VOICE_JOB_ID run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "qa/$VOICE_JOB_ID"
       - name: Assemble three-shopping-tricks Short (no outro, owner-private review only)
         if: success() && (env.VOICE_JOB_ID == 'shopping_tricks_20261128' || env.VOICE_JOB_ID == 'shopping_tricks_20261128_v2' || env.VOICE_JOB_ID == 'shopping_tricks_20261128_v3')
         env:
