@@ -14,5 +14,7 @@
  "voice": "studio voice E",
  "uploaded_via": "YouTube Studio in owner's Chrome, morning cycle 11.12",
  "source": "2d-video/projects/kansai (фактчек Codex 11.12: переозвучены l1,l4,l7,l8,l10); check.py 0 FAIL; 33.6 s; 7.8 MB",
- "hypothesis": "IP-REPEAT"
+ "hypothesis": "IP-REPEAT",
+ "duplicate_of": "YuagSX8vNCc",
+ "note": "11.12: дубль (утренний цикл и аудит залили одно и то же). Оставлен YuagSX8vNCc (с правкой A3). Этот снять с расписания — ждёт «да» Дениса."
 }
