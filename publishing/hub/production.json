@@ -310,6 +310,72 @@
   "thumbnail": null,
   "playlist": null
  },
+ "974gLr22T7Y": {
+  "project": "kansai_en",
+  "duration_s": 35.3,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.53,
+  "sets": [],
+  "sfx_cues": 18,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 3.509
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "This airport is sinking. Why does it need jacks?"
+   },
+   {
+    "t": 3.53,
+    "text": "Japan built Kansai Airport on a man-made island in the middle of a bay."
+   },
+   {
+    "t": 7.57,
+    "text": "Under the island is soft sea clay. Under that weight, it squeezes."
+   },
+   {
+    "t": 12.4,
+    "text": "And it's still settling."
+   },
+   {
+    "t": 14.32,
+    "text": "Since opening, it's gone down almost four meters."
+   },
+   {
+    "t": 17.39,
+    "text": "But the terminal doesn't crack. Why?"
+   },
+   {
+    "t": 20.7,
+    "text": "Its columns can be lifted with jacks."
+   },
+   {
+    "t": 22.94,
+    "text": "A column sank more than its neighbors? Crews jack it up and slip a steel plate underneath."
+   },
+   {
+    "t": 28.46,
+    "text": "Like a wobbly wardrobe on a crooked floor."
+   },
+   {
+    "t": 31.2,
+    "text": "This wardrobe just has nine hundred legs."
+   }
+  ],
+  "receipt": "en_kansai_20261215.json",
+  "voice": "studio voice E, language en",
+  "source_note": "2d-video/projects/kansai_en, tools/en_mirror/specs/kansai.json; check PASS; 35.3 s; 8.3 MB",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "M1lash Cartoons"
+ },
  "kGnEG6Qw32Y": {
   "project": "kolobok_en",
   "duration_s": 22.7,
@@ -368,6 +434,52 @@
   "hook_rules": null,
   "thumbnail": null,
   "playlist": null
+ },
+ "h_PsVpH_2lc": {
+  "project": "minutka_en",
+  "duration_s": 23.8,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.38,
+  "sets": [],
+  "sfx_cues": 22,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.393
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Friday, six p.m. Freedom!"
+   },
+   {
+    "t": 5.14,
+    "text": "Uh... sure, I've got a minute."
+   },
+   {
+    "t": 9.86,
+    "text": "It's night already! That's not a minute!"
+   },
+   {
+    "t": 14.34,
+    "text": "Finally, going home!"
+   },
+   {
+    "t": 18.93,
+    "text": "No. No, no, no!"
+   }
+  ],
+  "receipt": "en_minutka_20261214.json",
+  "voice": "studio voice E en, ASR PASS",
+  "source_note": "2d-video/projects/minutka_en (23.8 s, -14.6 LUFS, 0 FAIL",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "M1lash Cartoons"
  },
  "6Lv5auiiAsY": {
   "project": "pravda_en",
@@ -512,6 +624,60 @@
   "thumbnail": null,
   "playlist": null
  },
+ "J-xTrEjOu2g": {
+  "project": "tipscreen",
+  "duration_s": 24.2,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.42,
+  "sets": [],
+  "sfx_cues": 18,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "b1",
+   "scene": null,
+   "end": 2.4
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "I'm just gonna flip this around."
+   },
+   {
+    "t": 2.45,
+    "text": "Two-dollar black coffee. You poured it."
+   },
+   {
+    "t": 5.74,
+    "text": "Are you sure?"
+   },
+   {
+    "t": 7.39,
+    "text": "I scanned it. I bagged it. Twenty percent?!"
+   },
+   {
+    "t": 12.97,
+    "text": "Kevin. You're a fridge."
+   },
+   {
+    "t": 16.85,
+    "text": "I'm just gonna flip this around."
+   },
+   {
+    "t": 19.25,
+    "text": "Okay... that's fair."
+   }
+  ],
+  "receipt": "en_tipscreen_20261215.json",
+  "voice": "studio voice E en + voice F (barista), ASR PASS",
+  "source_note": "2d-video/projects/tipscreen (24.2 s, audit 11.12 fixes A1/A2",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "M1lash Cartoons"
+ },
  "IpYBGrmdpkc": {
   "project": "vsluh_en",
   "duration_s": 22.6,
@@ -557,6 +723,52 @@
   "hook_rules": null,
   "thumbnail": null,
   "playlist": null
+ },
+ "lYC7qhzmgYE": {
+  "project": "vyhozhu_en",
+  "duration_s": 24.3,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.43,
+  "sets": [],
+  "sfx_cues": 23,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.881
+  },
+  "script": [
+   {
+    "t": 0.15,
+    "text": "Movie starts in five minutes! Where are you?!"
+   },
+   {
+    "t": 4.77,
+    "text": "The trailers are on. Where are you?"
+   },
+   {
+    "t": 9.47,
+    "text": "The movie started! Where are you?!"
+   },
+   {
+    "t": 13.94,
+    "text": "The movie... is over."
+   },
+   {
+    "t": 19.14,
+    "text": "What do you mean, early?!"
+   }
+  ],
+  "receipt": "en_vyhozhu_20261213.json",
+  "voice": "studio voice E en, ASR PASS",
+  "source_note": "2d-video/projects/vyhozhu_en (tools/en_mirror, 24.3 s, -14.3 LUFS, 0 FAIL",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "M1lash Cartoons (created 09.12)"
  },
  "cFHa8ibwxL0": {
   "project": "zarplata_en",
@@ -741,6 +953,72 @@
   "receipt": "inzh_paradoksy_02_big_ben.json",
   "voice": "studio voice E m1lash-voice-e-v1, qwen3-tts-local, jobs/voice/big_ben_main.json",
   "source_note": "2d-video/projects/big_ben (final , 32.8 s, -14.1 LUFS, check.py 0 FAIL); upload copy big_ben_ru_upload.mp4 9.4 MB",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Инженерные парадоксы"
+ },
+ "52zwOhw3TwA": {
+  "project": "kansai",
+  "duration_s": 33.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.36,
+  "sets": [],
+  "sfx_cues": 18,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 3.377
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Этот аэропорт тонет. Зачем ему домкраты?"
+   },
+   {
+    "t": 3.43,
+    "text": "Кансай в Японии построили на искусственном острове посреди залива."
+   },
+   {
+    "t": 7.57,
+    "text": "А под островом мягкая морская глина. Под таким весом она сжимается."
+   },
+   {
+    "t": 12.4,
+    "text": "И оседает до сих пор."
+   },
+   {
+    "t": 14.16,
+    "text": "С открытия он опустился почти на четыре метра."
+   },
+   {
+    "t": 17.11,
+    "text": "Но терминал не ломается. Почему?"
+   },
+   {
+    "t": 19.69,
+    "text": "Его колонны можно поднимать домкратом."
+   },
+   {
+    "t": 22.23,
+    "text": "Колонна просела сильнее соседних? Её поднимают и подкладывают стальную пластину."
+   },
+   {
+    "t": 28.08,
+    "text": "Как шкаф на кривом полу."
+   },
+   {
+    "t": 29.88,
+    "text": "Только у этого шкафа девятьсот ножек."
+   }
+  ],
+  "receipt": "inzh_paradoksy_03_kansai.json",
+  "voice": "studio voice E",
+  "source_note": "2d-video/projects/kansai (фактчек Codex 11.12: переозвучены l1,l4,l7,l8,l10); check.py 0 FAIL; 33.6 s; 7.8 MB",
   "hook_rules": null,
   "thumbnail": null,
   "playlist": "Инженерные парадоксы"
@@ -1060,6 +1338,52 @@
   "thumbnail": "custom thumb_k_18.1.jpg (Колобок в шоке, «С твоей смертью?!»)",
   "playlist": "Мультики M1lash"
  },
+ "tJ3kp_GwDbs": {
+  "project": "minutka",
+  "duration_s": 23.8,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.38,
+  "sets": [],
+  "sfx_cues": 22,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.994
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Пятница, шесть вечера. Свобода!"
+   },
+   {
+    "t": 5.14,
+    "text": "Ну... минутка есть."
+   },
+   {
+    "t": 9.86,
+    "text": "Уже ночь! Это не минутка!"
+   },
+   {
+    "t": 14.34,
+    "text": "Всё, наконец-то домой!"
+   },
+   {
+    "t": 18.93,
+    "text": "Нет. Нет-нет-нет!"
+   }
+  ],
+  "receipt": "mult_minutka_20261214.json",
+  "voice": "studio voice E, jobs/voice/minutka_main.json, ASR PASS",
+  "source_note": "2d-video/projects/minutka (, 23.8 s, -14.7 LUFS, 0 FAIL",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Мультики M1lash"
+ },
  "O0b2N1XgsIM": {
   "project": "pravda",
   "duration_s": 25.0,
@@ -1247,6 +1571,52 @@
   "source_note": "2d-video/projects/vsluh (final , -14.4 LUFS, check.py 12/0 fail; upload copy 2700k 8.3 MB",
   "hook_rules": null,
   "thumbnail": "custom: «ЗРЯ СКАЗАЛ ВСЛУХ» (set 01.12)",
+  "playlist": "Мультики M1lash"
+ },
+ "t8ig-WlV6B8": {
+  "project": "vyhozhu",
+  "duration_s": 23.9,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.39,
+  "sets": [],
+  "sfx_cues": 23,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 2.421
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Сеанс через пять минут! Ты где?!"
+   },
+   {
+    "t": 4.77,
+    "text": "Уже реклама идёт. Ты где?"
+   },
+   {
+    "t": 9.47,
+    "text": "Фильм начался! Ты где?!"
+   },
+   {
+    "t": 13.94,
+    "text": "Фильм... закончился."
+   },
+   {
+    "t": 19.14,
+    "text": "В смысле рано?!"
+   }
+  ],
+  "receipt": "mult_vyhozhu_20261213.json",
+  "voice": "studio voice E, jobs/voice/vyhozhu_main.json, ASR PASS",
+  "source_note": "2d-video/projects/vyhozhu (, 23.9 s, -14.1 LUFS, check.py 0 FAIL",
+  "hook_rules": null,
+  "thumbnail": null,
   "playlist": "Мультики M1lash"
  },
  "06Mv8PL11XE": {

@@ -1,0 +1,25 @@
+{
+  "job_id": "kansai_en_p2",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l9",
+      "text": "Like a wobbly wardrobe on a crooked floor.",
+      "rate": 1.02,
+      "asr_text_aliases": [
+        "Like a wobbly wardrobe on a crooked floor"
+      ]
+    },
+    {
+      "id": "l10",
+      "text": "This wardrobe just has nine hundred legs.",
+      "rate": 1.02,
+      "asr_text_aliases": [
+        "This wardrobe just has 900 legs.",
+        "This wardrobe just has nine hundred legs"
+      ]
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}

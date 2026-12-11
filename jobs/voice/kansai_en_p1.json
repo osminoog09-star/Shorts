@@ -1,0 +1,78 @@
+{
+  "job_id": "kansai_en_p1",
+  "language": "en",
+  "utterances": [
+    {
+      "id": "l1",
+      "text": "This airport is sinking. Why does it need jacks?",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "This airport is sinking, why does it need jacks?"
+      ]
+    },
+    {
+      "id": "l2",
+      "text": "Japan built Kansai Airport on a man-made island in the middle of a bay.",
+      "rate": 1.06,
+      "asr_text_aliases": [
+        "Japan built Kansai airport on a man-made island in the middle of a bay.",
+        "Japan built Kansai Airport on a manmade island in the middle of a bay."
+      ]
+    },
+    {
+      "id": "l3",
+      "text": "Under the island is soft sea clay. Under that weight, it squeezes.",
+      "rate": 1.06,
+      "asr_text_aliases": [
+        "Under the island is soft sea clay. Under that weight it squeezes."
+      ]
+    },
+    {
+      "id": "l4",
+      "text": "And it's still settling.",
+      "rate": 1.02,
+      "asr_text_aliases": [
+        "And it's still settling",
+        "And its still settling."
+      ]
+    },
+    {
+      "id": "l5",
+      "text": "Since opening, it's gone down almost four meters.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Since opening, it's gone down almost 4 meters.",
+        "Since opening it's gone down almost four meters.",
+        "Since opening, it's gone down almost four metres."
+      ]
+    },
+    {
+      "id": "l6",
+      "text": "But the terminal doesn't crack. Why?",
+      "rate": 1.02,
+      "asr_text_aliases": [
+        "But the terminal doesn't crack, why?"
+      ]
+    },
+    {
+      "id": "l7",
+      "text": "Its columns can be lifted with jacks.",
+      "rate": 1.04,
+      "asr_text_aliases": [
+        "Its columns can be lifted with jacks",
+        "It's columns can be lifted with jacks."
+      ]
+    },
+    {
+      "id": "l8",
+      "text": "A column sank more than its neighbors? Crews jack it up and slip a steel plate underneath.",
+      "rate": 1.06,
+      "asr_text_aliases": [
+        "A column sank more than its neighbors, crews jack it up and slip a steel plate underneath.",
+        "A column sank more than its neighbours? Crews jack it up and slip a steel plate underneath."
+      ]
+    }
+  ],
+  "speaker": "voice_e",
+  "voice_id": "m1lash-voice-e-v1"
+}

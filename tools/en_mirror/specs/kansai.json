@@ -4,26 +4,26 @@
  "retime": true,
  "strings": {
   "'АЭРОПОРТ ТОНЕТ'": "'THIS AIRPORT SINKS'",
-  "'И ТАК ЗАДУМАНО'": "'ON PURPOSE'",
   "'Полетели бы'": "'Would you fly'",
   "'через такой аэропорт?'": "'through this airport?'",
   "'Кансай, Япония'": "'Kansai, Japan'",
   "'остров насыпали в заливе'": "'an island built in a bay'",
   "'ОСТРОВ'": "'ISLAND'",
   "'ГЛИНА'": "'CLAY'",
-  "'ПЕРВЫЙ ГОД'": "'FIRST YEAR'",
-  "'−0,5 м'": "'−0.5 m'",
   "'−4 м'": "'−4 m'",
   "'≈ два меня'": "'≈ two of me'",
   "'ДОМКРАТ'": "'A JACK'",
-  "'под каждой колонной'": "'under every column'",
-  "'+ стальная пластина'": "'+ a steel plate'"
+  "'+ стальная пластина'": "'+ a steel plate'",
+  "'ЗАЧЕМ ЕМУ ДОМКРАТЫ?'": "'WHY THE JACKS?'",
+  "'ДО СИХ ПОР'": "'STILL SINKING'",
+  "'поднимает колонну'": "'lifts a column'",
+  "'900 ножек'": "'900 legs'"
  },
  "lines": {
   "l1": {
-   "text": "This airport is sinking. On purpose.",
+   "text": "This airport is sinking. Why does it need jacks?",
    "aliases": [
-    "This airport is sinking, on purpose."
+    "This airport is sinking, why does it need jacks?"
    ],
    "rate": 1.04
   },
@@ -43,12 +43,12 @@
    "rate": 1.06
   },
   "l4": {
-   "text": "In the first year, the island dropped half a meter.",
+   "text": "And it's still settling.",
    "aliases": [
-    "In the first year the island dropped half a meter.",
-    "In the first year, the island dropped half a metre."
+    "And it's still settling",
+    "And its still settling."
    ],
-   "rate": 1.04
+   "rate": 1.02
   },
   "l5": {
    "text": "Since opening, it's gone down almost four meters.",
@@ -67,16 +67,18 @@
    "rate": 1.02
   },
   "l7": {
-   "text": "It stands on columns with jacks.",
+   "text": "Its columns can be lifted with jacks.",
    "aliases": [
-    "It stands on columns with jacks"
+    "Its columns can be lifted with jacks",
+    "It's columns can be lifted with jacks."
    ],
    "rate": 1.04
   },
   "l8": {
-   "text": "If a column sinks, they lift it and slide in a steel plate.",
+   "text": "A column sank more than its neighbors? Crews jack it up and slip a steel plate underneath.",
    "aliases": [
-    "If a column sinks, they lift it and slide in a steel plate"
+    "A column sank more than its neighbors, crews jack it up and slip a steel plate underneath.",
+    "A column sank more than its neighbours? Crews jack it up and slip a steel plate underneath."
    ],
    "rate": 1.06
   },
@@ -88,12 +90,12 @@
    "rate": 1.02
   },
   "l10": {
-   "text": "It sinks every year. And every year, they shim it up.",
+   "text": "This wardrobe just has nine hundred legs.",
    "aliases": [
-    "It sinks every year, and every year they shim it up.",
-    "It sinks every year. And every year they shim it up."
+    "This wardrobe just has 900 legs.",
+    "This wardrobe just has nine hundred legs"
    ],
-   "rate": 1.04
+   "rate": 1.02
   }
  }
 }
