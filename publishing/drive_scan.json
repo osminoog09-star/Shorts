@@ -1,25 +1,23 @@
 {
   "status": "ok",
-  "file_count": 3,
-  "video_files": 3,
+  "file_count": 0,
+  "video_files": 0,
   "required_film_count": 2,
   "matched_film_count": 0,
-  "matched_excerpt_film_count": 1,
+  "matched_excerpt_film_count": 0,
   "missing": [
+    "Бэтмен (2022)",
     "Меню (2022)"
   ],
   "items": [
     {
       "id": "w45-batman-riddler",
       "film": "Бэтмен (2022)",
-      "status": "отрывок найден",
-      "filename": "Screen_Recording_20261102_101336_Opera.mp4",
-      "file_url": "https://drive.google.com/file/d/1psena0V9ybb02MgJ2aUdUGUG-l2nMmJh/view",
-      "source_kind": "excerpt",
-      "candidates": [
-        "Screen_Recording_20261102_101336_Opera.mp4",
-        "Screen_Recording_20261102_103133_Opera.mp4"
-      ],
+      "status": "нет фильма в папке",
+      "filename": null,
+      "file_url": null,
+      "source_kind": null,
+      "candidates": [],
       "scene_start": null
     },
     {
@@ -33,6 +31,6 @@
       "scene_start": null
     }
   ],
-  "scanned_at": "2026-12-11T05:57:43+00:00",
+  "scanned_at": "2026-12-11T23:42:39+00:00",
   "message": "Фильмы из имён, три конкретные записи из частной визуальной проверки. Отрывок ≠ подтверждённая сцена; ASR/монтаж не запускались."
 }
