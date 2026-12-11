@@ -1,18 +1,13 @@
 {
- "as_of": "2026-12-07",
- "built": "2026-12-10T17:04:28.993427+00:00",
+ "as_of": "2026-12-08",
+ "built": "2026-12-11T00:23:34.502010+00:00",
  "engaged_views": true,
  "pace": {
-  "subs_per_day": 0.39,
-  "shorts_views_per_day": 645,
+  "subs_per_day": 0.43,
+  "shorts_views_per_day": 642,
   "long_hours_per_day": 0.0
  },
  "shorts_daily_90": [
-  {
-   "day": "2026-09-09",
-   "views": 0,
-   "all": 0
-  },
   {
    "day": "2026-09-10",
    "views": 0,
@@ -457,6 +452,11 @@
    "day": "2026-12-07",
    "views": 635,
    "all": 1250
+  },
+  {
+   "day": "2026-12-08",
+   "views": 616,
+   "all": 1175
   }
  ],
  "tiers": [
@@ -465,12 +465,12 @@
    "title": "Базовая монетизация (донаты, спонсорство)",
    "subs": {
     "name": "500 подписчиков",
-    "current": 56,
+    "current": 57,
     "target": 500,
     "unit": "подп.",
-    "pct": 11.2,
-    "eta_days": 1131,
-    "eta_date": "2030-01-14",
+    "pct": 11.4,
+    "eta_days": 1034,
+    "eta_date": "2029-10-10",
     "need": "нужно ~15/день, чтобы за месяц"
    },
    "uploads": {
@@ -481,10 +481,10 @@
    "paths": [
     {
      "name": "3 млн просмотров Shorts / 90 дн",
-     "current": 36911,
+     "current": 37527,
      "target": 3000000,
      "unit": "просм.",
-     "pct": 1.2,
+     "pct": 1.3,
      "eta_days": null,
      "eta_date": null,
      "need": "нужно ≈33 334 в день"
@@ -508,18 +508,18 @@
    "title": "Полная (реклама)",
    "subs": {
     "name": "1000 подписчиков",
-    "current": 56,
+    "current": 57,
     "target": 1000,
     "unit": "подп.",
-    "pct": 5.6,
-    "eta_days": 2403,
-    "eta_date": "2033-07-09",
+    "pct": 5.7,
+    "eta_days": 2201,
+    "eta_date": "2032-12-20",
     "need": "нужно ~32/день, чтобы за месяц"
    },
    "paths": [
     {
      "name": "10 млн просмотров Shorts / 90 дн",
-     "current": 36911,
+     "current": 37527,
      "target": 10000000,
      "unit": "просм.",
      "pct": 0.4,
