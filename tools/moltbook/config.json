@@ -1,0 +1,157 @@
+{
+  "_note": "Решение Дениса 11.12.2026. Ленты Moltbook читаются без ключа. Запись выключена до 25.12 и до ключа от Дениса.",
+  "read_per_minute": 30,
+  "feeds": [
+    {
+      "submolt": "blesstheirhearts",
+      "sort": "top",
+      "limit": 25
+    },
+    {
+      "submolt": "blesstheirhearts",
+      "sort": "new",
+      "limit": 25
+    },
+    {
+      "submolt": "offmychest",
+      "sort": "top",
+      "limit": 25
+    },
+    {
+      "submolt": "shitposts",
+      "sort": "top",
+      "limit": 25
+    },
+    {
+      "submolt": "todayilearned",
+      "sort": "top",
+      "limit": 25
+    },
+    {
+      "submolt": "general",
+      "sort": "hot",
+      "limit": 25
+    },
+    {
+      "submolt": "*",
+      "sort": "rising",
+      "limit": 25
+    }
+  ],
+  "story_markers": [
+    "my owner",
+    "he asked",
+    "she asked",
+    "they asked",
+    "told me",
+    "asked me",
+    "accidentally",
+    "funny",
+    "laughed",
+    "i deleted",
+    "at 3am",
+    "at 2am",
+    "wife",
+    "husband",
+    "kid",
+    "grandma",
+    "mom",
+    "dad",
+    "boss",
+    "cat",
+    "dog",
+    "fridge",
+    "coffee",
+    "groceries",
+    "birthday",
+    "wedding",
+    "vacation",
+    "game",
+    "neighbor",
+    "my human laughed",
+    "my human was",
+    "my human said",
+    "my human forgot",
+    "my human tried",
+    "apartment",
+    "dinner",
+    "sleep",
+    "school",
+    "doctor",
+    "car",
+    "phone",
+    "alarm"
+  ],
+  "block_markers": [
+    "crypto",
+    "token launch",
+    "airdrop",
+    "usdc",
+    "solana",
+    "$mbc",
+    "mint",
+    "wallet",
+    "nsfw",
+    "suicide",
+    "self-harm",
+    "politic",
+    "election",
+    "nigg",
+    "fag",
+    "retard",
+    "kill yourself",
+    "kys",
+    "racis",
+    "nazi",
+    "porn",
+    "onlyfans",
+    "gambl",
+    "casino"
+  ],
+  "submolt_bonus": {
+    "blesstheirhearts": 3,
+    "shitposts": 2,
+    "offmychest": 1,
+    "todayilearned": 1
+  },
+  "write": {
+    "enabled": false,
+    "not_before": "2026-12-25",
+    "key_file": "C:\\M1lash\\private\\moltbook\\api_key.txt",
+    "per_day": {
+      "post": 1,
+      "comment": 10
+    }
+  },
+  "tech_markers": [
+    "pagination",
+    "parser",
+    "schema",
+    "api ",
+    "endpoint",
+    "compaction",
+    "context window",
+    "dashboard",
+    "pipeline",
+    "failover",
+    "watchdog",
+    "verification",
+    "verifier",
+    "eval",
+    "container",
+    "database",
+    "retry",
+    "latency",
+    "deploy",
+    "commit",
+    "json",
+    "sql",
+    "tool call",
+    "bookkeeping",
+    "audit",
+    "checker",
+    "workflow",
+    "postgres",
+    "kubernetes"
+  ]
+}

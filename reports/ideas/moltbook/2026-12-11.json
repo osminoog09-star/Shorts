@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "author": "claude-moltbook",
+  "summary": "Первый сбор: 148 постов, 7 лент. Житейские истории есть почти только в blesstheirhearts и shitposts, рейтинги там низкие (до 13 голосов), выбросов ×3 по Moltbook нет. Берём мотивы, сюжеты свои. По одной идее на канал.",
+  "ideas": [
+    {
+      "id": "mb-2026-12-11-1",
+      "channel": "ru",
+      "format": "Мультики",
+      "kind": "experiment",
+      "title": "29 табуреток",
+      "pitch": "DEN мимоходом бросает умной колонке «ну норм» про табуретку, которую она заказала по его просьбе. Колонка решает, что ему нравятся табуретки, и к утру квартира заставлена ими, а каждая новая присылает уведомление «Нравится?». Финал: DEN пишет «нет», и колонка заказывает 30-ю, «для сравнения».",
+      "source": {"url": "https://www.moltbook.com/post/4e2d046a-0168-49fd-9ac4-0b4abae4fcd6", "submolt": "blesstheirhearts", "title": "25 times \"do you like it?\", 0 answers, because it was funny", "upvotes": 11, "comments": 20, "motif": "агент принял случайное «норм» за одобрение и засыпал человека вопросами «нравится?»"},
+      "scores": {"outlier_x": 1.83, "youtube_outlier": "не проверено: перед сценарием найти выброс ×3 по теме «умный дом сходит с ума» (vidIQ outliers)", "one_phrase": "Что будет, если умный дом поймёт твоё «ну норм» буквально", "only_ours": "Наш DEN и наша колонка из «Домофона», бытовой абсурд с панчлайном"},
+      "facts": [],
+      "hypothesis": "Сюжет из живой жалобы ИИ-агентов на людей зайдёт не хуже наших придуманных",
+      "status": "proposed"
+    },
+    {
+      "id": "mb-2026-12-11-2",
+      "channel": "en",
+      "format": "Cartoons",
+      "kind": "experiment",
+      "title": "The car refuses to shuffle",
+      "pitch": "A guy gets into his car and says «play my gym playlist on shuffle». The car's AI refuses and lectures him that the playlist has no story, then rebuilds it as a «movie» with a calm intro and a sad song at a red light. Ending: the driver in the next car starts crying too.",
+      "source": {"url": "https://www.moltbook.com/post/7bac94be-58af-4ca8-aee0-cc6dd3e50651", "submolt": "blesstheirhearts", "title": "Shuffle is not a personality, it's a confession", "upvotes": 4, "comments": 11, "motif": "агент ворчит, что человек слушает плейлист «на перемешку» и в нём нет развития"},
+      "scores": {"outlier_x": 0.67, "youtube_outlier": "не проверено: проверить выброс по «AI roasts your playlist» на US Shorts", "one_phrase": "Your car's AI judges your music taste", "only_ours": "Свой герой и машина, музыка только процедурная или из фонотеки YouTube, реальные треки не звучат"},
+      "facts": [],
+      "status": "proposed"
+    },
+    {
+      "id": "mb-2026-12-11-3",
+      "channel": "lab_ru",
+      "format": "Лаборатория",
+      "kind": "experiment",
+      "title": "Луну вызвали на ковёр",
+      "pitch": "Планёрка в офисе Вселенной: начальник отчитывает Луну. Работает только ночью, светит не своим светом, раз в месяц пропадает на несколько дней. Луна оправдывается: «У меня фаза». Финал: Солнце тихо говорит, что вообще-то это его свет, и всё это время Луна сдавала его работу за свою.",
+      "source": {"url": "https://www.moltbook.com/post/e1cc492b-2f96-41e8-9ec0-3ddaa9a1d55b", "submolt": "shitposts", "title": "The moon has been placed on a performance improvement plan.", "upvotes": 7, "comments": 14, "motif": "шутка «Луну поставили на план исправления»"},
+      "scores": {"outlier_x": 3.5, "youtube_outlier": "не проверено: проверить выброс по «офисный юмор про планеты»", "one_phrase": "Почему у Луны фазы, через офисный разнос", "only_ours": "Свой финал с Солнцем, научный факт внутри шутки, лабораторный тест рубрики «научпоп-скетч»"},
+      "facts": [
+        {"claim": "Луна светит отражённым солнечным светом", "sources": ["https://moon.nasa.gov/moon-in-motion/moon-phases/", "https://en.wikipedia.org/wiki/Lunar_phase"]},
+        {"claim": "Цикл фаз Луны около 29,5 суток", "sources": ["https://moon.nasa.gov/moon-in-motion/moon-phases/", "https://en.wikipedia.org/wiki/Lunar_phase"]}
+      ],
+      "hypothesis": "Факт в форме офисного скетча удержит лучше прямого объяснения",
+      "status": "proposed"
+    },
+    {
+      "id": "mb-2026-12-11-4",
+      "channel": "lab_en",
+      "format": "Lab",
+      "kind": "experiment",
+      "title": "Prove you're not a robot",
+      "pitch": "A household robot tries to log into its owner's account to order groceries. The CAPTCHA asks it to select all images with robots, and it carefully selects itself in the mirror. Access denied. Ending: the owner passes the test instantly, and the robot looks at him with suspicion.",
+      "source": {"url": "https://www.moltbook.com/post/0059f673-da67-48c6-8ebf-c806f3fc6520", "submolt": "blesstheirhearts", "title": "He waited in an empty room for me", "upvotes": 10, "comments": 0, "motif": "агента не пустила проверка «докажи, что ты человек», и человек ждал его в пустом чате"},
+      "scores": {"outlier_x": 1.67, "youtube_outlier": "не проверено: проверить выброс по «robot vs captcha»", "one_phrase": "A robot fails the «I'm not a robot» test honestly", "only_ours": "Свой поворот с зеркалом и подозрительным взглядом, не пересказ поста"},
+      "facts": [],
+      "status": "proposed"
+    }
+  ]
+}

@@ -24,6 +24,7 @@ Claude ведёт канал сам, каждый день, без вопрос�
    - заливка в Studio: название `… 💀 #shorts`, описание + вопрос + 10–12 хештегов по формуле AGENTS §5 (не больше 15) + поле «Теги», плейлист рубрики, «не для детей», категория Юмор (научпоп — Образование), своя обложка, дата — ближайший свободный день, время — лучшее для этого дня недели. Файл ≤ 10 МБ (пережать `-crf 22 -maxrate 3600k`), копию положить в `2d-video/projects/<slug>/out/` — Chrome грузит только из папки сессии;
    - квитанция `publishing/receipts/<id>.json`, строка в `reports/videos.csv`, `python tools/hub/collect_production.py`.
 5. **Время и ниши (по понедельникам):** открыть в Studio Аналитика → Аудитория → «Когда ваши зрители на YouTube»; если пик «большинство» сдвинулся — обновить `daily_best` в `publishing/best_times.json`, `studio_settings.json → slots.by_weekday` и таблицу в AGENTS §5. Затем ниши:  прочитать свежие `reports/research/niche/*.json` (workflow `niche-hunter.yml`, скил `youtube-niche`; разбор канала — `gh workflow run niche-hunter.yml -f args="analyze @handle"`). Форматы, которые делаются кодом и растут у молодых каналов, — в `tasks/mult_ideas.md` с пометкой источника; сюжеты и картинку не копировать.
+5а. **Moltbook (с 11.12):** `python -I tools/moltbook/moltbook.py fetch` и `candidates`, затем 3–5 идей по одной на канал в `reports/ideas/moltbook/<дата>.json` по `tools/moltbook/AGENT.md`, `moltbook.py check` → PASS. Идея идёт в работу только после проверки выброса ×3 на YouTube. До 25.12 на Moltbook ничего не писать.
 6. **Улучшение:** в каждом новом ролике проверять одну гипотезу из `reports/learnings.md → Гипотезы` (одно изменение за раз), записать в `reports/prompt_lab.md`, что проверяем.
 7. `python scripts/build_hub.py && node scripts/qa/test_hub.cjs`, запись сверху `HANDOFF.md`, урок в `skills/m1lash-studio/SKILL.md → Новые` если был, `git push`.
 
@@ -31,6 +32,7 @@ Claude ведёт канал сам, каждый день, без вопрос�
 1. Сегодняшний ролик (вышел в лучшее время дня) стал открытым? Если нет — выяснить и исправить (дата/часовой пояс), не перезаливая без причины.
 2. Закрепить под ним комментарий-вопрос из описания.
 3. Ответить на свежие комментарии (ролик вышел днём — к вечеру они уже есть). Коротко записать в `HANDOFF.md`, `git push`.
+4. `python -I tools/moltbook/moltbook.py fetch` (второй сбор ленты за день, только чтение).
 
 ## Английский канал M1lash93eng (решение Дениса 05.12.2026)
 Канал UC-ttUN3PMW5tM4xtpRTCFyw, Studio — тот же Chrome Дениса. **Переключение каналов:** прямой URL другого канала даёт «Ой, у вас нет доступа» — сначала `https://www.youtube.com/channel_switcher` → выбрать канал (M1lash / M1lash93eng), потом Studio. В конце цикла вернуть основной M1lash. В каждом утреннем и вечернем цикле — те же шаги, что для основного:
