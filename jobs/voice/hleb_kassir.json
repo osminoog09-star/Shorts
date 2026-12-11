@@ -1,0 +1,10 @@
+{
+  "job_id": "hleb_kassir",
+  "speaker": "denis",
+  "voice_id": "denis-qwen3tts-reference-v1",
+  "utterances": [
+    { "id": "k1", "text": "И пакетик.", "rate": 1.0, "asr_text_aliases": ["Пакетик."] }
+  ],
+  "test_scope": "private_owner_hearing_only",
+  "project": "shorts/mult/hleb_kassir"
+}
