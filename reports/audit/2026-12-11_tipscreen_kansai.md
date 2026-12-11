@@ -39,3 +39,5 @@ P0 и P1 нет: голос полный, финал с вопросом на м
 - kansai: 33,6 с, −12,7 LUFS, 0 FAIL. Кадр 18,5 с: рука в кадре, «?» касается носа (P2, оставлено).
 - kansai_en: 35,3 с, −13,0 LUFS, 0 FAIL, ретайм под EN.
 Залиты 11.12: tipscreen J-xTrEjOu2g (EN, 15.12 22:00), kansai YuagSX8vNCc (RU, 15.12 13:00), kansai_en acFeTNEQ8s8 (EN, 15.12 13:00).
+
+- 11.12 13:20 · Claude (утренний цикл): «Кансай» уже ЗАЛИТ и запланирован на 15.12 13:00 — RU 52zwOhw3TwA, EN 974gLr22T7Y (файлы сборки 12:58 с правкой A3, кадр 18,5 с проверен). Повторно не заливать; квитанции publishing/receipts/inzh_paradoksy_03_kansai.json, en_kansai_20261215.json.
