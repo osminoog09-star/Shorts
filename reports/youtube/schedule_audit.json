@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T23:19:21.523300+00:00",
-  "count": 68,
+  "checked_at": "2026-12-11T23:47:22.237342+00:00",
+  "count": 70,
   "problems": [
     {
       "slug": "ai_bureaucracy_claude",
@@ -113,6 +113,20 @@
       "upload_status": "processed",
       "rejection": null,
       "problem": "в очереди scheduled, а в квитанции нет даты"
+    },
+    {
+      "slug": "inzh_paradoksy_03_kansai",
+      "video_id": "52zwOhw3TwA",
+      "receipt": "private",
+      "receipt_publish_at": null,
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": null,
+      "live_publishAt": null,
+      "title": null,
+      "upload_status": null,
+      "rejection": null,
+      "problem": "видео не найдено на канале (удалено или нет доступа)"
     },
     {
       "slug": "kino_001",
@@ -619,6 +633,33 @@
       "rejection": null
     },
     {
+      "slug": "inzh_paradoksy_03_kansai",
+      "video_id": "52zwOhw3TwA",
+      "receipt": "private",
+      "receipt_publish_at": null,
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": null,
+      "live_publishAt": null,
+      "title": null,
+      "upload_status": null,
+      "rejection": null,
+      "problem": "видео не найдено на канале (удалено или нет доступа)"
+    },
+    {
+      "slug": "ip_kansai_20261215",
+      "video_id": "YuagSX8vNCc",
+      "receipt": "scheduled",
+      "receipt_publish_at": null,
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-15T11:00:00Z",
+      "title": "Этот аэропорт тонет. Зачем ему домкраты? ✈️ #shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
       "slug": "kino_001",
       "video_id": "xRwwXYXVxSc",
       "receipt": "scheduled",
@@ -1031,8 +1072,8 @@
       "receipt_publish_at": null,
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-11T12:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Зарплата каждую минуту. Сначала было круто 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
