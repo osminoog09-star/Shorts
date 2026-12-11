@@ -1,3 +1,8 @@
+# 12.12 · Claude · Мультик «Зашёл за хлебом. Устроился кассиром» (превью, без даты)
+- Бриф Дениса 12.12 (20 доноров + раскадровка) → `shorts/mult/hleb_kassir/` (SCRIPT, PUBLISH, canvas-сцена `web/`, `render.mjs`, `sfx.py`). ПК был офлайн → рендер в облаке Claude по ригу `person_den_v5`, 22,0 с.
+- Тело без голоса: `videos/hleb_kassir_body.mp4` (check.py 0 FAIL). Реплика «И пакетик.» — голос Дениса (его прямое указание 12.12, несмотря на §3 «голос E»): `jobs/voice/hleb_kassir.json` → `denis-voice-tts.yml` (push) → новый общий `voice-mux.yml` (workflow_run) + `scripts/voice_mux.py` по `jobs/mux/hleb_kassir.json` → приватный Drive `voice_out/hleb_kassir_review_<N>/`, QA-картинки в ветке `qa/hleb_kassir`.
+- Осталось: Денис смотрит превью и слушает реплику; дату не ставить (бриф). Через 48 ч после выхода — сравнение по PUBLISH.md.
+
 ## 11.12 13:20 · Claude · утренний цикл
 - Studio: претензий нет; «Биг-Бен» OIa3Mj_1jRE 984 просм., 1 комментарий («Да») — ответил. «Зарплата» стоит на сегодня 14:00, 13–14.12 в расписании. Кощей _Jbl72Z8hec так и 4 просм.
 - «Кансай» по фактчеку Codex: убраны «специально», «полметра в первый год», «каждый год подкладывают»; новые l1/l4/l7/l8/l10 голосом E, хук-плашка «ЗАЧЕМ ЕМУ ДОМКРАТЫ?», финал «900 ножек». RU **52zwOhw3TwA**, EN **974gLr22T7Y** → вт 15.12 13:00 (квитанции `publishing/receipts/inzh_paradoksy_03_kansai.json`, `en_kansai_20261215.json`). Запас RU до 15.12.

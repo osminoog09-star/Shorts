@@ -1,0 +1,7 @@
+{
+  "body": "videos/hleb_kassir_body.mp4",
+  "out": "hleb_kassir_ru",
+  "voice_gain_db": 3,
+  "crf": 23,
+  "lines": [{ "id": "k1", "at": 18.12, "who": "кассир" }]
+}
