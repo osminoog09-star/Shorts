@@ -33,7 +33,9 @@ python3 skills/ext/watch/scripts/watch.py '/path/to/video.mp4' \
 4. Проверить файлы в `--out-dir`: реальные JPG на склейках, плотные кадры 0–10с, `report.md`, метрики, аудио/субтитры если доступны. **Открыть изображения**, при наличии звука — прослушать или явно ограничить статус анализа. Встроенные маркеры `<!-- pending ... -->` заполнить только подтверждёнными наблюдениями.
 5. Сформировать `reports/research/references/<id>/reference_audit.md` и `reference_lessons.json` по `skills/m1lash-reference-analysis/SKILL.md`. Статус: `PIXELS_AND_AUDIO_VERIFIED`, `FRAMES_ONLY`, `TRANSCRIPT_ONLY`, `METADATA_ONLY` или `SOURCE_BLOCKED`; указывать источники, таймкоды, уверенность и ограничения. Своё видео прогнать через официальный `check.py`/`look.py` отдельно.
 
-Параметры: `--start`, `--end`, `--max-frames`, `--resolution`, `--fps`, `--intent`, `--out-dir`, `--no-whisper`, `--no-scene-change`, `--no-hook-microscope`.
+**Звук (добавлено M1lash 12.12.2026):** watch сам меряет дорожку через ffmpeg: громкость LUFS, пик dBTP, LRA, клиппинг, стерео L/R, тишину и «мёртвый воздух», первый звук, провалы и скачки громкости по 3-секундной кривой. Результат в разделе `## Audio` отчёта и в `audio.json`, флаги с таймкодами. Это измерения, а не слух: спорные места проверять earshot (`timeline`, `critique`). Отключить: `--no-audio`. Отдельно: `python scripts/audio.py <mp4>`.
+
+Параметры: `--start`, `--end`, `--max-frames`, `--resolution`, `--fps`, `--intent`, `--out-dir`, `--no-whisper`, `--no-scene-change`, `--no-hook-microscope`, `--no-audio`.
 
 ## Происхождение
 

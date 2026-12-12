@@ -2,6 +2,7 @@
 story/plan.json: {"voice_dir": "C:/M1lash/Работа/2d/<slug>/voice" | "voice_dirs": [dir_hero1, dir_hero2], "language": "ru", "lead": 0.05,
                   "shots": [{"id": "s01", "line": "l1", "tail": 0.3, "min": 2.0, "in": {...}, "sfx": [...], "amb": {...}},
                             {"id": "s02", "dur": 2.3, ...}, ...]}
+A shot may carry "split": [sec, ...] | "auto" to cut a long line into punch-in parts (rule: no shot > 3.5 s).
 A line shot lasts lead + speech + tail (at least "min"); a silent shot lasts "dur".
 Writes input/voiceover.wav, timeline/words.json + sentences.json + mouth.json (lip-sync per speaker) (whisper words spread over the script text),
 story/shots.json and config.json duration.  Usage: python -X utf8 tools/mult/layout.py 2d-video/projects/<slug>"""
@@ -22,7 +23,7 @@ m = WhisperModel("C:/M1lash/models/faster-whisper-small", device="cpu", compute_
 norm = lambda x: re.sub(r"[^0-9a-zа-яё]", "", x.lower())
 clips, t, shots, words, sents = [], 0.0, [], [], []
 for sh in plan["shots"]:
-    s = {k: v for k, v in sh.items() if k not in ("line", "tail", "min", "dur")}
+    s = {k: v for k, v in sh.items() if k not in ("line", "tail", "min", "dur", "split")}
     s.setdefault("in", {"type": "cut", "dur": 0.2}); s.setdefault("captions", True); s.setdefault("sfx", [])
     s["line"] = sh.get("line"); s["start"] = round(t, 3)
     if sh.get("line"):
@@ -46,7 +47,20 @@ for sh in plan["shots"]:
         print(f"{sh['id']} {k}: {t:.2f}-{t + d:.2f} speech {len(a) / SR:.2f}s  «{text}»  asr={' '.join(x.word for x in ww)}")
     else:
         d = sh["dur"]; print(f"{sh['id']} silent: {t:.2f}-{t + d:.2f}")
-    t += d; s["end"] = round(t, 3); shots.append(s)
+    # "split": [1.4, 2.8] (seconds from the shot start) or "auto" (parts ≤ 2.2 s): the same drawing continues as punch-in
+    # children <id>b, <id>c … (kit/mult.js registers them), so one long line no longer means one long static shot
+    sp = sh.get("split")
+    if sp == "auto": n = int(np.ceil(d / 2.2)); sp = [round(d * i / n, 2) for i in range(1, n)] if n > 1 else []
+    sp = [x for x in (sp or []) if 0.6 < x < d - 0.6]
+    if sp:
+        if s.get("amb"): s["amb"] = {**s["amb"], "span": round(d, 3)}
+        edges = [0] + sp + [d]; s["end"] = round(t + edges[1], 3); shots.append(s)
+        for j in range(1, len(edges) - 1):
+            shots.append({"id": f"{sh['id']}{'bcdefg'[j - 1]}", "of": sh["id"], "offset": edges[j], "punch": j, "in": {"type": "cut", "dur": 0.1},
+                          "captions": True, "sfx": [], "line": None, "start": round(t + edges[j], 3), "end": round(t + edges[j + 1], 3)})
+        t += d
+    else:
+        t += d; s["end"] = round(t, 3); shots.append(s)
 DUR = round(t, 2); out = np.zeros(int(DUR * SR) + SR, np.float32)
 for t0, a, _ in clips:
     i = int(t0 * SR); out[i:i + len(a)] += a
@@ -75,3 +89,6 @@ sj = {"title": P.name, "duration": DUR, "music": [{"start": 0, "end": DUR, "mood
 c = json.loads((P / "config.json").read_text(encoding="utf-8")); c["duration"] = DUR
 (P / "config.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
 print("LAYOUT_OK duration", DUR)
+sys.path.insert(0, str(Path(__file__).resolve().parent)); from rhythm import check
+_w = check(P); print("\n".join(_w) if _w else "RHYTHM_PASS")
+

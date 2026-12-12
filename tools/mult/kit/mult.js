@@ -8,7 +8,7 @@
 //   • hit(T)          — camera kick on the shot's impact/hit/stinger sfx (call camera() before drawing the shot)
 //   • bubble / sign / coin / vignette / dim — common props
 //   • hud(g, T)       — hook bar (0–2.3 s) and the closing question (last 2.7 s), text from story/plan.json "hook"/"question"
-import { E, ease, prog, clamp, lerp, rr, alpha, text, FONTS, noise } from '/engine/core.js';
+import { E, ease, prog, clamp, lerp, rr, alpha, text, FONTS, noise, registerShot, getShot } from '/engine/core.js';
 import { drawPersonInk, PP, blend } from '/project/scenes/rig/person.js';
 
 export { PP, blend };
@@ -19,6 +19,19 @@ const getJSON = async (u, d) => { try { const r = await fetch(u); return r.ok ? 
 const MOUTH = await getJSON('/project/timeline/mouth.json', null);
 const PLAN = await getJSON('/project/story/plan.json', {});
 const SHOTS = (await getJSON('/project/story/shots.json', { shots: [] })).shots;
+
+// ---------- split shots (layout.py "split") ----------
+// a long line is cut into <id>b, <id>c … that keep drawing the parent shot (same animation clock) with a punch-in,
+// so the picture changes every ≤2.2 s without writing new shots. Parent may set "focus": [fx, fy] (0..1) in plan.json.
+const PUNCH = [1, 1.24, 1.1, 1.32];
+for (const sh of SHOTS) if (sh.of) registerShot(sh.id, { draw(g, t, info) {
+  const par = SHOTS.find(x => x.id === sh.of), def = getShot(sh.of); if (!par || !def) return;
+  const last = SHOTS.filter(x => x.of === sh.of || x.id === sh.of).reduce((a, x) => Math.max(a, x.end), 0);
+  const [fx, fy] = par.focus || [0.5, 0.4], z = PUNCH[sh.punch % PUNCH.length];
+  g.save(); g.translate(fx * E.W, fy * E.H); g.scale(z, z); g.translate(-fx * E.W, -fy * E.H);
+  def.draw(g, t + sh.offset, { ...info, shot: par, dur: last - par.start, p: clamp((t + sh.offset) / (last - par.start)), line: par.line });
+  g.restore();
+} });
 
 export const img = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
 export async function plates(names) { const P = {}; for (const n of names) P[n] = await img(`/project/assets/plate_${n}.png`); return P; }
@@ -57,7 +70,9 @@ export function actor(g, info, o = {}) {
     const b = Math.sin((T + seed) * 2.1) * 0.012 * idle, h = noise((T + seed * 3) * 0.6, seed) * 0.035 * idle;
     pose = { ...pose, lean: (pose.lean || 0) + b, head: (pose.head || 0) + h + (m > 0.12 ? Math.sin(T * 7 + seed) * 0.025 : 0) };
   }
-  const ex = o.expr || 'smile', expr = m > 0.12 ? (o.talkExpr || ex) : ex;
+  // the rig opens the talking mouth only for expressions without their own open mouth: map happy/surprised/scared while speaking
+  const ex = o.expr || 'smile', OWN = { happy: 'smile', surprised: 'worried', scared: 'worried' };
+  let expr = m > 0.12 ? (o.talkExpr || ex) : ex; if (m > 0.12 && OWN[expr]) expr = OWN[expr];
   const blinkP = 3.1 + seed * 0.37, blink = !o.noBlink && ((T + seed * 0.9) % blinkP) > blinkP - 0.13;
   return drawPersonInk(g, { x: o.x ?? E.W * 0.4, y: o.y ?? groundY(), s: o.s ?? 2.8, facing: o.facing ?? 1, pose, outfit: o.outfit || DEN,
     rot: o.rot, expr, talk: m > 0.12 ? 0.4 + 0.6 * m : 0, rimColor: o.rim || '#ffd9a0', blink, prop: o.prop });

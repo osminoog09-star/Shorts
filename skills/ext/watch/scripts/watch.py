@@ -7,6 +7,7 @@ then Reads each frame path to see the video.
 from __future__ import annotations
 
 import argparse
+import json
 import shutil
 import sys
 import tempfile
@@ -24,6 +25,7 @@ from frames import (  # noqa: E402
 )
 from hook import analyse_hook  # noqa: E402
 from pacing import compute_pacing  # noqa: E402
+from audio import analyse_audio, markdown as audio_markdown  # noqa: E402
 from report import write_report  # noqa: E402
 from transcribe import filter_range, format_transcript, parse_vtt  # noqa: E402
 from whisper import resolve_backend, transcribe_video  # noqa: E402
@@ -78,6 +80,11 @@ def main() -> int:
         "--no-scene-change",
         action="store_true",
         help="Force uniform frame sampling (skip scene-change detection).",
+    )
+    ap.add_argument(
+        "--no-audio",
+        action="store_true",
+        help="Skip the audio pass (loudness, peaks, stereo, silences, drops).",
     )
     ap.add_argument(
         "--no-hook-microscope",
@@ -288,6 +295,16 @@ def main() -> int:
 
     info = dl.get("info") or {}
 
+    # Audio pass (M1lash): loudness, peaks, stereo, dead air, drops. ffmpeg only, local.
+    audio_result = None
+    if not args.no_audio:
+        print("[watch] measuring audio (loudness, peaks, silences)…", file=sys.stderr)
+        try:
+            audio_result = analyse_audio(video_path, start_sec, end_sec)
+            (work / "audio.json").write_text(json.dumps(audio_result, ensure_ascii=False, indent=1), encoding="utf-8")
+        except Exception as exc:  # never lose the frames/transcript because of the audio pass
+            audio_result = {"ran": False, "reason": f"audio pass failed: {exc}", "flags": []}
+
     # Build report.md (the ingest-ready artifact).
     hero_frames = select_hero_frames(frames, pacing=pacing)
     # A user-supplied --out-dir may be a real directory of theirs. Never
@@ -312,6 +329,9 @@ def main() -> int:
         pacing=pacing,
         hook=hook_result,
     )
+    if audio_result is not None:
+        with open(report_path, "a", encoding="utf-8") as fh:
+            fh.write("\n" + audio_markdown(audio_result))
 
     print()
     print("# watch: video report")
@@ -395,6 +415,12 @@ def main() -> int:
         print()
         for hf in hook_frames:
             print(f"- `{hf['path']}` (t={hf.get('timestamp_seconds', 0.0):.1f}s)")
+
+    if audio_result is not None:
+        print()
+        print(audio_markdown(audio_result))
+        if audio_result.get("ran"):
+            print("_Saved to audio.json. Listen to the flagged timestamps or run earshot timeline/critique before judging how it sounds._")
 
     print()
     print("## Transcript")

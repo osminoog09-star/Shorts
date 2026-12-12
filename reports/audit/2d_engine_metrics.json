@@ -1,0 +1,33 @@
+[
+ {
+  "slug": "mama_v2",
+  "video_id": null,
+  "dur": 31.6,
+  "shots": 18,
+  "shot_mean": 1.76,
+  "shot_max": 2.56,
+  "shots_over_5s": 0,
+  "first_word": 0.05,
+  "max_gap": 3.01,
+  "gaps_over_1_5": 2,
+  "speech_share": 0.66,
+  "speakers": 2,
+  "static_share": 0.06,
+  "static_run_s": 0.75,
+  "motion": 13.84,
+  "hook": true,
+  "question": true,
+  "lipsync": true,
+  "kit": true,
+  "loc": 213,
+  "plates": 3,
+  "silent_shots": 8,
+  "yt_views": null,
+  "yt_engagedViews": null,
+  "yt_averageViewPercentage": null,
+  "yt_likes": null,
+  "yt_comments": null,
+  "yt_subscribersGained": null,
+  "date": null
+ }
+]

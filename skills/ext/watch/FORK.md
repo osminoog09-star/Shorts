@@ -59,3 +59,8 @@ cd scripts && python3 -m unittest discover -s tests                      # must 
 Public text in this repo (README, FORK.md, CHANGELOG, commit messages) goes through the `jbaruch/blog-writer` (Tessl) three-pass AI-slop check before it's pushed.
 
 Rules for adopting a PR: read the full diff (this skill runs shell commands on your machine), keep changes minimal and attributed, run the test suite plus one real `/watch` end-to-end, and record the decision in the tables above.
+
+
+## M1lash 12.12.2026
+
+Upstream checked (gAmUssA/watch-skill f713a49, taoufik123-collab/claude-watch 7711231): no newer commits than this copy. Added `scripts/audio.py` and the audio pass in `watch.py` (`--no-audio` to skip). 48 unit tests pass.
