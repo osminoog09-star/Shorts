@@ -1,18 +1,19 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "videos": {
     "8tgfdmN4Zxo": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
+      "video": "8tgfdmN4Zxo",
+      "views": 1,
+      "engagedViews": 1,
+      "averageViewPercentage": 45,
+      "averageViewDuration": 9,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
     },
     "F5EQPeHoIIs": {
       "views": null,
@@ -54,8 +55,8 @@
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2026-12-12",
-  "fetched_at": "2026-12-12T00:38:08.923589+00:00",
+  "snapshot_date": "2026-12-13",
+  "fetched_at": "2026-12-12T23:13:14.874848+00:00",
   "inventory": [
     {
       "video_id": "8tgfdmN4Zxo",
@@ -122,7 +123,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-10",
+    "end": "2026-12-11",
     "retention": {
       "8tgfdmN4Zxo": [],
       "F5EQPeHoIIs": []
@@ -130,8 +131,19 @@
     "sharing": [],
     "countries": [],
     "age_gender": [],
-    "devices": [],
-    "subs_daily": [],
+    "devices": [
+      {
+        "deviceType": "MOBILE",
+        "views": 1
+      }
+    ],
+    "subs_daily": [
+      {
+        "day": "2026-12-10",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    ],
     "errors": {
       "subscribed_status": 500
     }
