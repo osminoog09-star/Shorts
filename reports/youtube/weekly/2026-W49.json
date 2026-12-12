@@ -56,7 +56,7 @@
     },
     "hMfZGcJgr7o": {
       "video": "hMfZGcJgr7o",
-      "views": 1150,
+      "views": 1149,
       "engagedViews": 532,
       "averageViewPercentage": 47.01,
       "averageViewDuration": 15,
@@ -213,6 +213,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-06",
-  "fetched_at": "2026-12-11T00:22:37.033109+00:00",
+  "fetched_at": "2026-12-12T00:38:08.923589+00:00",
   "provisional": true
 }

@@ -1,10 +1,10 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-09",
+  "end": "2026-12-10",
   "videos": {
     "i3QNv_OkxFI": {
       "video": "i3QNv_OkxFI",
-      "views": 1237,
+      "views": 1239,
       "engagedViews": 687,
       "averageViewPercentage": 116.23999999999998,
       "averageViewDuration": 25,
@@ -57,8 +57,8 @@
   "unsupported_metrics": [],
   "channel": "lab_ru",
   "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
-  "snapshot_date": "2026-12-11",
-  "fetched_at": "2026-12-11T00:22:37.033109+00:00",
+  "snapshot_date": "2026-12-12",
+  "fetched_at": "2026-12-12T00:38:08.923589+00:00",
   "inventory": [
     {
       "video_id": "ax9FLJf43I4",
@@ -67,7 +67,7 @@
       "duration": "PT22S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1248",
+        "viewCount": "1263",
         "likeCount": "12",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -118,14 +118,14 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "1234",
+    "viewCount": "2483",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
     "videoCount": "2"
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-09",
+    "end": "2026-12-10",
     "retention": {
       "ax9FLJf43I4": [],
       "i3QNv_OkxFI": [
@@ -766,7 +766,7 @@
       },
       {
         "deviceType": "TV",
-        "views": 66
+        "views": 68
       }
     ],
     "subs_daily": [
@@ -779,6 +779,11 @@
         "day": "2026-12-08",
         "subscribersGained": 1,
         "subscribersLost": 1
+      },
+      {
+        "day": "2026-12-09",
+        "subscribersGained": 0,
+        "subscribersLost": 0
       }
     ],
     "errors": {

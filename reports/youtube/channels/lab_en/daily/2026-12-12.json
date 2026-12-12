@@ -1,0 +1,139 @@
+{
+  "start": "2026-12-04",
+  "end": "2026-12-10",
+  "videos": {
+    "8tgfdmN4Zxo": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "F5EQPeHoIIs": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "fSzAKiL_Opg": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "N60sQ0T8ELY": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    }
+  },
+  "unsupported_metrics": [],
+  "channel": "lab_en",
+  "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
+  "snapshot_date": "2026-12-12",
+  "fetched_at": "2026-12-12T00:38:08.923589+00:00",
+  "inventory": [
+    {
+      "video_id": "8tgfdmN4Zxo",
+      "title": "The elevator \"close door\" button is fake? 💀 #shorts",
+      "published_at": "2026-12-10T12:00:05Z",
+      "duration": "PT22S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "F5EQPeHoIIs",
+      "title": "Tried to hit 10,000 steps from the couch 💀 #shorts",
+      "published_at": "2026-12-08T11:00:32Z",
+      "duration": "PT23S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "fSzAKiL_Opg",
+      "title": "The elevator \"close door\" button is fake? 💀 #shorts",
+      "published_at": "2026-12-05T19:40:19Z",
+      "duration": "PT22S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "N60sQ0T8ELY",
+      "title": "Tried to hit 10,000 steps from the couch 💀 #shorts",
+      "published_at": "2026-12-05T19:26:04Z",
+      "duration": "PT22S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "channel_statistics": {
+    "viewCount": "1",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "2"
+  },
+  "deep": {
+    "start": "2026-12-04",
+    "end": "2026-12-10",
+    "retention": {
+      "8tgfdmN4Zxo": [],
+      "F5EQPeHoIIs": []
+    },
+    "sharing": [],
+    "countries": [],
+    "age_gender": [],
+    "devices": [],
+    "subs_daily": [],
+    "errors": {
+      "subscribed_status": 500
+    }
+  }
+}
