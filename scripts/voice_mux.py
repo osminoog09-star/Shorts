@@ -25,7 +25,7 @@ for n, line in enumerate(cfg["lines"], start=1):
                    "asr_similarity": u.get("asr_similarity"), "speaker": "denis", "voice_id": man["voice_id"],
                    "engine": man.get("engine"), "rate": u.get("rate"), "source_file": u.get("source_file")})
 labels = "".join(f"[l{n}]" for n in range(1, len(cfg["lines"]) + 1))
-fc = ";".join(parts) + f";[0:a]aresample=48000,aformat=channel_layouts=stereo[b];[b]{labels}amix=inputs={len(cfg['lines']) + 1}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11[a]"
+fc = ";".join(parts) + f";[0:a]aresample=48000,aformat=channel_layouts=stereo[b];[b]{labels}amix=inputs={len(cfg['lines']) + 1}:normalize=0:duration=first,loudnorm=I=-15:TP=-2:LRA=11,aresample=192000,alimiter=limit=0.79:level=false,aresample=48000[a]"
 dst = out / (cfg["out"] + ".mp4")
 cmd = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
        "-c:v", "libx264", "-preset", "slow", "-crf", str(cfg.get("crf", 23)), "-pix_fmt", "yuv420p",
