@@ -14,7 +14,7 @@ pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, 
 STYLE = "2D animated film background painting, hand-drawn illustration with clean ink lines, soft painterly shading, no people, eye level, wide flat open floor across the lower third, russian apartment"
 NEG = "people, person, man, woman, child, character, figure, crowd, animal, text, letters, numbers, watermark, logo, photo, 3d render, blurry"
 PLATES = {
-  "room": ("small bedroom of a young man in a city apartment in the evening, unmade bed, desk with laptop, poster on the wall, window with dusk sky, warm lamp light, wooden floor", 7301),
+  "room": ("small bedroom of a young man in a city apartment in the evening, unmade bed, desk with laptop, poster on the wall, window with dusk sky, warm lamp light, wooden floor, single continuous view", 7317),
   "mom": ("cozy kitchen of an elderly woman in a russian apartment, lace curtains, flowers on the windowsill, old fridge with magnets, teapot on the table, chandelier on the ceiling, warm daylight", 7302),
   "night": ("the same small bedroom of a young man late at night, dark window with city lights, only the glow of a phone screen, deep blue shadows, unmade bed", 7303),
 }
