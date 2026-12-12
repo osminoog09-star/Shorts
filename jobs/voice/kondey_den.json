@@ -1,0 +1,6 @@
+{"job_id":"kondey_den","speaker":"voice_fn","voice_id":"m1lash-voice-fn-v1","language":"ru","utterances":[
+ {"id":"d1","text":"Плюс двадцать восемь. Я таю.","rate":1.0,"asr_text_aliases":["+28. Я таю.","Плюс 28. Я таю."]},
+ {"id":"d2","text":"Я тут сварюсь!","rate":1.0,"asr_text_aliases":["Я тут сварюсь."]},
+ {"id":"d3","text":"Всё. Пульт теперь у меня.","rate":1.0,"asr_text_aliases":["Все, пульт теперь у меня.","Всё, пульт теперь у меня."]},
+ {"id":"d4","text":"Ты что сделала?","rate":1.0,"asr_text_aliases":["Ты что сделала"]}
+]}

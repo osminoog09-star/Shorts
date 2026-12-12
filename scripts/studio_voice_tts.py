@@ -17,7 +17,13 @@ from pathlib import Path
 # голоса студии: voice_id -> (speaker, образец). F — второй герой (решение Дениса 09.12), синтетический, design_f.py
 VOICES = {"m1lash-voice-e-v1": ("voice_e", Path("C:/M1lash/private/voice_ref_e")),
           "m1lash-voice-f-v1": ("voice_f", Path("C:/M1lash/private/voice_ref_f")),
-          "m1lash-voice-g-v1": ("voice_g", Path("C:/M1lash/private/voice_ref_g"))}
+          "m1lash-voice-g-v1": ("voice_g", Path("C:/M1lash/private/voice_ref_g")),
+          # голоса Fish Audio от Дениса, клон по его решению 12.12.2026 (AGENTS §3)
+          "m1lash-voice-fn-v1": ("voice_fn", Path("C:/M1lash/private/voice_ref_fish_narr")),
+          "m1lash-voice-ff-v1": ("voice_ff", Path("C:/M1lash/private/voice_ref_fish_fem")),
+          "m1lash-voice-fd-v1": ("voice_fd", Path("C:/M1lash/private/voice_ref_fish_dictor")),
+          "m1lash-voice-fk-v1": ("voice_fk", Path("C:/M1lash/private/voice_ref_fish_kubik")),
+          "m1lash-voice-fl-v1": ("voice_fl", Path("C:/M1lash/private/voice_ref_fish_lera"))}
 M = Path("C:/M1lash/models")
 LANGS = {"ru": "Russian", "en": "English"}
 RULES = Path(__file__).resolve().parents[1] / "tools" / "voice" / "pronunciation_rules.json"

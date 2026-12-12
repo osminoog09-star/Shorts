@@ -1,0 +1,6 @@
+{"job_id":"kondey_lera","speaker":"voice_fl","voice_id":"m1lash-voice-fl-v1","language":"ru","utterances":[
+ {"id":"l1","text":"Кто включил Антарктиду?!","rate":1.02,"asr_text_aliases":["Кто включил Антарктиду?"]},
+ {"id":"l2","text":"У меня пальцы не печатают!","rate":1.02,"asr_text_aliases":["У меня пальцы не печатают."]},
+ {"id":"l3","text":"А у меня отвёртка.","rate":1.0,"asr_text_aliases":["А у меня отвертка."]},
+ {"id":"l4","text":"Зато теперь честно. Всем плохо.","rate":1.0,"asr_text_aliases":["Зато теперь честно, всем плохо."]}
+]}

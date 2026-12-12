@@ -1,0 +1,7 @@
+{"job_id":"mama_den","speaker":"voice_fn","voice_id":"m1lash-voice-fn-v1","language":"ru","utterances":[
+ {"id":"d1","text":"Мама. По видео. Опять.","rate":1.0,"asr_text_aliases":["Мама, по видео, опять.","Мама по видео опять."]},
+ {"id":"d2","text":"Мам, я вижу только лоб.","rate":1.0,"asr_text_aliases":["Мам, я вижу только лоб"]},
+ {"id":"d3","text":"Мам, это ты.","rate":1.0,"asr_text_aliases":["Мам это ты."]},
+ {"id":"d4","text":"Мам, это люстра.","rate":1.0,"asr_text_aliases":["Мам это люстра."]},
+ {"id":"d5","text":"Красную кнопку нажми!","rate":1.0,"asr_text_aliases":["Красную кнопку нажми."]}
+]}
