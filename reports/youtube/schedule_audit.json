@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-11T23:47:22.237342+00:00",
-  "count": 70,
+  "checked_at": "2026-12-12T22:32:12.181957+00:00",
+  "count": 73,
   "problems": [
     {
       "slug": "ai_bureaucracy_claude",
@@ -888,8 +888,8 @@
       "receipt_publish_at": "2026-12-12T08:00:00Z",
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-12T08:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Османская империя на карте: как пограничное княжество взяло Константинополь и продержалось 600 лет",
       "upload_status": "processed",
       "rejection": null
@@ -988,6 +988,32 @@
       "rejection": null
     },
     {
+      "slug": "mult_kondey",
+      "video_id": "pHkopaJbQDs",
+      "receipt": "scheduled",
+      "receipt_publish_at": null,
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-18T12:00:00Z",
+      "title": "Когда в офисе один кондиционер на двоих 🥶🔥 #shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
+      "slug": "mult_mama",
+      "video_id": "yH6Alhu7OnI",
+      "receipt": "scheduled",
+      "receipt_publish_at": null,
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-17T12:00:00Z",
+      "title": "Когда мама звонит по видео 💀 #shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
       "slug": "mult_minutka_20261214",
       "video_id": "tJ3kp_GwDbs",
       "receipt": "scheduled",
@@ -1010,6 +1036,19 @@
       "live_privacy": "public",
       "live_publishAt": null,
       "title": "Колонка разучилась врать. Зря 💀 #shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
+      "slug": "mult_proezd",
+      "video_id": "Fha9NKFcUyw",
+      "receipt": "scheduled",
+      "receipt_publish_at": null,
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-19T08:00:00Z",
+      "title": "Когда сел возле водителя маршрутки 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
     },
