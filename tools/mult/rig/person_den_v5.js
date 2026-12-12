@@ -162,7 +162,7 @@ export function drawPerson(g, o) {
   const talk = Math.max(0, Math.min(1, o.talk || 0));
   if (talk > 0.08 && ex !== 'happy' && ex !== 'surprised' && ex !== 'scared') {
     const up = ex === 'angry' || ex === 'sad' || ex === 'worried' ? 0.06 : -0.04;
-    openMouth(() => { g.beginPath(); g.moveTo(R * 0.36, R * (0.62 + up)); g.quadraticCurveTo(R * 0.6, R * (0.56 - up), R * 0.84, R * (0.6 + up)); g.quadraticCurveTo(R * 0.62, R * (0.66 + 0.32 * talk), R * 0.36, R * (0.62 + up)); g.closePath(); }, R * 0.66, talk > 0.5 ? [R * 0.6, R * (0.68 + 0.3 * talk)] : null); }
+    openMouth(() => { g.beginPath(); g.moveTo(R * 0.36, R * (0.62 + up)); g.quadraticCurveTo(R * 0.6, R * (0.56 - up), R * 0.84, R * (0.6 + up)); g.quadraticCurveTo(R * 0.62, R * (0.66 + 0.55 * talk), R * 0.36, R * (0.62 + up)); g.closePath(); }, R * 0.66, talk > 0.5 ? [R * 0.6, R * (0.68 + 0.42 * talk)] : null); }
   else if (ex === 'scared') openMouth(() => { g.beginPath(); g.moveTo(R * 0.36, R * 0.62); g.lineTo(R * 0.86, R * 0.58); g.lineTo(R * 0.84, R * 0.86); g.quadraticCurveTo(R * 0.6, R * 0.8, R * 0.38, R * 0.9); g.closePath(); }, R * 0.7, null);
   else if (ex === 'smirk') { g.beginPath(); g.moveTo(R * 0.4, R * 0.7); g.quadraticCurveTo(R * 0.64, R * 0.72, R * 0.86, R * 0.5); g.stroke(); g.beginPath(); g.moveTo(R * 0.83, R * 0.46); g.quadraticCurveTo(R * 0.9, R * 0.5, R * 0.86, R * 0.57); g.stroke(); }
   else if (ex === 'happy') openMouth(() => { g.beginPath(); g.moveTo(R * 0.3, R * 0.5); g.quadraticCurveTo(R * 0.6, R * 1.02, R * 0.9, R * 0.46); g.quadraticCurveTo(R * 0.6, R * 0.58, R * 0.3, R * 0.5); g.closePath(); }, R * 0.6, [R * 0.6, R * 0.86]);

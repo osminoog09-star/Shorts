@@ -3,7 +3,7 @@ story/plan.json: {"voice_dir": "C:/M1lash/Работа/2d/<slug>/voice" | "voice
                   "shots": [{"id": "s01", "line": "l1", "tail": 0.3, "min": 2.0, "in": {...}, "sfx": [...], "amb": {...}},
                             {"id": "s02", "dur": 2.3, ...}, ...]}
 A line shot lasts lead + speech + tail (at least "min"); a silent shot lasts "dur".
-Writes input/voiceover.wav, timeline/words.json + sentences.json (whisper words spread over the script text),
+Writes input/voiceover.wav, timeline/words.json + sentences.json + mouth.json (lip-sync per speaker) (whisper words spread over the script text),
 story/shots.json and config.json duration.  Usage: python -X utf8 tools/mult/layout.py 2d-video/projects/<slug>"""
 import json, os, re, subprocess, sys, tempfile, wave
 from pathlib import Path
@@ -30,7 +30,7 @@ for sh in plan["shots"]:
         a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(u["_dir"] / u["source_file"]), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                                          capture_output=True, check=True).stdout, dtype=np.int16).astype(np.float32)
         idx = np.where(np.abs(a) > 300)[0]; a = a[max(0, idx[0] - int(0.03 * SR)):idx[-1] + int(0.06 * SR)]
-        t0 = t + (sh.get("lead", lead)); clips.append((t0, a))
+        t0 = t + (sh.get("lead", lead)); clips.append((t0, a, u["speaker"]))
         tmp = os.path.join(tempfile.gettempdir(), f"lay_{P.name}_{k}.wav")
         w = wave.open(tmp, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.astype(np.int16).tobytes()); w.close()
         segs, _ = m.transcribe(tmp, language=lang, word_timestamps=True, beam_size=5, condition_on_previous_text=False)
@@ -48,8 +48,24 @@ for sh in plan["shots"]:
         d = sh["dur"]; print(f"{sh['id']} silent: {t:.2f}-{t + d:.2f}")
     t += d; s["end"] = round(t, 3); shots.append(s)
 DUR = round(t, 2); out = np.zeros(int(DUR * SR) + SR, np.float32)
-for t0, a in clips:
+for t0, a, _ in clips:
     i = int(t0 * SR); out[i:i + len(a)] += a
+# lip-sync: per-speaker mouth opening 0..1 at 30 fps from the take's loudness (fast open, slower close, 95th pct = fully open)
+FPS = 30; nf = int(DUR * FPS) + 2; tracks = {}
+for t0, a, spk in clips:
+    hop = SR // FPS; n = len(a) // hop
+    if n < 2: continue
+    rms = np.sqrt(np.mean((a[:n * hop].reshape(n, hop) / 32768.0) ** 2, axis=1))
+    tr = tracks.setdefault(spk, {"env": np.zeros(nf, np.float32), "ref": []}); f0 = int(round(t0 * FPS))
+    seg = tr["env"][f0:f0 + n]; tr["env"][f0:f0 + len(seg)] = np.maximum(seg, rms[:len(seg)]); tr["ref"].append(rms)
+mouth = {}
+for spk, tr in tracks.items():
+    ref = float(np.percentile(np.concatenate(tr["ref"]), 95)) or 1.0; gate = ref * 0.12
+    x = np.clip((tr["env"] - gate) / (ref - gate), 0, 1); y = np.zeros_like(x); v = 0.0
+    for i, xi in enumerate(x):
+        v = v + (xi - v) * (0.75 if xi > v else 0.35); y[i] = v
+    mouth[spk] = [round(float(q), 2) for q in y]
+(P / "timeline/mouth.json").write_text(json.dumps({"fps": FPS, "tracks": mouth}), encoding="utf-8")
 o = np.clip(out[:int(DUR * SR)], -32768, 32767).astype(np.int16)
 w = wave.open(str(P / "input/voiceover.wav"), "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(o.tobytes()); w.close()
 (P / "timeline/words.json").write_text(json.dumps({"source": "whisper-word-timestamps", "words": words}, ensure_ascii=False, indent=1), encoding="utf-8")
