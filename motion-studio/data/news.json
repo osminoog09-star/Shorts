@@ -1,12 +1,93 @@
 {
   "status": "success",
-  "updated_at": "2026-12-11T23:29:25.201275Z",
-  "last_attempt_at": "2026-12-11T23:29:25.201275Z",
+  "updated_at": "2026-12-12T22:09:12.242435Z",
+  "last_attempt_at": "2026-12-12T22:09:12.242435Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "448c1ad557ea839cd7",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T20:50:56Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6cdfccfe5e211bc722",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-12T19:13:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "fc7346e1d133e05a00",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T18:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "2137846223283e0704",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T17:27:55Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "145f5dd3b2f3ae577d",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-12T17:24:57Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b5b044b81491a26eb5",
+      "title": "For sale: Custom space program, ready to launch",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-12T12:11:14Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a9c456a3b56e835a63",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-12T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4585ec5ff7b7e2383e",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-12T11:00:57Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6913132630c2d33749",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-12T00:11:21Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "bf81f85f80fb016343",
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -644,87 +725,6 @@
       "category": "ai",
       "source": "MIT AI",
       "published_at": "2026-12-09T22:15:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0f8bbf9f837822f216",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-09T21:58:09Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d9f63f834e6821935c",
-      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T21:49:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f077a696d1648fe989",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-09T21:48:56Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9828fffcb5442a4609",
-      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T21:29:30Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "943c5e21e1fbae6d51",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-09T21:17:22Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "602e2687e6bc14b6be",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T21:15:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a4c5559d526e7bc464",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-09T20:53:13Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8929f90f1c57e8480f",
-      "title": "Google will spin up quantum computer at MIT in 2028",
-      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T20:36:12Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "67e604f6a0536142b8",
-      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T20:25:04Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
