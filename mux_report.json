@@ -1,0 +1,19 @@
+{
+  "out": "hleb_kassir_ru.mp4",
+  "body": "videos/hleb_kassir_body.mp4",
+  "lines": [
+    {
+      "id": "k1",
+      "at": 18.12,
+      "text": "И пакетик.",
+      "asr_text": "и пакетик.",
+      "asr_similarity": 1.0,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/k1.wav"
+    }
+  ],
+  "owner_hearing": "pending"
+}
