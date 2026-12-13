@@ -1,12 +1,62 @@
 {
-  "status": "success",
-  "updated_at": "2026-12-12T22:09:12.242435Z",
-  "last_attempt_at": "2026-12-12T22:09:12.242435Z",
-  "feeds_ok": 7,
-  "feeds_failed": 0,
-  "errors": [],
+  "status": "partial",
+  "updated_at": "2026-12-13T21:33:18.837097Z",
+  "last_attempt_at": "2026-12-13T21:33:18.837097Z",
+  "feeds_ok": 6,
+  "feeds_failed": 1,
+  "errors": [
+    {
+      "source": "NASA Technology",
+      "error_type": "HTTPError"
+    }
+  ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "147ee710fd9342b7d3",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-13T19:33:17Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c10962271c1e4b9532",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-13T16:59:26Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5c4642ceada7907084",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-13T16:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "2cc31cfc7885057699",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-13T15:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "827ef607c600fa1672",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-13T12:05:14Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "448c1ad557ea839cd7",
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -680,51 +730,6 @@
       "category": "ai",
       "source": "The Verge AI",
       "published_at": "2026-12-09T23:19:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "850204c7f1439894e4",
-      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T23:04:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5bbdcb7ea144f6eb64",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-09T22:26:39Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f2944333fc3d4fb90a",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-09T22:19:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "dc248464b454064943",
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-09T22:18:23Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f2c9b733f7560e35aa",
-      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-12-09T22:15:00Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
