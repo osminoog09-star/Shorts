@@ -1,0 +1,56 @@
+name: Northlight • Reviewed YouTube delivery
+# Scoped to studio branch. No cron, pull request execution or unattended backfill.
+on:
+  push:
+    branches: ['northlight/studio-releases-20261213']
+    paths: ['requests/northlight/*.json']
+permissions:
+  contents: write
+concurrency:
+  group: m1lash-reviewed-ru
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.repository == 'osminoog09-star/Shorts' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            scripts
+            publishing
+            requests/northlight
+            tools/voice
+            videos/.gitkeep
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate single request and prevent reruns
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "$BEFORE"
+          mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- requests/northlight/)
+          test "${#requests[@]}" = 1
+          [[ "${requests[0]}" =~ ^requests/northlight/[a-z0-9_]+\.json$ ]]
+          echo "NL_REQUEST=${requests[0]}" >> "$GITHUB_ENV"
+          git config user.name "M1lash Studio"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python -m pip install -q 'requests>=2.32,<3'
+      - name: Verify private media, current channel calendar and approved action
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_RU: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RU }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/northlight_delivery.py
+      - name: Clean up untracked media
+        if: always()
+        run: rm -rf -- "$RUNNER_TEMP/nl-publish"
