@@ -1,10 +1,13 @@
 {
-  "status": "uploaded",
+  "status": "scheduled",
   "manifest": "publishing/queue/mult_operator.json",
   "manifest_sha256": "dd8c8fcd7465b4196635d51b94f4ec658cdb649ec394c8d48db6d5bf26ece6dd",
   "channel": "ru",
-  "publish_at_utc": null,
+  "publish_at_utc": "2026-12-20T08:00:00Z",
   "note": "A reserved attempt must NEVER be automatically retried.",
   "video_id": "1xl5gE08WmU",
-  "video_url": "https://youtu.be/1xl5gE08WmU"
+  "video_url": "https://youtu.be/1xl5gE08WmU",
+  "privacy_status": "private",
+  "schedule_confirmed_at": "2026-12-13T15:55:15.780988+00:00",
+  "schedule_request_id": null
 }
