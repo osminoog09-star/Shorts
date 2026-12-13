@@ -310,7 +310,7 @@
   "thumbnail": null,
   "playlist": null
  },
- "974gLr22T7Y": {
+ "acFeTNEQ8s8": {
   "project": "kansai_en",
   "duration_s": 35.3,
   "fps": 24,
@@ -370,11 +370,11 @@
    }
   ],
   "receipt": "en_kansai_20261215.json",
-  "voice": "studio voice E, language en",
-  "source_note": "2d-video/projects/kansai_en, tools/en_mirror/specs/kansai.json; check PASS; 35.3 s; 8.3 MB",
+  "voice": "studio voice E en, ASR PASS",
+  "source_note": "2d-video/projects/kansai_en (35.3 s, -13.0 LUFS, 0 FAIL",
   "hook_rules": null,
   "thumbnail": null,
-  "playlist": "M1lash Cartoons"
+  "playlist": null
  },
  "kGnEG6Qw32Y": {
   "project": "kolobok_en",
@@ -1023,6 +1023,72 @@
   "thumbnail": null,
   "playlist": "Инженерные парадоксы"
  },
+ "YuagSX8vNCc": {
+  "project": "kansai",
+  "duration_s": 33.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 3.36,
+  "sets": [],
+  "sfx_cues": 18,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "l1",
+   "scene": null,
+   "end": 3.377
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Этот аэропорт тонет. Зачем ему домкраты?"
+   },
+   {
+    "t": 3.43,
+    "text": "Кансай в Японии построили на искусственном острове посреди залива."
+   },
+   {
+    "t": 7.57,
+    "text": "А под островом мягкая морская глина. Под таким весом она сжимается."
+   },
+   {
+    "t": 12.4,
+    "text": "И оседает до сих пор."
+   },
+   {
+    "t": 14.16,
+    "text": "С открытия он опустился почти на четыре метра."
+   },
+   {
+    "t": 17.11,
+    "text": "Но терминал не ломается. Почему?"
+   },
+   {
+    "t": 19.69,
+    "text": "Его колонны можно поднимать домкратом."
+   },
+   {
+    "t": 22.23,
+    "text": "Колонна просела сильнее соседних? Её поднимают и подкладывают стальную пластину."
+   },
+   {
+    "t": 28.08,
+    "text": "Как шкаф на кривом полу."
+   },
+   {
+    "t": 29.88,
+    "text": "Только у этого шкафа девятьсот ножек."
+   }
+  ],
+  "receipt": "ip_kansai_20261215.json",
+  "voice": "studio voice E ru, ASR PASS (l1,l4,l7,l8,l10 переозвучены 11.12",
+  "source_note": "2d-video/projects/kansai (33.6 s, -12.7 LUFS, 0 FAIL; фактчек Codex 11.12; аудит 11.12 A3",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Инженерные парадоксы"
+ },
  "8tgfdmN4Zxo": {
   "project": "lab_lift",
   "duration_s": 21.3,
@@ -1338,6 +1404,130 @@
   "thumbnail": "custom thumb_k_18.1.jpg (Колобок в шоке, «С твоей смертью?!»)",
   "playlist": "Мультики M1lash"
  },
+ "pHkopaJbQDs": {
+  "project": "kondey",
+  "duration_s": 24.3,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 11,
+  "avg_shot_s": 2.21,
+  "sets": [],
+  "sfx_cues": 9,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "d1",
+   "scene": null,
+   "end": 2.4
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Плюс двадцать восемь. Я таю."
+   },
+   {
+    "t": 3.85,
+    "text": "Кто включил Антарктиду?!"
+   },
+   {
+    "t": 6.2,
+    "text": "Я тут сварюсь!"
+   },
+   {
+    "t": 7.44,
+    "text": "У меня пальцы не печатают!"
+   },
+   {
+    "t": 12.31,
+    "text": "Всё. Пульт теперь у меня."
+   },
+   {
+    "t": 14.73,
+    "text": "А у меня отвёртка."
+   },
+   {
+    "t": 18.1,
+    "text": "Ты что сделала?"
+   },
+   {
+    "t": 19.37,
+    "text": "Зато теперь честно. Всем плохо."
+   }
+  ],
+  "receipt": "mult_kondey.json",
+  "voice": "Fish voices (owner 12.12): DEN fn + Лера fl, TTS_ASR_PASS",
+  "source_note": "2d-video/projects/kondey (24.3 s, -13.4 LUFS, check.py 0 FAIL, look.py viewed); upload copy kondey_up.mp4",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Мультики M1lash"
+ },
+ "yH6Alhu7OnI": {
+  "project": "mama",
+  "duration_s": 31.6,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 12,
+  "avg_shot_s": 2.63,
+  "sets": [],
+  "sfx_cues": 7,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": "d1",
+   "scene": null,
+   "end": 2.559
+  },
+  "script": [
+   {
+    "t": 0.05,
+    "text": "Мама. По видео. Опять."
+   },
+   {
+    "t": 2.61,
+    "text": "Сынок! Ты меня видишь?"
+   },
+   {
+    "t": 5.31,
+    "text": "Мам, я вижу только лоб."
+   },
+   {
+    "t": 7.24,
+    "text": "А я тебя не вижу. Тут какая-то тётка."
+   },
+   {
+    "t": 11.13,
+    "text": "Мам, это ты."
+   },
+   {
+    "t": 12.43,
+    "text": "Смотри, кто к нам пришёл! Барсик!"
+   },
+   {
+    "t": 15.72,
+    "text": "Мам, это люстра."
+   },
+   {
+    "t": 19.79,
+    "text": "Ну всё, не буду отвлекать. Пока-пока!"
+   },
+   {
+    "t": 25.27,
+    "text": "Красную кнопку нажми!"
+   },
+   {
+    "t": 26.98,
+    "text": "Нажала. Сынок! Ты меня видишь?"
+   }
+  ],
+  "receipt": "mult_mama.json",
+  "voice": "Fish voices (owner 12.12): DEN fn + мама ff, TTS_ASR_PASS",
+  "source_note": "2d-video/projects/mama (31.6 s, -12.4 LUFS, check.py 0 FAIL, look.py viewed); upload copy mama_up.mp4",
+  "hook_rules": null,
+  "thumbnail": null,
+  "playlist": "Мультики M1lash"
+ },
  "tJ3kp_GwDbs": {
   "project": "minutka",
   "duration_s": 23.8,
@@ -1429,6 +1619,56 @@
   "source_note": "2d-video/projects/pravda (гибрид: SDXL-фоны hallway/kitchen/evening + герой кодом), 25 с, check.py 0 fail, -15.4 LUFS; финал",
   "hook_rules": null,
   "thumbnail": "custom thumb_pravda.jpg (кадр 9.6 с, штамп 4/10)",
+  "playlist": "Мультики M1lash"
+ },
+ "Fha9NKFcUyw": {
+  "project": "proezd",
+  "duration_s": 26.8,
+  "fps": 24,
+  "aspect": "9:16",
+  "style": "гибрид: фоны SDXL + люди кодом",
+  "shots": 10,
+  "avg_shot_s": 2.68,
+  "sets": [],
+  "sfx_cues": 8,
+  "captions": true,
+  "music": true,
+  "first_shot": {
+   "line": null,
+   "scene": null,
+   "end": 2.0
+  },
+  "script": [
+   {
+    "t": 2.05,
+    "text": "Передаю. Сотка за двоих."
+   },
+   {
+    "t": 4.35,
+    "text": "С сотни сдачу передай."
+   },
+   {
+    "t": 9.24,
+    "text": "Так. Сотка за двоих, пятьсот за одного, двое по карте..."
+   },
+   {
+    "t": 13.04,
+    "text": "Молодой человек. Где ещё сорок рублей?"
+   },
+   {
+    "t": 17.5,
+    "text": "Я... не знаю."
+   },
+   {
+    "t": 21.08,
+    "text": "Спасибо. Завтра тоже садись сюда."
+   }
+  ],
+  "receipt": "mult_proezd.json",
+  "voice": "Fish voices (owner 12.12): DEN fn + водитель fd, TTS_ASR_PASS",
+  "source_note": "2d-video/projects/proezd (26.8 s, -12.7 LUFS, check.py 0 FAIL, look.py viewed); upload copy proezd_up.mp4",
+  "hook_rules": null,
+  "thumbnail": null,
   "playlist": "Мультики M1lash"
  },
  "gcp9uKUJxcI": {
