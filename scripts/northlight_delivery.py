@@ -96,6 +96,32 @@ def add_playlist(vid):
            json={'snippet':{'playlistId':pid,'resourceId':{'kind':'youtube#video','videoId':vid}}},timeout=50)
     if not r.ok:return 'not_added'
     return 'verified' if api(yt.API+'/playlistItems',token,part='id',playlistId=pid,videoId=vid).get('items') else 'unverified'
+def confirm_playlist():
+    raw=get_file(parent,key+'_scheduled.json',req['receipt_digest'],64000)
+    saved=json.loads(raw)
+    vid=saved['video_id']
+    require(saved.get('source_sha256')==brief['source']['sha256'] and saved.get('channel_id')==yt.RU_ID,'Mismatch with confirmed upload')
+    check=api(yt.API+'/videos',token,part='status,snippet',id=vid)['items'][0]
+    require(check['snippet']['channelId']==yt.RU_ID and check['snippet']['title']==meta['title']
+            and instant(check['status']['publishAt'])==instant(saved['slot']),'Schedule changed')
+    lists=[p for p in page('/playlists',part='snippet',mine='true',maxResults=50)
+      if p['snippet']['channelId']==yt.RU_ID and p['snippet']['title'].strip()==brief.get('playlist')]
+    result='no_unique_match'
+    if len(lists)==1:
+        pid=lists[0]['id']
+        def listed():
+            return any(v.get('contentDetails',{}).get('videoId')==vid for v in page('/playlistItems',part='contentDetails',playlistId=pid,maxResults=50))
+        result='present' if listed() else 'absent'
+        if result=='absent' and req.get('assign_if_missing') is True:
+            r=requests.post(yt.API+'/playlistItems',params={'part':'snippet'},headers={'Authorization':'Bearer '+token},
+                 json={'snippet':{'playlistId':pid,'resourceId':{'kind':'youtube#video','videoId':vid}}},timeout=50)
+            if r.ok:
+                time.sleep(2)
+                result='verified' if listed() else 'pending'
+            else:result='not_added_'+str(r.status_code)
+    save_private({'video_id':vid,'playlist':result,'playlist_id':lists[0]['id'] if len(lists)==1 else None,
+                  'slot':saved['slot'],'privacy':check['status']['privacyStatus']},'playlist')
+
 def deliver():
     require(req.get('action')=='schedule_reviewed' and date.isoformat()==req.get('expected_slot') and req.get('sha256')==brief['source']['sha256'],'Mismatch with exact release request')
     require(not yt.receipt_path(fmanifest).exists() and not fmanifest.exists(),'A previous manifest already exists')
@@ -160,6 +186,9 @@ if __name__=='__main__':
     token=yt.token_for('ru')
     yt.verify_channel(token,yt.RU_ID)
     fmanifest=yt.QUEUE/(key+'.json')
+    if req['action']=='confirm_playlist':
+        confirm_playlist()
+        sys.exit(0)
     date,count=calendar()
     if req['action']=='inspect':
         save_private(dict(first=date.isoformat(),checked=count,channel=yt.RU_ID),'inspection')
