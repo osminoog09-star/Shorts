@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-12T22:32:12.181957+00:00",
-  "count": 73,
+  "checked_at": "2026-12-13T21:59:38.259408+00:00",
+  "count": 75,
   "problems": [
     {
       "slug": "ai_bureaucracy_claude",
@@ -1027,6 +1027,19 @@
       "rejection": null
     },
     {
+      "slug": "mult_operator",
+      "video_id": "1xl5gE08WmU",
+      "receipt": "scheduled",
+      "receipt_publish_at": "2026-12-20T08:00:00Z",
+      "queue": null,
+      "queue_slot": null,
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-20T08:00:00Z",
+      "title": "Когда пытаешься дозвониться до живого человека в банке 💀 #shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
       "slug": "mult_pravda_20261204",
       "video_id": "O0b2N1XgsIM",
       "receipt": "scheduled",
@@ -1098,8 +1111,8 @@
       "receipt_publish_at": null,
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-13T08:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Друг «уже выходит» 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
@@ -1114,6 +1127,19 @@
       "live_privacy": "public",
       "live_publishAt": null,
       "title": "Зарплата каждую минуту. Сначала было круто 💀 #shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
+      "slug": "nl_taxi_02_124b400f",
+      "video_id": "aXtWq15x2iY",
+      "receipt": "scheduled",
+      "receipt_publish_at": "2026-12-16T10:00:00Z",
+      "queue": "scheduled",
+      "queue_slot": "2026-12-16T12:00:00+02:00",
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-16T10:00:00Z",
+      "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
       "upload_status": "processed",
       "rejection": null
     },
