@@ -1,0 +1,127 @@
+name: Northlight • Private studio dialogue
+# Reusable 5-voice studio batch. Only approved private input under voice_out.
+on:
+  push:
+    branches: ['northlight/voice-studio-20261213']
+    paths: ['jobs/northlight/*.json']
+  workflow_dispatch:
+    inputs:
+      job_path:
+        description: 'jobs/northlight/<id>.json'
+        type: string
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: northlight-studio-private
+  cancel-in-progress: false
+jobs:
+  synthesize:
+    if: github.repository == 'osminoog09-star/Shorts' && github.ref == 'refs/heads/northlight/voice-studio-20261213'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      HF_HOME: ${{ github.workspace }}/.hf-public-models
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      DO_NOT_TRACK: '1'
+      GRADIO_ANALYTICS_ENABLED: 'False'
+      TOKENIZERS_PARALLELISM: 'false'
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TRANSFORMERS_NO_ADVISORY_WARNINGS: '1'
+      JOB_FILE: ${{ inputs.job_path }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            tools/voice
+            jobs/northlight
+      - name: Resolve exactly one new voice job for Northlight
+        if: github.event_name == 'push'
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          # Single-commit pushes only; fail closed on multi-commit pushes or missing base.
+          test "$(git rev-parse HEAD^ )" = "$BEFORE_SHA" || { echo '::error::Automatic voice jobs require one commit per push'; exit 1; }
+          mapfile -t added < <(git diff --name-only --diff-filter=A "$BEFORE_SHA" HEAD -- jobs/northlight/)
+          test "${#added[@]}" -eq 1 || { echo '::error::Expected exactly one newly added voice job; use manual dispatch for edits'; exit 1; }
+          [[ "${added[0]}" =~ ^jobs/northlight/[a-zA-Z0-9_-]+\.json$ ]] || { echo '::error::Invalid voice job path'; exit 1; }
+          printf 'JOB_FILE=%s\n' "${added[0]}" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Validate job and fetch private studio bundle
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: python scripts/northlight_tts.py fetch
+      - name: Prepare FFmpeg and CPU-only PyTorch (never use paid TTS API)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg sox libsox-fmt-all
+          python -m pip install --upgrade -q pip
+          python -m pip install -q --index-url https://download.pytorch.org/whl/cpu 'torch==2.9.1' 'torchaudio==2.9.1'
+          python -m pip install -q 'qwen-tts==0.1.1' 'transformers==4.57.3' 'accelerate==1.12.0' 'soundfile==0.14.0' 'huggingface-hub==0.36.2' 'faster-whisper==1.2.1'
+          python - <<'PY'
+          from importlib.metadata import version
+          for name in ('qwen-tts','torch','transformers','faster-whisper'):
+            print(name,version(name))
+          PY
+      - name: Cache PUBLIC Qwen/Whisper model weights only (not reference/embedding)
+        uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/.hf-public-models
+          key: denis-voice-qwen3-1p7b-base-and-whisper-small-20261105-v2
+      - name: Download PUBLIC Qwen3-TTS 1.7B Base to cached HF_HOME
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from huggingface_hub import snapshot_download
+          from pathlib import Path
+          import os
+          repo='Qwen/Qwen3-TTS-12Hz-1.7B-Base'
+          folder=snapshot_download(repo_id=repo)
+          if not (Path(folder)/'config.json').is_file():
+            raise SystemExit('BLOCKED: missing Qwen3-TTS model config')
+          print('Public model snapshot loaded, no owner voice assets in cache')
+          with open(os.environ['GITHUB_ENV'],'a') as out:
+            out.write('QWEN_LOCAL_PATH='+folder+'\n')
+          PY
+      - name: Pre-download PUBLIC faster-whisper small (CTranslate2) for offline ASR
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from huggingface_hub import snapshot_download
+          from pathlib import Path
+          import os
+          repo = 'Systran/faster-whisper-small'
+          folder = snapshot_download(repo_id=repo)
+          if not (Path(folder)/'model.bin').is_file():
+              raise SystemExit('BLOCKED: public faster-whisper-small CTranslate2 model.bin absent')
+          print('PUBLIC ASR model cached before private inference (no voice data in model cache)')
+          with open(os.environ['GITHUB_ENV'],'a') as out:
+              out.write('WHISPER_LOCAL_PATH='+folder+'\n')
+          PY
+      - name: Synthesize approved dialogue locally on CPU
+        env:
+          HF_HUB_OFFLINE: '1'
+          TRANSFORMERS_OFFLINE: '1'
+        run: python scripts/northlight_tts.py synth
+      - name: Write WAV takes to private studio output only
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: python scripts/northlight_tts.py save
+      - name: Clear temporary audio
+        if: always()
+        run: rm -rf -- "$RUNNER_TEMP/northlight-private"
