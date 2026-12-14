@@ -1,0 +1,15 @@
+{
+  "status": "published",
+  "manifest": "publishing/queue/nl_luna_3d_d0a46c9d.json",
+  "channel": "ru",
+  "video_id": "2fyUg2NkvP0",
+  "video_url": "https://youtube.com/shorts/2fyUg2NkvP0",
+  "source_sha256": "d0a46c9da72caea37662886df32f37f504e474827d57b64982532eba1f974d3d",
+  "privacy_status": "public",
+  "upload_status": "processed",
+  "published_at_utc": "2026-12-14T06:34:24Z",
+  "publish_at_utc": null,
+  "confirmed_at": "2026-12-14T06:34:30.753666+00:00",
+  "playlist": "verified",
+  "note": "Already public. Do not upload again."
+}
