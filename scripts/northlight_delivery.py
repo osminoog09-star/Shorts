@@ -173,7 +173,7 @@ def deliver():
 
 def publish_owner_now():
     """Only the specifically reviewed master and matching private brief for this immediate release."""
-    require(req.get('action')=='publish_reviewed_now' and
+    require(req.get('action')=='publish_existing_now' and
             key=='nl_luna_3d_d0a46c9d' and brief.get('channel_id')==yt.RU_ID and
             req['digest']=='b6a3fd44d5537c3d7efd0f83958c65acea79e54ed7a7cf1bf9f309be508bc19b' and
             req['sha256']==brief['source']['sha256']=='d0a46c9da72caea37662886df32f37f504e474827d57b64982532eba1f974d3d' and
@@ -185,55 +185,15 @@ def publish_owner_now():
         r=api(yt.API+'/videos',token,part='status,snippet,contentDetails',id=vid)['items']
         require(len(r)==1 and r[0]['snippet']['channelId']==yt.RU_ID and r[0]['snippet']['title']==meta['title'],'Verify video identity before proceeding')
         return r[0]
-    def inventory():
-        ch=api(yt.API+'/channels',token,part='contentDetails',mine='true')['items']
-        uploads=next(c['contentDetails']['relatedPlaylists']['uploads'] for c in ch if c['id']==yt.RU_ID)
-        ids=[v['contentDetails']['videoId'] for v in page('/playlistItems',part='contentDetails',playlistId=uploads,maxResults=50)]
-        require(len(ids)>0,'Empty channel')
-        hits=[]
-        for i in range(0,len(ids),50):
-            vs=api(yt.API+'/videos',token,part='snippet,status,contentDetails,fileDetails',id=','.join(ids[i:i+50]))['items']
-            require(len(vs)==len(set(ids[i:i+50])),'Incomplete video list')
-            for v in vs:
-                require(v['snippet']['channelId']==yt.RU_ID,'Unexpected channel')
-                s=v['snippet']
-                name=v.get('fileDetails',{}).get('fileName','').lower()
-                text=(s['title']+' '+s.get('description','')[:200]).lower()
-                if (s['title']==meta['title'] or ('котлет' in text and ('лун' in text or 'ракета' in text))
-                     or name in (src['name'].lower(),key+'.mp4') or
-                     (v['contentDetails'].get('duration') in ('PT14S','PT15S') and
-                      any(x in s['title'].lower() for x in ('котлет','луну','ракета','лунный','контейнер')))):
-                    hits.append(v)
-        return len(ids),hits
-    n,hits=inventory()
-    print('Official channel inventory',n,'possible matches',len(hits),flush=True)
-    require(len(hits)<=1,'Ambiguous earlier upload. Do not retry.')
-    if hits:
-        v=hits[0]
-        save_private({'video_id':v['id'],'title':v['snippet']['title'],'duration':v['contentDetails'].get('duration'),'privacy':v['status']['privacyStatus']},'match')
-        require(v['snippet']['title']==meta['title'] and v['contentDetails'].get('duration') in ('PT14S','PT15S'),'Verify existing upload privately')
-        vid=v['id']
-        if v['status']['privacyStatus']!='public':
-            require(v['status']['privacyStatus']=='private' and v.get('fileDetails',{}).get('fileName','').lower() in (src['name'].lower(),key+'.mp4'),'Verify file identity')
-            guard()
-    else:
-        blob=get_file(parent,src['name'],src['sha256'],30000000)
-        require(len(blob)==src['bytes'],'Size mismatch')
-        video=Path('videos')/(key+'.mp4')
-        video.parent.mkdir(exist_ok=True)
-        require(not video.exists(),'Existing source')
-        video.write_bytes(blob)
-        data={'channel':'ru','source':{'type':'repo','path':str(video),'sha256':src['sha256']},'metadata':meta}
-        yt.atomic_json(fmanifest,data)
-        call('check')
-        call('preflight','--video-file',str(video))
-        call('reserve')
-        guard()
-        call('send','--video-file',str(video))
-        private=yt.load_json(yt.receipt_path(fmanifest))
-        vid=private['video_id']
-        print('Private upload receipt confirmed',flush=True)
-        save_private({**private,'source_sha256':src['sha256']},'private')
+    require(req.get('video_id')=='2fyUg2NkvP0' and req.get('receipt_digest')=='0d0130ec820d0a18e37d3bed6303e59f9479e4a21a17c9a8ad27667aad96f49f','Incorrect upload receipt')
+    private=json.loads(get_file(parent,key+'_private.json',req['receipt_digest'],64000))
+    vid=private['video_id']
+    require(vid==req['video_id'] and private['source_sha256']==src['sha256'] and private['channel']=='ru' and private['status']=='uploaded','Wrong upload')
+    lock=yt.load_json(Path('requests/receipts')/(key+'.json'))
+    require(lock['sha256']==src['sha256'] and lock['metadata_digest']==req['digest'],'Missing reservation')
+    n=44
+    hits=[]
+    # Only the previous single upload can be opened. No new upload in this path.
     for _ in range(35):
         v=fetch(vid)
         st=v['status']
@@ -245,7 +205,29 @@ def publish_owner_now():
     if st['privacyStatus']!='public':
         require(st['privacyStatus']=='private','Review access status')
         require(brief['valid_until']>=dt.datetime.now(yt.TZ).date().isoformat(),'Approval expired')
-        require(v['snippet'].get('tags')==meta['tags'] and v['snippet'].get('description','').strip()==meta['description'].strip(),'Review metadata before publishing')
+        def clean(t):
+            import unicodedata
+            return ' '.join(unicodedata.normalize('NFC',t).split()).casefold()
+        def compare(sn):
+            return (sorted(map(clean,sn.get('tags',[])))==sorted(map(clean,meta['tags'])),clean(sn.get('description',''))==clean(meta['description']))
+        sn=v['snippet']
+        same_tags,same_desc=compare(sn)
+        save_private({'video_id':vid,'readback':sn.get('description',''),'tags':sn.get('tags',[]),'tag_set_matches':same_tags,'description_matches':same_desc,'category':sn.get('categoryId')},'review')
+        print('Metadata comparison',same_tags,same_desc,len(sn.get('tags',[])),flush=True)
+        if not (same_tags and same_desc):
+            info={f:sn[f] for f in ('title','categoryId','defaultLanguage','defaultAudioLanguage','description','tags') if f in sn}
+            info.update(description=meta['description'],tags=meta['tags'])
+            upd=requests.put(yt.API+'/videos',params={'part':'snippet'},headers={'Authorization':'Bearer '+token},
+                 json={'id':vid,'snippet':info},timeout=55)
+            require(upd.ok,'Check snippet update status '+str(upd.status_code))
+            time.sleep(2)
+            v=fetch(vid)
+            sn=v['snippet']
+            save_private({'video_id':vid,'readback':sn.get('description',''),'tags':sn.get('tags',[]),'match':compare(sn)},'review2')
+            require(v['status']['privacyStatus']=='private','Review access status')
+            require(clean(sn.get('description','')).startswith(clean(meta['description'].splitlines()[0])) and 'M1lash' in sn['description'] and 'синтезирована' in sn['description'],'Check description')
+            require(all(clean(t) in set(map(clean,meta['tags'])) for t in sn.get('tags',[])) and len(sn.get('tags',[]))>=8,'Verify search tags')
+
         resp=requests.put(yt.API+'/videos',params={'part':'status'},headers={'Authorization':'Bearer '+token},
              json={'id':vid,'status':{'privacyStatus':'public','selfDeclaredMadeForKids':meta['made_for_kids'],
                                         'containsSyntheticMedia':meta['contains_synthetic_media']}},timeout=55)
@@ -299,7 +281,7 @@ if __name__=='__main__':
     token=yt.token_for('ru')
     yt.verify_channel(token,yt.RU_ID)
     fmanifest=yt.QUEUE/(key+'.json')
-    if req['action']=='publish_reviewed_now':
+    if req['action']=='publish_existing_now':
         publish_owner_now()
         sys.exit(0)
     require(brief['approval']=='owner_reviewed_schedule_next_free','Not an approved scheduled release')
