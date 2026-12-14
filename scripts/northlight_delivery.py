@@ -189,7 +189,7 @@ def publish_owner_now():
     private=json.loads(get_file(parent,key+'_private.json',req['receipt_digest'],64000))
     vid=private['video_id']
     require(vid==req['video_id'] and private['source_sha256']==src['sha256'] and private['channel']=='ru' and private['status']=='uploaded','Wrong upload')
-    lock=yt.load_json(Path('requests/receipts')/(key+'.json'))
+    lock=json.loads(subprocess.check_output(['git','show','HEAD:requests/receipts/'+key+'.json']))
     require(lock['sha256']==src['sha256'] and lock['metadata_digest']==req['digest'],'Missing reservation')
     n=44
     hits=[]
