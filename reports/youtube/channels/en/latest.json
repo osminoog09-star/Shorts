@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-12",
+  "end": "2026-12-13",
   "videos": {
     "25qHUYfqBm4": {
       "video": "25qHUYfqBm4",
@@ -226,8 +226,8 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-14",
-  "fetched_at": "2026-12-13T22:57:16.991103+00:00",
+  "snapshot_date": "2026-12-15",
+  "fetched_at": "2026-12-15T03:50:34.802009+00:00",
   "inventory": [
     {
       "video_id": "pCrWFtayaqo",
@@ -490,7 +490,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-12",
+    "end": "2026-12-13",
     "retention": {
       "pCrWFtayaqo": [],
       "cFHa8ibwxL0": [],
@@ -532,7 +532,7 @@
       }
     ],
     "errors": {
-      "subscribed_status": 500
+      "subscribed_status": 400
     }
   }
 }
