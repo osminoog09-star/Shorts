@@ -1,5 +1,5 @@
 {
-  "status": "scheduled",
+  "status": "published",
   "manifest": "publishing/queue/nl_taxi_02_124b400f.json",
   "manifest_sha256": "f3329d38c6eb93087b64ee417e590e1c1447213042415253e87cf5895447da50",
   "channel": "ru",
@@ -8,11 +8,12 @@
   "video_id": "aXtWq15x2iY",
   "video_url": "https://youtu.be/aXtWq15x2iY",
   "source_sha256": "124b400f52b033534290f54e2e46719f705fc2421442199899d7b89d581809dc",
-  "privacy_status": "private",
+  "privacy_status": "public",
   "schedule_confirmed_at": "2026-12-13T13:17:34.296350+00:00",
   "schedule_request_id": null,
   "playlist": "Мультики M1lash",
   "channel_id": "UC919eyHbOIgjsnH8z70pmZw",
   "slot": "2026-12-16T12:00:00+02:00",
-  "playlist_membership": "verified"
+  "playlist_membership": "verified",
+  "note_15_12": "Live publishAt на YouTube сменён вне репозитория на 2026-12-15T04:00Z; аудит 15.12 14:00 UTC: public. Слот 16.12 закрыт «Оператором»."
 }
