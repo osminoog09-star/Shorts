@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T02:19:29.929828+00:00",
+  "checked_at": "2026-12-15T14:00:32.854978+00:00",
   "count": 76,
   "problems": [
     {
@@ -359,12 +359,12 @@
       "receipt_publish_at": "2026-12-16T10:00:00Z",
       "queue": "scheduled",
       "queue_slot": "2026-12-16T12:00:00+02:00",
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-15T04:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
       "upload_status": "processed",
       "rejection": null,
-      "problem": "на YouTube другая дата/статус: private 2026-12-15T04:00:00Z"
+      "problem": "на YouTube другая дата/статус: public None"
     },
     {
       "slug": "oumuamua_ru",
@@ -667,8 +667,8 @@
       "receipt_publish_at": null,
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-15T11:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Этот аэропорт тонет. Зачем ему домкраты? ✈️ #shorts",
       "upload_status": "processed",
       "rejection": null
@@ -1164,12 +1164,12 @@
       "receipt_publish_at": "2026-12-16T10:00:00Z",
       "queue": "scheduled",
       "queue_slot": "2026-12-16T12:00:00+02:00",
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-15T04:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
       "upload_status": "processed",
       "rejection": null,
-      "problem": "на YouTube другая дата/статус: private 2026-12-15T04:00:00Z"
+      "problem": "на YouTube другая дата/статус: public None"
     },
     {
       "slug": "oumuamua_ru",
