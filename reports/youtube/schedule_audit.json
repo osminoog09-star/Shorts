@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-13T21:59:38.259408+00:00",
-  "count": 75,
+  "checked_at": "2026-12-15T02:19:29.929828+00:00",
+  "count": 76,
   "problems": [
     {
       "slug": "ai_bureaucracy_claude",
@@ -351,6 +351,20 @@
       "upload_status": null,
       "rejection": null,
       "problem": "видео не найдено на канале (удалено или нет доступа)"
+    },
+    {
+      "slug": "nl_taxi_02_124b400f",
+      "video_id": "aXtWq15x2iY",
+      "receipt": "scheduled",
+      "receipt_publish_at": "2026-12-16T10:00:00Z",
+      "queue": "scheduled",
+      "queue_slot": "2026-12-16T12:00:00+02:00",
+      "live_privacy": "private",
+      "live_publishAt": "2026-12-15T04:00:00Z",
+      "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
+      "upload_status": "processed",
+      "rejection": null,
+      "problem": "на YouTube другая дата/статус: private 2026-12-15T04:00:00Z"
     },
     {
       "slug": "oumuamua_ru",
@@ -1020,8 +1034,8 @@
       "receipt_publish_at": null,
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-14T12:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "«Есть минутка?» в пятницу в 18:00 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
@@ -1131,6 +1145,19 @@
       "rejection": null
     },
     {
+      "slug": "nl_luna_3d_d0a46c9d",
+      "video_id": "2fyUg2NkvP0",
+      "receipt": "published",
+      "receipt_publish_at": null,
+      "queue": "published",
+      "queue_slot": "2026-12-14T08:34:24+02:00",
+      "live_privacy": "public",
+      "live_publishAt": null,
+      "title": "Мам, ты отправила мне котлеты на Луну? 🚀 #Shorts",
+      "upload_status": "processed",
+      "rejection": null
+    },
+    {
       "slug": "nl_taxi_02_124b400f",
       "video_id": "aXtWq15x2iY",
       "receipt": "scheduled",
@@ -1138,10 +1165,11 @@
       "queue": "scheduled",
       "queue_slot": "2026-12-16T12:00:00+02:00",
       "live_privacy": "private",
-      "live_publishAt": "2026-12-16T10:00:00Z",
+      "live_publishAt": "2026-12-15T04:00:00Z",
       "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
       "upload_status": "processed",
-      "rejection": null
+      "rejection": null,
+      "problem": "на YouTube другая дата/статус: private 2026-12-15T04:00:00Z"
     },
     {
       "slug": "oumuamua_ru",
