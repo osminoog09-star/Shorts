@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "videos": {
     "25qHUYfqBm4": {
       "video": "25qHUYfqBm4",
@@ -227,7 +227,7 @@
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
   "snapshot_date": "2026-12-16",
-  "fetched_at": "2026-12-16T03:00:12.926500+00:00",
+  "fetched_at": "2026-12-16T18:06:57.187566+00:00",
   "inventory": [
     {
       "video_id": "J-xTrEjOu2g",
@@ -490,7 +490,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-14",
+    "end": "2026-12-15",
     "retention": {
       "J-xTrEjOu2g": [],
       "pCrWFtayaqo": [],

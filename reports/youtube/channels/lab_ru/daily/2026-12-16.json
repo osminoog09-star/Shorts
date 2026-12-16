@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "videos": {
     "ax9FLJf43I4": {
       "video": "ax9FLJf43I4",
@@ -59,7 +59,7 @@
   "channel": "lab_ru",
   "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
   "snapshot_date": "2026-12-16",
-  "fetched_at": "2026-12-16T03:00:12.926500+00:00",
+  "fetched_at": "2026-12-16T18:06:57.187566+00:00",
   "inventory": [
     {
       "video_id": "ax9FLJf43I4",
@@ -126,7 +126,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-14",
+    "end": "2026-12-15",
     "retention": {
       "ax9FLJf43I4": [
         [
