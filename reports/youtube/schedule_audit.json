@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T02:29:42.912061+00:00",
+  "checked_at": "2026-12-16T17:26:36.011131+00:00",
   "count": 76,
   "problems": [
     {
@@ -1047,8 +1047,8 @@
       "receipt_publish_at": "2026-12-16T10:00:00Z",
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-16T10:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Когда пытаешься дозвониться до живого человека в банке 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
