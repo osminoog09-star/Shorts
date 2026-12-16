@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-13",
+  "end": "2026-12-14",
   "videos": {
     "25qHUYfqBm4": {
       "video": "25qHUYfqBm4",
@@ -54,6 +54,18 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "J-xTrEjOu2g": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "pCrWFtayaqo": {
       "views": null,
       "engagedViews": null,
@@ -91,18 +103,6 @@
       "estimatedMinutesWatched": null
     },
     "974gLr22T7Y": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "J-xTrEjOu2g": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -226,9 +226,23 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-15",
-  "fetched_at": "2026-12-15T03:50:34.802009+00:00",
+  "snapshot_date": "2026-12-16",
+  "fetched_at": "2026-12-16T03:00:12.926500+00:00",
   "inventory": [
+    {
+      "video_id": "J-xTrEjOu2g",
+      "title": "Even my fridge wants a tip 💀 #shorts",
+      "published_at": "2026-12-15T20:00:11Z",
+      "duration": "PT25S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "pCrWFtayaqo",
       "title": "The Ottoman Empire on a Map: How a Border Village Took Constantinople and Lasted 600 Years",
@@ -276,20 +290,6 @@
       "title": "This airport is sinking. Why does it need jacks? ✈️ #shorts",
       "published_at": "2026-12-11T11:01:42Z",
       "duration": "PT36S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "video_id": "J-xTrEjOu2g",
-      "title": "Even my fridge wants a tip 💀 #shorts",
-      "published_at": "2026-12-11T10:58:24Z",
-      "duration": "PT25S",
       "privacy": "private",
       "statistics": {
         "viewCount": "0",
@@ -486,12 +486,13 @@
     "viewCount": "5",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "13"
+    "videoCount": "14"
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-13",
+    "end": "2026-12-14",
     "retention": {
+      "J-xTrEjOu2g": [],
       "pCrWFtayaqo": [],
       "cFHa8ibwxL0": [],
       "1QkREYICI2U": [],

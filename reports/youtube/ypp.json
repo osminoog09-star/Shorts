@@ -1,18 +1,13 @@
 {
- "as_of": "2026-12-12",
- "built": "2026-12-15T03:51:21.796218+00:00",
+ "as_of": "2026-12-13",
+ "built": "2026-12-16T03:01:00.620221+00:00",
  "engaged_views": true,
  "pace": {
-  "subs_per_day": 0.39,
-  "shorts_views_per_day": 566,
+  "subs_per_day": 0.46,
+  "shorts_views_per_day": 632,
   "long_hours_per_day": 0.0
  },
  "shorts_daily_90": [
-  {
-   "day": "2026-09-14",
-   "views": 0,
-   "all": 0
-  },
   {
    "day": "2026-09-15",
    "views": 0,
@@ -436,27 +431,32 @@
   {
    "day": "2026-12-08",
    "views": 616,
-   "all": 1175
+   "all": 1171
   },
   {
    "day": "2026-12-09",
-   "views": 37,
-   "all": 71
+   "views": 28,
+   "all": 50
   },
   {
    "day": "2026-12-10",
    "views": 491,
-   "all": 989
+   "all": 988
   },
   {
    "day": "2026-12-11",
-   "views": 1307,
-   "all": 2316
+   "views": 1308,
+   "all": 2318
   },
   {
    "day": "2026-12-12",
    "views": 321,
    "all": 514
+  },
+  {
+   "day": "2026-12-13",
+   "views": 1022,
+   "all": 2361
   }
  ],
  "tiers": [
@@ -465,26 +465,26 @@
    "title": "Базовая монетизация (донаты, спонсорство)",
    "subs": {
     "name": "500 подписчиков",
-    "current": 61,
+    "current": 63,
     "target": 500,
     "unit": "подп.",
-    "pct": 12.2,
-    "eta_days": 1118,
-    "eta_date": "2030-01-06",
+    "pct": 12.6,
+    "eta_days": 942,
+    "eta_date": "2029-07-15",
     "need": "нужно ~15/день, чтобы за месяц"
    },
    "uploads": {
-    "current": 39,
+    "current": 41,
     "target": 3,
     "ok": true
    },
    "paths": [
     {
      "name": "3 млн просмотров Shorts / 90 дн",
-     "current": 39683,
+     "current": 40697,
      "target": 3000000,
      "unit": "просм.",
-     "pct": 1.3,
+     "pct": 1.4,
      "eta_days": null,
      "eta_date": null,
      "need": "нужно ≈33 334 в день"
@@ -508,18 +508,18 @@
    "title": "Полная (реклама)",
    "subs": {
     "name": "1000 подписчиков",
-    "current": 61,
+    "current": 63,
     "target": 1000,
     "unit": "подп.",
-    "pct": 6.1,
-    "eta_days": 2391,
-    "eta_date": "2033-07-02",
+    "pct": 6.3,
+    "eta_days": 2019,
+    "eta_date": "2032-06-26",
     "need": "нужно ~32/день, чтобы за месяц"
    },
    "paths": [
     {
      "name": "10 млн просмотров Shorts / 90 дн",
-     "current": 39683,
+     "current": 40697,
      "target": 10000000,
      "unit": "просм.",
      "pct": 0.4,
