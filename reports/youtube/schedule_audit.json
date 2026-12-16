@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T14:00:32.854978+00:00",
+  "checked_at": "2026-12-16T02:29:42.912061+00:00",
   "count": 76,
   "problems": [
     {
@@ -355,7 +355,7 @@
     {
       "slug": "nl_taxi_02_124b400f",
       "video_id": "aXtWq15x2iY",
-      "receipt": "scheduled",
+      "receipt": "published",
       "receipt_publish_at": "2026-12-16T10:00:00Z",
       "queue": "scheduled",
       "queue_slot": "2026-12-16T12:00:00+02:00",
@@ -364,7 +364,7 @@
       "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
       "upload_status": "processed",
       "rejection": null,
-      "problem": "на YouTube другая дата/статус: public None"
+      "problem": "в очереди scheduled, а в квитанции нет даты"
     },
     {
       "slug": "oumuamua_ru",
@@ -1044,11 +1044,11 @@
       "slug": "mult_operator",
       "video_id": "1xl5gE08WmU",
       "receipt": "scheduled",
-      "receipt_publish_at": "2026-12-20T08:00:00Z",
+      "receipt_publish_at": "2026-12-16T10:00:00Z",
       "queue": null,
       "queue_slot": null,
       "live_privacy": "private",
-      "live_publishAt": "2026-12-20T08:00:00Z",
+      "live_publishAt": "2026-12-16T10:00:00Z",
       "title": "Когда пытаешься дозвониться до живого человека в банке 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
@@ -1160,7 +1160,7 @@
     {
       "slug": "nl_taxi_02_124b400f",
       "video_id": "aXtWq15x2iY",
-      "receipt": "scheduled",
+      "receipt": "published",
       "receipt_publish_at": "2026-12-16T10:00:00Z",
       "queue": "scheduled",
       "queue_slot": "2026-12-16T12:00:00+02:00",
@@ -1169,7 +1169,7 @@
       "title": "Такси из дома домой. Зачем им ещё один круг? #shorts",
       "upload_status": "processed",
       "rejection": null,
-      "problem": "на YouTube другая дата/статус: public None"
+      "problem": "в очереди scheduled, а в квитанции нет даты"
     },
     {
       "slug": "oumuamua_ru",
