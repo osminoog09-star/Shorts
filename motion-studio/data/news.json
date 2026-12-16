@@ -1,12 +1,147 @@
 {
   "status": "success",
-  "updated_at": "2026-12-16T02:19:19.693273Z",
-  "last_attempt_at": "2026-12-16T02:19:19.693273Z",
+  "updated_at": "2026-12-16T17:13:25.380638Z",
+  "last_attempt_at": "2026-12-16T17:13:25.380638Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "7e1ae5dbca1fab4131",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-16T16:45:01Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7d6eb1fe070a1c38d6",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T16:33:19Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1b15cdfebb47abed12",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T15:54:58Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "aef5335eb7a175c95c",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T15:45:27Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d03961aee73e1cc716",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T15:34:04Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "10f6f099e18fca55de",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-16T15:14:56Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c38f46698018d31730",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "category": "robotics",
+      "source": "IEEE Spectrum Robotics",
+      "published_at": "2026-12-16T15:00:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b15b969e2a1cf9e5d1",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-16T14:43:16Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "22171ce007e44ec9c3",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T14:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "e337042c10ce8f8494",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-16T13:16:11Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7cbe778296143b4025",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T13:13:06Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "3fce5f4bf46a5d0542",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4c0036e1229cb19ff5",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-16T12:15:53Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "bcc6d708a481007e92",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "559b11a7864c08811f",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T03:42:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "502675bf07ba511491",
       "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
@@ -590,141 +725,6 @@
       "category": "space",
       "source": "NASA News",
       "published_at": "2026-12-14T14:44:48Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "98cb62bde7e76e145a",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T12:00:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7d9bd49f7a3238b9e7",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-13T21:51:05Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "147ee710fd9342b7d3",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-13T19:33:17Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c10962271c1e4b9532",
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-13T16:59:26Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d6b51986fa2d06b20e",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-13T16:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5c4642ceada7907084",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-13T16:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "2cc31cfc7885057699",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-13T15:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "827ef607c600fa1672",
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-13T12:05:14Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "448c1ad557ea839cd7",
-      "title": "Google may have paused its work with data-labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-12T20:50:56Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6cdfccfe5e211bc722",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-12T19:13:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fc7346e1d133e05a00",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-12T18:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "2137846223283e0704",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-12T17:27:55Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "145f5dd3b2f3ae577d",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-12T17:24:57Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b5b044b81491a26eb5",
-      "title": "For sale: Custom space program, ready to launch",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-12T12:11:14Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a9c456a3b56e835a63",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-12T12:00:00Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
