@@ -1,12 +1,120 @@
 {
   "status": "success",
-  "updated_at": "2026-12-16T17:13:25.380638Z",
-  "last_attempt_at": "2026-12-16T17:13:25.380638Z",
+  "updated_at": "2026-12-17T00:03:35.779918Z",
+  "last_attempt_at": "2026-12-17T00:03:35.779918Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "3c21eefd68205009f4",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T22:01:11Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "fbae1bb278ce51c48b",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T20:48:54Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "021ea967d0cb623ba3",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T20:40:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0ad3c50397eced3159",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T20:38:07Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "77edf9a2dadc13e7a7",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-16T19:46:55Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c0a2bc366fa1e4fb41",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T19:13:34Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "57d64e86778ee49377",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-16T18:47:34Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a34afa437a6d9b46b6",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T18:30:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4f754e2a41a9af21f5",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-16T18:20:59Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "cf427f988965fe4f79",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T18:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6cb439645477d8e78a",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-16T17:49:10Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ea8eb6cc78eee08274",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-16T17:39:53Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "7e1ae5dbca1fab4131",
       "title": "OSIRIS-APEX Sees Earth from a Distance",
@@ -27,7 +135,7 @@
     },
     {
       "id": "1b15cdfebb47abed12",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "category": "ai",
       "source": "TechCrunch AI",
@@ -617,114 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-14T17:55:56Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a8f9f6b7470cac8adb",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-14T17:37:01Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ef3bb4821cbc4e7be7",
-      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
-      "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T17:20:58Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "375d85cd08ee87162b",
-      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-      "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T17:10:12Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "89c2f170fe24c70ce3",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T17:00:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b614dacc701a205378",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-14T17:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7ce666b206b068e8f9",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-14T17:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a169ae359371af10b9",
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-14T17:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "80f79616bb889479f3",
-      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-      "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T15:38:29Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "34e3f7bbc21577ad15",
-      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-14T15:27:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "4d2081e7300d2add14",
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-14T15:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ae5a079d9bc196cdd0",
-      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T14:59:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3bc6db398811c499b4",
-      "title": "NASA Data to Discovery Challenge",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-14T14:44:48Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
