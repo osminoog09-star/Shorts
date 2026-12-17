@@ -4,16 +4,16 @@
   "videos": {
     "06Mv8PL11XE": {
       "video": "06Mv8PL11XE",
-      "views": 2730,
-      "engagedViews": 1571,
-      "averageViewPercentage": 91.64,
+      "views": 2723,
+      "engagedViews": 1568,
+      "averageViewPercentage": 90.19,
       "averageViewDuration": 23,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 26,
       "comments": 1,
       "shares": 0,
-      "estimatedMinutesWatched": 647
+      "estimatedMinutesWatched": 636
     },
     "t8ig-WlV6B8": {
       "video": "t8ig-WlV6B8",
@@ -30,9 +30,9 @@
     },
     "QF2InYD6sig": {
       "video": "QF2InYD6sig",
-      "views": 1191,
-      "engagedViews": 604,
-      "averageViewPercentage": 71.75,
+      "views": 1190,
+      "engagedViews": 603,
+      "averageViewPercentage": 71.83,
       "averageViewDuration": 31,
       "subscribersGained": 1,
       "subscribersLost": 0,
@@ -56,9 +56,9 @@
     },
     "OIa3Mj_1jRE": {
       "video": "OIa3Mj_1jRE",
-      "views": 1092,
-      "engagedViews": 553,
-      "averageViewPercentage": 68.36,
+      "views": 1091,
+      "engagedViews": 552,
+      "averageViewPercentage": 68.31,
       "averageViewDuration": 22,
       "subscribersGained": 3,
       "subscribersLost": 0,
@@ -158,19 +158,6 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
-    "CsNcIgwwsXs": {
-      "video": "CsNcIgwwsXs",
-      "views": 3,
-      "engagedViews": 2,
-      "averageViewPercentage": 6.509999999999999,
-      "averageViewDuration": 36,
-      "subscribersGained": 0,
-      "subscribersLost": 0,
-      "likes": 0,
-      "comments": 1,
-      "shares": 0,
-      "estimatedMinutesWatched": 1
-    },
     "gcp9uKUJxcI": {
       "video": "gcp9uKUJxcI",
       "views": 3,
@@ -223,6 +210,19 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "CsNcIgwwsXs": {
+      "video": "CsNcIgwwsXs",
+      "views": 1,
+      "engagedViews": 0,
+      "averageViewPercentage": 0,
+      "averageViewDuration": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
     "aXtWq15x2iY": {
       "video": "aXtWq15x2iY",
       "views": 1,
@@ -252,6 +252,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-13",
-  "fetched_at": "2026-12-16T18:06:57.187566+00:00",
+  "fetched_at": "2026-12-17T14:28:43.230515+00:00",
   "provisional": true
 }
