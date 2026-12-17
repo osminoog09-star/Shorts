@@ -1,12 +1,287 @@
 {
-  "status": "success",
-  "updated_at": "2026-12-17T13:01:40.156360Z",
-  "last_attempt_at": "2026-12-17T13:01:40.156360Z",
-  "feeds_ok": 7,
-  "feeds_failed": 0,
-  "errors": [],
+  "status": "partial",
+  "updated_at": "2026-12-17T22:04:09.941837Z",
+  "last_attempt_at": "2026-12-17T22:04:09.941837Z",
+  "feeds_ok": 6,
+  "feeds_failed": 1,
+  "errors": [
+    {
+      "source": "NASA Technology",
+      "error_type": "HTTPError"
+    }
+  ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "67e19ec4d6aafe2d62",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-17T21:56:23Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7861a2e65be39e795e",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T21:45:45Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b1fba7af952dba661b",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "category": "ai",
+      "source": "MIT AI",
+      "published_at": "2026-12-17T21:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6336f4b7be6d8b1f50",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T20:58:38Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4a70df600f04035ad9",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T20:52:29Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d8c95f32a4ac17913c",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T20:51:14Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a4b671a4dff51c5c75",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T19:55:41Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "daecdb2cff8034d35b",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T19:51:27Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "63d8af9cb5af2e2712",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T19:30:32Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ea46a6670cc52a498b",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T19:18:22Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5b22c120811876226d",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-17T18:53:08Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f22d05d4be80f1e088",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T18:46:25Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a7698175fa0aa77818",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T18:29:37Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "26bf876358f1e7adae",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-17T18:12:25Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "e5f0b4156fa3d4def0",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T18:09:35Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "96e93181cf895db75f",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T18:00:31Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0cdb6ac63772f77f75",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T18:00:08Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "34e1ed75e7e5349f79",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T17:57:09Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "aa3ea7c82288f40e24",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T17:42:57Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1d165b4f2e85d946bc",
+      "title": "Northern Coalsack Nebula",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-17T17:13:58Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "17c72e9ec794e7ce45",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T17:03:13Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1469eee7245802b591",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T17:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8815a4d0bb401a5fd3",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-17T16:52:46Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f9519bed6417cde002",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T16:51:38Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a12bc9dd0fdde736c9",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T15:21:16Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5fecc9d7a6dd866536",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-17T15:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "e8802cddc07290ff57",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-17T14:30:22Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "eb0c327905af5dadde",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T14:10:45Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "40dbfac25aab41f7b3",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-17T13:30:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "01c0ecb41d5f0e6ee7",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-17T13:00:01Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "9b550e3fb1ddce7f83",
       "title": "ESA member states approve 1% of funding required for human spaceflight program",
@@ -455,276 +730,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-15T17:39:31Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a2d9889e42ef9c2214",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-15T17:03:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "37cf59f57b777d6b5d",
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-15T16:46:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6fda7b351f3c12d2de",
-      "title": "Great Egret at NASA Kennedy",
-      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-15T16:32:13Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "22162d103fd5b520d5",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-15T16:30:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ff95f8a8cc405d74a0",
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-15T16:03:16Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6cde74a891c5335252",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-15T15:33:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6043eb3673f217d245",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-15T15:11:14Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b5875c0122ada87037",
-      "title": "The satellite launch market is broken—how might we fix it?",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-15T14:55:42Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0d362fdeb40d6694db",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-15T14:32:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8e3524aa5ac597c7db",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-15T14:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7b4bc58727c13eef2a",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-15T13:30:27Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "e719e468787fec3b4e",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-15T12:41:58Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b9a90148188fac143f",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-15T12:24:20Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "49ed5ffadecc759239",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-15T12:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "26b95f4dad397c21d6",
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-15T12:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "02aa10514418946c90",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-15T11:30:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8ba9e3582c13b8190e",
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "category": "robotics",
-      "source": "IEEE Spectrum Robotics",
-      "published_at": "2026-12-15T09:00:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c2212ada8cb53f0007",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-15T00:46:47Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f713cad26e4481b829",
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-14T21:57:22Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "83953c9eafac13db26",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T21:38:06Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7647fe34323c01d83c",
-      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T21:28:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "87231c3d4532340d79",
-      "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T21:18:21Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ade235b8fa60cb0a01",
-      "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-      "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T21:00:25Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "e818a8ac823d6cfca1",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-14T20:41:52Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "4d9d358f842ec74818",
-      "title": "The looming shortage of astronaut transportation is no longer theoretical",
-      "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T20:12:41Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "97181b81c82cf152ef",
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T19:47:27Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c97333c5aca0bcec69",
-      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
-      "url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-14T19:42:07Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "025a559b3b58a01e2e",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-14T19:38:11Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9659f4d3730957243f",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-14T19:32:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f66937d94665667496",
-      "title": "Cyclones Spinning in Opposite Directions",
-      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-14T19:08:48Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
