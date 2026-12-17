@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T23:28:53.330777+00:00",
+  "checked_at": "2026-12-17T13:33:14.601871+00:00",
   "count": 76,
   "problems": [
     {
@@ -1021,8 +1021,8 @@
       "receipt_publish_at": null,
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-17T12:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Когда мама звонит по видео 💀 #shorts",
       "upload_status": "processed",
       "rejection": null
