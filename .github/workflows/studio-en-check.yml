@@ -58,7 +58,7 @@ jobs:
         run: .venv/bin/python -I studio-en/en_voice.py
   edit:
     if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -73,6 +73,6 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           python3 -m venv /tmp/check-en
-          /tmp/check-en/bin/pip install -q --no-cache-dir requests==2.32.5 beautifulsoup4==4.14.3 playwright==1.56.0
+          /tmp/check-en/bin/pip install -q --no-cache-dir requests==2.32.5 beautifulsoup4==4.14.3 playwright==1.64.1
           /tmp/check-en/bin/python -m playwright install chromium --only-shell
           /tmp/check-en/bin/python -B -m unittest -v test_worker
