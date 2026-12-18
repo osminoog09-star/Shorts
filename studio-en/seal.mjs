@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync} from "node:fs";
+import {gzipSync} from "node:zlib";
+import {publicEncrypt,randomBytes,createCipheriv} from "node:crypto";
+const input=readFileSync("catalogue.json");
+const data=JSON.parse(input);
+if(data.scope!=="en"||!data.records?.length||input.length>6000000)throw Error("Invalid catalogue");
+const key=randomBytes(32),iv=randomBytes(12);
+const cipher=createCipheriv("aes-256-gcm",key,iv);
+const packed=Buffer.concat([cipher.update(gzipSync(input)),cipher.final()]);
+const wrapped=publicEncrypt({key:readFileSync(new URL("./recipient.pem",import.meta.url)),oaepHash:"sha256"},key);
+const out=Buffer.concat([Buffer.from("VSEN1"),wrapped,iv,cipher.getAuthTag(),packed]);
+if(out.length>750000)throw Error("Package too large");
+writeFileSync("catalogue.bin",out);

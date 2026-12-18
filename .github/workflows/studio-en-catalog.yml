@@ -1,0 +1,53 @@
+name: VideoSpawner EN catalogue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '36 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: studio-en-catalog
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event.repository.visibility == 'public' && github.event.repository.private == false && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: |
+            /studio-en/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Validate the catalogue builder
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          source "$RUNNER_TEMP/venv/bin/activate"
+          pip install --no-cache-dir --disable-pip-version-check -q requests==2.32.5 beautifulsoup4==4.14.3
+          python studio-en/test_feed.py
+      - name: Compile the static catalogue for the EN desktop client
+        run: |
+          source "$RUNNER_TEMP/venv/bin/activate"
+          python studio-en/build.py
+          node studio-en/seal.mjs
+      - name: Deploy sealed data to the isolated catalogue branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git init -q -b studio-en-data deploy
+          cd deploy
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh auth setup-git
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/studio-en-data >/dev/null; then
+            git fetch --depth=1 origin refs/heads/studio-en-data
+            git switch --detach FETCH_HEAD
+          fi
+          cp "$GITHUB_WORKSPACE/catalogue.bin" catalogue.bin
+          git add -- catalogue.bin
+          git commit -q -m 'Build EN catalogue'
+          git push origin HEAD:refs/heads/studio-en-data
