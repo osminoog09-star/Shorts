@@ -1,0 +1,58 @@
+name: VideoSpawner EN integration checks
+on:
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: Test CPU speech synthesis with a synthetic reference
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: studio-en-tests
+  cancel-in-progress: false
+jobs:
+  identity:
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: |
+            /studio-en/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Verify the single EN identity and grants with channels.list
+        env:
+          YOUTUBE_OAUTH_PC_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_PC_CLIENT_ID }}
+          YOUTUBE_OAUTH_PC_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_PC_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_EN }}
+        run: python3 -I studio-en/youtube_en.py probe
+  speech:
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' && inputs.voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    env:
+      HF_HOME: /tmp/studio-en-models
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DISABLE_XET: '1'
+      OMP_NUM_THREADS: '3'
+      HF_HUB_DOWNLOAD_TIMEOUT: '100'
+      PIP_NO_CACHE_DIR: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: |
+            /studio-en/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Install CPU dependencies in the temporary machine
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng sox libsox-fmt-all
+          python3 -m venv .venv
+          .venv/bin/pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.9.1 torchaudio==2.9.1
+          .venv/bin/pip install -q qwen-tts==0.1.1 transformers==4.57.3 accelerate==1.12.0 soundfile==0.14.0 huggingface-hub==0.36.2
+      - name: Exercise Qwen with temporary synthetic audio
+        run: .venv/bin/python -I studio-en/en_voice.py
