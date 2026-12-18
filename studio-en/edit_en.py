@@ -1,6 +1,6 @@
 """Render an approved local cut with fixed, isolated ffmpeg inputs."""
 import json
-from pathlib import Path
+import os
 import re
 import subprocess
 import textwrap
@@ -9,10 +9,15 @@ import en_voice
 from youtube_en import check, metadata
 
 
+def media_env():
+    return {k:v for k,v in os.environ.items() if k in (
+        "PATH", "HOME", "LANG", "LC_ALL", "SystemRoot", "TEMP", "TMP", "TMPDIR", "FONTCONFIG_PATH")}
+
+
 def probe(path):
     return json.loads(subprocess.check_output([
         "ffprobe", "-v", "error", "-protocol_whitelist", "file", "-show_format",
-        "-show_streams", "-of", "json", str(path)], timeout=30))
+        "-show_streams", "-of", "json", str(path)], env=media_env(), timeout=30))
 
 
 def timestamp(ms):
@@ -76,7 +81,7 @@ def render(folder, job, work):
                    "-map_metadata", "-1", "-map_chapters", "-1", "-af", "apad=pad_dur=1",
                    "-t", str(ms/1000), "-c:v", "libx264", "-threads", "3", "-preset", "veryfast",
                    "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
-                   "-ar", "48000", "-movflags", "+faststart", str(dest)], cwd=work, check=True, timeout=600)
+                   "-ar", "48000", "-movflags", "+faststart", str(dest)], cwd=work, env=media_env(), check=True, timeout=600)
     video, sound = probe(dest)["streams"]
     check((video["codec_name"],video["width"],video["height"],sound["codec_name"]) ==
           ("h264",1080,1920,"aac"), "Invalid output format")

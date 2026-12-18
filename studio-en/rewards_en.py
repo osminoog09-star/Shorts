@@ -1,6 +1,7 @@
 """Participant-facing Content Rewards UI, only for a dedicated EN browser."""
 from contextlib import contextmanager
 import hashlib
+import os
 import re
 import time
 
@@ -108,7 +109,9 @@ class Form:
 def browser(folder, interactive=False):
     with sync_playwright() as pw:
         ctx = pw.chromium.launch_persistent_context(str(folder), headless=not interactive,
-                                                    accept_downloads=False, chromium_sandbox=True)
+                                                    accept_downloads=False, chromium_sandbox=True,
+                                                    env={k:v for k,v in os.environ.items() if
+                                                         not k.startswith(("YOUTUBE_","EN_"))})
         try:
             page = ctx.pages[0] if ctx.pages else ctx.new_page()
             page.set_default_timeout(12000)

@@ -7,6 +7,7 @@ from unittest.mock import patch, Mock
 import subprocess
 
 from playwright.sync_api import sync_playwright
+import stage_en
 import worker as w
 import rewards_en as r
 import youtube_en as yt
@@ -46,6 +47,26 @@ class Guards(unittest.TestCase):
         env = patch.dict(w.os.environ,{"EN_RULES":str(rule)})
         env.start()
         self.addCleanup(env.stop)
+
+    def test_draft(self):
+        feed = self.root/"en"/"whop"/"feed"
+        campaign = feed/KEY
+        campaign.mkdir(parents=True)
+        (campaign/"member.json").write_text(json.dumps(dict(joined=True,links=[
+            "https://www.youtube.com/watch?v="+VID])))
+        (campaign/"public.json").write_text(json.dumps(dict(key=KEY,status="Accepting clips",
+            youtube="YouTube Per 1K views",title="Fixture")))
+        dest = self.root/"draft"
+        stage_en.draft(feed,KEY,"@example",dest)
+        self.assertRaises(ValueError,stage_en.draft,self.root,KEY,"@example",dest)
+        for name in ("source.mp4","logo.png"):
+            (dest/name).write_bytes(b"fixture")
+        stage_en.seal_assets(dest)
+        job = json.loads((dest/"review.json").read_text())
+        self.assertFalse(job["release"])
+        self.assertEqual(job["channel"],yt.CHANNEL)
+        self.assertFalse((dest/"release.json").exists())
+        self.assertRaises(ValueError,w.validate,dest,job)
 
     def test_denials(self):
         for bad in (dict(channel="other"),dict(rights=False),dict(voice="fn"),dict(allow_ai=True),dict(valid_until=0),

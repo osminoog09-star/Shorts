@@ -1,0 +1,18 @@
+[Unit]
+Description=VideoSpawner private EN queue
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/studio-en
+EnvironmentFile=%h/.config/studio-en/env
+ExecStart=%h/studio-en/.venv/bin/python -B -u worker.py serve
+UMask=0077
+Restart=on-failure
+RestartSec=180
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target
