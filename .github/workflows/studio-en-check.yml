@@ -56,3 +56,23 @@ jobs:
           .venv/bin/pip install -q qwen-tts==0.1.1 transformers==4.57.3 accelerate==1.12.0 soundfile==0.14.0 huggingface-hub==0.36.2
       - name: Exercise Qwen with temporary synthetic audio
         run: .venv/bin/python -I studio-en/en_voice.py
+  edit:
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: |
+            /studio-en/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Test editing, publication interlocks and an offline form
+        working-directory: studio-en
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python3 -m venv /tmp/check-en
+          /tmp/check-en/bin/pip install -q --no-cache-dir requests==2.32.5 beautifulsoup4==4.14.3 playwright==1.56.0
+          /tmp/check-en/bin/python -m playwright install chromium --only-shell
+          /tmp/check-en/bin/python -B -m unittest -v test_worker
