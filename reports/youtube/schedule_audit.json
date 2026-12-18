@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T21:23:31.238370+00:00",
+  "checked_at": "2026-12-18T13:06:08.919398+00:00",
   "count": 76,
   "problems": [
     {
@@ -1008,8 +1008,8 @@
       "receipt_publish_at": null,
       "queue": null,
       "queue_slot": null,
-      "live_privacy": "private",
-      "live_publishAt": "2026-12-18T12:00:00Z",
+      "live_privacy": "public",
+      "live_publishAt": null,
       "title": "Когда в офисе один кондиционер на двоих 🥶🔥 #shorts",
       "upload_status": "processed",
       "rejection": null
