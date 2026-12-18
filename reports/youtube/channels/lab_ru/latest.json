@@ -1,19 +1,19 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "videos": {
     "ax9FLJf43I4": {
       "video": "ax9FLJf43I4",
-      "views": 1286,
-      "engagedViews": 598,
-      "averageViewPercentage": 73.67,
+      "views": 1285,
+      "engagedViews": 597,
+      "averageViewPercentage": 73.63,
       "averageViewDuration": 16,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 12,
       "comments": 2,
       "shares": 1,
-      "estimatedMinutesWatched": 182
+      "estimatedMinutesWatched": 181
     },
     "i3QNv_OkxFI": {
       "video": "i3QNv_OkxFI",
@@ -58,8 +58,8 @@
   "unsupported_metrics": [],
   "channel": "lab_ru",
   "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
-  "snapshot_date": "2026-12-17",
-  "fetched_at": "2026-12-17T14:28:43.230515+00:00",
+  "snapshot_date": "2026-12-18",
+  "fetched_at": "2026-12-18T14:03:07.431807+00:00",
   "inventory": [
     {
       "video_id": "ax9FLJf43I4",
@@ -126,7 +126,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "retention": {
       "ax9FLJf43I4": [
         [
