@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "videos": {
     "ax9FLJf43I4": {
       "video": "ax9FLJf43I4",
@@ -58,8 +58,8 @@
   "unsupported_metrics": [],
   "channel": "lab_ru",
   "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
-  "snapshot_date": "2026-12-18",
-  "fetched_at": "2026-12-18T14:03:07.431807+00:00",
+  "snapshot_date": "2026-12-19",
+  "fetched_at": "2026-12-19T13:23:49.997868+00:00",
   "inventory": [
     {
       "video_id": "ax9FLJf43I4",
@@ -82,7 +82,7 @@
       "duration": "PT22S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1234",
+        "viewCount": "1235",
         "likeCount": "9",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -119,14 +119,14 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "2519",
+    "viewCount": "2520",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
     "videoCount": "2"
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-17",
+    "end": "2026-12-18",
     "retention": {
       "ax9FLJf43I4": [
         [

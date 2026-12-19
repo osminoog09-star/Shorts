@@ -1,10 +1,10 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "videos": {
     "8tgfdmN4Zxo": {
       "video": "8tgfdmN4Zxo",
-      "views": 1,
+      "views": 2,
       "engagedViews": 1,
       "averageViewPercentage": 45,
       "averageViewDuration": 9,
@@ -55,8 +55,8 @@
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2026-12-18",
-  "fetched_at": "2026-12-18T14:03:07.431807+00:00",
+  "snapshot_date": "2026-12-19",
+  "fetched_at": "2026-12-19T13:23:49.997868+00:00",
   "inventory": [
     {
       "video_id": "8tgfdmN4Zxo",
@@ -123,7 +123,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-17",
+    "end": "2026-12-18",
     "retention": {
       "8tgfdmN4Zxo": [],
       "F5EQPeHoIIs": []
@@ -133,6 +133,10 @@
     "age_gender": [],
     "devices": [
       {
+        "deviceType": "DESKTOP",
+        "views": 1
+      },
+      {
         "deviceType": "MOBILE",
         "views": 1
       }
@@ -140,6 +144,11 @@
     "subs_daily": [
       {
         "day": "2026-12-10",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-16",
         "subscribersGained": 0,
         "subscribersLost": 0
       }
