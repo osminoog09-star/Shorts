@@ -1,12 +1,84 @@
 {
-  "status": "success",
-  "updated_at": "2026-12-18T21:58:27.267417Z",
-  "last_attempt_at": "2026-12-18T21:58:27.267417Z",
-  "feeds_ok": 7,
-  "feeds_failed": 0,
-  "errors": [],
+  "status": "partial",
+  "updated_at": "2026-12-19T12:03:44.740505Z",
+  "last_attempt_at": "2026-12-19T12:03:44.740505Z",
+  "feeds_ok": 5,
+  "feeds_failed": 2,
+  "errors": [
+    {
+      "source": "NASA News",
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "NASA Technology",
+      "error_type": "HTTPError"
+    }
+  ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "d28fc1877bc1c49fc8",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-18T23:43:27Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5a4aabd9d1c060c314",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-18T23:23:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a6e5a764e5dc6f4a23",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-18T23:04:08Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a24cd2b82a0086e6cd",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-18T22:55:08Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "459b9f1e320ff2ad34",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-18T22:37:33Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5600f3c41c060f453b",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-18T22:19:44Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "fe4cbae8cf99402953",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-18T21:59:31Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "2e4fa935b2851ec2a1",
       "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
@@ -662,69 +734,6 @@
       "category": "ai",
       "source": "The Verge AI",
       "published_at": "2026-12-16T18:20:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "cf427f988965fe4f79",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-16T18:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6cb439645477d8e78a",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-16T17:49:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ea8eb6cc78eee08274",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-16T17:39:53Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7e1ae5dbca1fab4131",
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-16T16:45:01Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7d6eb1fe070a1c38d6",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-16T16:33:19Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1b15cdfebb47abed12",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-16T15:54:58Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "aef5335eb7a175c95c",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-16T15:45:27Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
