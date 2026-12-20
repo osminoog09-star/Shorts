@@ -1,12 +1,39 @@
 {
   "status": "success",
-  "updated_at": "2026-12-19T21:16:51.839496Z",
-  "last_attempt_at": "2026-12-19T21:16:51.839496Z",
+  "updated_at": "2026-12-20T12:14:02.187693Z",
+  "last_attempt_at": "2026-12-20T12:14:02.187693Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "c50df3ec948c9e90ed",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-20T12:05:36Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8eb530568dbecf8eab",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-20T11:59:15Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0c3f8b3731467d2c4d",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-19T21:46:30Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "eea2e5520836a5ecc3",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -698,33 +725,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-17T04:53:24Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "cde4124590239b2ed0",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-17T01:09:22Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7fbfe78b4ab79ceb5b",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-17T00:21:58Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3c21eefd68205009f4",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-16T22:01:11Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
