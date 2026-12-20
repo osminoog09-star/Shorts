@@ -1,12 +1,39 @@
 {
   "status": "success",
-  "updated_at": "2026-12-20T12:14:02.187693Z",
-  "last_attempt_at": "2026-12-20T12:14:02.187693Z",
+  "updated_at": "2026-12-20T21:35:57.910212Z",
+  "last_attempt_at": "2026-12-20T21:35:57.910212Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "4792c1bb8f4a321ab4",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-20T21:05:06Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "3856b089fcb2acaaa8",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-20T17:26:34Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "e31198c1f048eeac30",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-20T16:10:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "c50df3ec948c9e90ed",
       "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
@@ -698,33 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-17T13:00:01Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9b550e3fb1ddce7f83",
-      "title": "ESA member states approve 1% of funding required for human spaceflight program",
-      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-17T12:15:24Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "cdd6332d9fef4dced8",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-17T12:00:05Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c15a5e33bf07a7d9bd",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-17T04:53:24Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
