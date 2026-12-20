@@ -36,6 +36,15 @@ def load(path, default=None):
         return default
 
 
+def normalize_receipt(value):
+    """Match the Studio's existing last-object policy for RU/EN lab receipts."""
+    if isinstance(value, dict):
+        return value
+    if isinstance(value, list):
+        return next((entry for entry in reversed(value) if isinstance(entry, dict)), {})
+    raise ValueError(f"Unsupported receipt JSON type: {type(value).__name__}")
+
+
 def seconds(iso):
     m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
     if not m:
@@ -188,10 +197,7 @@ def main():
     kino_ids = set(playlists.get("kino_shorts", {}).get("seed", []))
     receipts = {}
     for p in sorted((ROOT / "publishing" / "receipts").glob("*.json")):
-        r = load(str(p.relative_to(ROOT)), {}) or {}
-        if isinstance(r, list):  # лабы: RU+EN в одном файле, берём последний объект
-            r = next((x for x in reversed(r) if isinstance(x, dict)), {})
-        receipts[p.stem] = r
+        receipts[p.stem] = normalize_receipt(load(str(p.relative_to(ROOT)), {}))
     manifests = {p.stem: load(str(p.relative_to(ROOT)), {}) or {}
                  for p in (ROOT / "publishing/queue").glob("*.json")}
     requests = (load("publishing/schedule_requests.json", {}) or {}).get("requests", {})

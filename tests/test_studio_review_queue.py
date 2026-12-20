@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_studio_site import build_review_queue, add_pending_uploads
+from build_studio_site import build_review_queue, add_pending_uploads, normalize_receipt
 
 
 class StudioReviewStateTests(unittest.TestCase):
@@ -92,26 +92,49 @@ class StudioReviewStateTests(unittest.TestCase):
         for state, vid in [("draft", "abcdefghijk"), ("scheduled", "bad_id")]:
             self.assertEqual(add_pending_uploads([], {"ghost": {"status": state, "video_id": vid}}, manifest), [])
 
+    def test_normalize_receipt_object_is_preserved(self):
+        receipt = {"status": "scheduled", "video_id": "abcdefghijk"}
+        self.assertIs(normalize_receipt(receipt), receipt)
+
+    def test_normalize_lab_receipt_uses_last_object(self):
+        ru = {"status": "scheduled", "youtube_id": "abcdefghijk",
+              "publish_at": "2026-12-10T14:00:00+02:00"}
+        en = dict(ru, youtube_id="12345678901")
+        self.assertIs(normalize_receipt([ru, en]), en)
+        self.assertIs(normalize_receipt([ru, en, None]), en)
+        self.assertEqual(normalize_receipt([]), {})
+
+    def test_normalize_receipt_rejects_unsupported_root(self):
+        for value in (None, 42, "receipt", True):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                normalize_receipt(value)
+
     def test_all_confirmed_schedules_match_queue(self):
         queue = {q["id"]: q for q in json.loads(
             (ROOT / "publishing" / "queue.json").read_text(encoding="utf-8")
         )["items"]}
         folder = ROOT / "publishing" / "receipts"
         for receipt_path in folder.glob("*.json"):
-            receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-            if receipt.get("status") != "scheduled":
-                continue
-            q = queue.get(receipt_path.stem)
-            if not q:
-                continue
-            self.assertNotEqual(q.get("status"), "review", receipt_path.name)
-            if q.get("status") != "scheduled":
-                continue  # A confirmed public upload can be marked published.
-            expected = dt.datetime.fromisoformat(
-                (receipt.get("publish_at_utc") or receipt["publish_at"]).replace("Z", "+00:00")
-            ).astimezone(ZoneInfo("Europe/Tallinn"))
-            actual = dt.datetime.fromisoformat(q["slot"])
-            self.assertEqual(expected, actual, receipt_path.name)
+            raw = json.loads(receipt_path.read_text(encoding="utf-8"))
+            # Validate every scheduled entry, not only the Studio display choice.
+            normalize_receipt(raw)
+            entries = raw if isinstance(raw, list) else [raw]
+            for index, receipt in enumerate(entries):
+                with self.subTest(file=receipt_path.name, index=index):
+                    self.assertIsInstance(receipt, dict)
+                    if receipt.get("status") != "scheduled":
+                        continue
+                    q = queue.get(receipt_path.stem)
+                    if not q:
+                        continue
+                    self.assertNotEqual(q.get("status"), "review", receipt_path.name)
+                    if q.get("status") != "scheduled":
+                        continue  # A confirmed public upload can be marked published.
+                    expected = dt.datetime.fromisoformat(
+                        (receipt.get("publish_at_utc") or receipt["publish_at"]).replace("Z", "+00:00")
+                    ).astimezone(ZoneInfo("Europe/Tallinn"))
+                    actual = dt.datetime.fromisoformat(q["slot"])
+                    self.assertEqual(expected, actual, receipt_path.name)
 
 
 if __name__ == "__main__":
