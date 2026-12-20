@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_studio_site import build_review_queue, add_pending_uploads
+from build_studio_site import build_review_queue, add_pending_uploads, normalize_receipt
 
 
 class StudioReviewStateTests(unittest.TestCase):
@@ -92,26 +92,53 @@ class StudioReviewStateTests(unittest.TestCase):
         for state, vid in [("draft", "abcdefghijk"), ("scheduled", "bad_id")]:
             self.assertEqual(add_pending_uploads([], {"ghost": {"status": state, "video_id": vid}}, manifest), [])
 
+    def test_normalize_receipt_supported_formats(self):
+        ru = {"status": "scheduled", "youtube_id": "abcdefghijk"}
+        en = {"status": "scheduled", "youtube_id": "12345678901"}
+        self.assertEqual(normalize_receipt(ru), ru)
+        self.assertEqual(normalize_receipt([ru, en]), en)
+        self.assertEqual(normalize_receipt([ru, en, None]), en)
+        self.assertEqual(normalize_receipt([]), {})
+        self.assertEqual(normalize_receipt([None, 42]), {})
+        self.assertEqual(normalize_receipt(None), {})
+
+    def test_lab_receipt_arrays_have_no_main_queue_item(self):
+        queue = {q["id"] for q in json.loads(
+            (ROOT / "publishing" / "queue.json").read_text(encoding="utf-8")
+        )["items"]}
+        for name in ("lab_lift_20261210", "lab_shagi_20261208"):
+            with self.subTest(name=name):
+                raw = json.loads((ROOT / "publishing" / "receipts" /
+                                  (name + ".json")).read_text(encoding="utf-8"))
+                self.assertIsInstance(raw, list)
+                self.assertEqual(len(raw), 2)
+                self.assertTrue(all(isinstance(item, dict) for item in raw))
+                self.assertEqual(normalize_receipt(raw), raw[-1])
+                self.assertNotIn(name, queue)
+
     def test_all_confirmed_schedules_match_queue(self):
         queue = {q["id"]: q for q in json.loads(
             (ROOT / "publishing" / "queue.json").read_text(encoding="utf-8")
         )["items"]}
         folder = ROOT / "publishing" / "receipts"
         for receipt_path in folder.glob("*.json"):
-            receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-            if receipt.get("status") != "scheduled":
-                continue
+            raw = json.loads(receipt_path.read_text(encoding="utf-8"))
+            self.assertTrue(isinstance(raw, dict) or (
+                isinstance(raw, list) and raw and all(isinstance(item, dict) for item in raw)
+            ), f"Unsupported receipt format: {receipt_path.name}")
+            receipt = normalize_receipt(raw)
+            # If a multi-channel receipt ever joins the main queue, check
+            # every scheduled record rather than hiding conflicting dates.
+            records = raw if isinstance(raw, list) else [receipt]
             q = queue.get(receipt_path.stem)
-            if not q:
-                continue
-            self.assertNotEqual(q.get("status"), "review", receipt_path.name)
-            if q.get("status") != "scheduled":
-                continue  # A confirmed public upload can be marked published.
-            expected = dt.datetime.fromisoformat(
-                (receipt.get("publish_at_utc") or receipt["publish_at"]).replace("Z", "+00:00")
-            ).astimezone(ZoneInfo("Europe/Tallinn"))
-            actual = dt.datetime.fromisoformat(q["slot"])
-            self.assertEqual(expected, actual, receipt_path.name)
+            for record in records:
+                if record.get("status") == "scheduled" and q:
+                    self.assertNotEqual(q.get("status"), "review", receipt_path.name)
+                    if q.get("status") == "scheduled":
+                        expected = dt.datetime.fromisoformat(
+                            (record.get("publish_at_utc") or record["publish_at"]).replace("Z", "+00:00")
+                        ).astimezone(ZoneInfo("Europe/Tallinn"))
+                        self.assertEqual(expected, dt.datetime.fromisoformat(q["slot"]), receipt_path.name)
 
 
 if __name__ == "__main__":
