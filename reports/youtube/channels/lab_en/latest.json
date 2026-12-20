@@ -1,6 +1,6 @@
 {
   "start": "2026-12-04",
-  "end": "2026-12-18",
+  "end": "2026-12-19",
   "videos": {
     "8tgfdmN4Zxo": {
       "video": "8tgfdmN4Zxo",
@@ -55,8 +55,8 @@
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2026-12-19",
-  "fetched_at": "2026-12-19T13:23:49.997868+00:00",
+  "snapshot_date": "2026-12-20",
+  "fetched_at": "2026-12-20T13:33:45.104359+00:00",
   "inventory": [
     {
       "video_id": "8tgfdmN4Zxo",
@@ -123,7 +123,7 @@
   },
   "deep": {
     "start": "2026-12-04",
-    "end": "2026-12-18",
+    "end": "2026-12-19",
     "retention": {
       "8tgfdmN4Zxo": [],
       "F5EQPeHoIIs": []

@@ -1,7 +1,19 @@
 {
   "start": "2026-12-11",
-  "end": "2026-12-18",
+  "end": "2026-12-19",
   "videos": {
+    "P8CfNntCQpo": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "1ldFdDE9ocg": {
       "views": null,
       "engagedViews": null,
@@ -54,9 +66,23 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-19",
-  "fetched_at": "2026-12-19T13:23:49.997868+00:00",
+  "snapshot_date": "2026-12-20",
+  "fetched_at": "2026-12-20T13:33:45.104359+00:00",
   "inventory": [
+    {
+      "video_id": "P8CfNntCQpo",
+      "title": "Can AI give you access to what people learn at Harvard and MIT? | Mo Gawdat",
+      "published_at": "2026-12-20T08:08:49Z",
+      "duration": "PT21S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "1ldFdDE9ocg",
       "title": "Spyro takes the leap as Emestria loses its magic | A Realm Beyond #Ad",
@@ -92,7 +118,7 @@
       "duration": "PT13S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "0",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -115,15 +141,16 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "0",
+    "viewCount": "4",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "4"
+    "videoCount": "5"
   },
   "deep": {
     "start": "2026-12-11",
-    "end": "2026-12-18",
+    "end": "2026-12-19",
     "retention": {
+      "P8CfNntCQpo": [],
       "1ldFdDE9ocg": [],
       "zutL5XPzmpc": [],
       "qMIlX68ClIo": [],
