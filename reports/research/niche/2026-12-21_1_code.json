@@ -1,0 +1,442 @@
+{
+  "status": "ok",
+  "collected_at": "2026-12-21T12:55:04.099552Z",
+  "untrusted_external_data": true,
+  "search_config": {
+    "mode": "discover",
+    "production_track": "code",
+    "ai_focus": false,
+    "topic": null,
+    "channel_target": null,
+    "format": "shorts",
+    "exclude_clips_vlogs": true,
+    "subscribers": {
+      "min": null,
+      "max": 100000,
+      "allow_hidden": false
+    },
+    "views": {
+      "min": 100000,
+      "max": null
+    },
+    "published_window": {
+      "within_days": 30,
+      "after": null,
+      "before": null
+    },
+    "channel_age": {
+      "max_days": null,
+      "created_after": null,
+      "created_before": null
+    },
+    "channel_videos": {
+      "min": null,
+      "max": null
+    },
+    "breakout_thresholds": {
+      "min_views_to_subs_ratio": null,
+      "min_avg_views_per_day": null,
+      "min_successful_recent_uploads": null,
+      "min_median_recent_views": null
+    },
+    "content_language": "ru",
+    "qualitative_filters": {
+      "production_method": "code",
+      "automation_potential": "any",
+      "production_complexity": "any",
+      "topic_refinement": null
+    },
+    "budget": {
+      "depth": "quick",
+      "max_search_requests": 5,
+      "max_results": 10
+    }
+  },
+  "queries_executed": [
+    "what if animation #shorts",
+    "math visualization #shorts",
+    "bouncing ball #shorts",
+    "map animation #shorts",
+    "psychology facts #shorts"
+  ],
+  "stats": {
+    "discovered_videos": 274,
+    "discovered_channels": 185,
+    "qualified_channels": 2,
+    "returned_channels": 2,
+    "rejection_summary": {
+      "content_language_mismatch:en!=ru": 183,
+      "content_language_mismatch:hi!=ru": 37,
+      "subscribers_above_max:11300000>100000": 5,
+      "subscribers_above_max:116000>100000": 4,
+      "content_language_mismatch:te!=ru": 4,
+      "content_language_mismatch:id!=ru": 4,
+      "subscribers_above_max:106000>100000": 4,
+      "subscribers_above_max:278000>100000": 3,
+      "subscribers_above_max:112000>100000": 3,
+      "content_language_mismatch:bn!=ru": 3
+    }
+  },
+  "budget": {
+    "quota_units_used": 512,
+    "quota_budget_limit": 700,
+    "search_requests_used": 5,
+    "search_requests_limit": 5,
+    "requests_by_endpoint": {
+      "search": 5,
+      "videos": 6,
+      "channels": 4,
+      "playlistItems": 2
+    },
+    "failed_requests": 0,
+    "cache_hits": 0,
+    "cache_misses": 17,
+    "budget_exhausted": false,
+    "budget_exhausted_reason": null,
+    "official_quota_note": "Official costs: search.list=100 units, videos.list/channels.list/playlistItems.list=1 unit each (default project pool: 10,000 units/day; search.list default bucket: 100 calls/day)."
+  },
+  "niche_entry_verdict": {
+    "entry_rating_10": 4.8,
+    "verdict_code": "needs_validation",
+    "verdict_ru": "Заходить осторожно — требуется дополнительная проверка",
+    "verdict_en": "Cautious entry — needs additional validation first",
+    "strong_candidates_count": 0,
+    "repeatable_channels_count": 1,
+    "young_breakouts_count": 1,
+    "positive_signals": [
+      "1 channels show repeatable multi-video traction (not single-hit spikes)",
+      "1 channels are <=90 days old and already breaking out"
+    ],
+    "caution_signals": [],
+    "competition_note": "Assess market competition separately; small API samples do not prove low competition.",
+    "note": "Research heuristic only — not a probability of success or guaranteed monetization."
+  },
+  "candidates": [
+    {
+      "channel": {
+        "channel_id": "UCupaVWlQBgQ1m7UZJeIKmxQ",
+        "title": "Isaac Newton",
+        "handle": "@newton_iab",
+        "url": "https://www.youtube.com/@newton_iab",
+        "published_at": "2019-10-14T11:02:22.839665Z",
+        "channel_age_days": 2625,
+        "subscriber_count": 634,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          634,
+          634
+        ],
+        "subscriber_count_is_rounded": false,
+        "public_video_count": 29,
+        "total_channel_views": 2020837,
+        "country": "GB",
+        "default_language": null,
+        "description_snippet": "Математика, от которой хочется сказать «да ладно?!» 🤯 Telegram: t.me/newton_lab"
+      },
+      "best_video": {
+        "video_id": "4GAENTYBqVk",
+        "url": "https://www.youtube.com/shorts/4GAENTYBqVk",
+        "title": "Головоломка для художника, которая кажется невозможной",
+        "published_at": "2026-12-09T06:15:59Z",
+        "duration_seconds": 61,
+        "format_estimate": "shorts",
+        "format_confidence": "low",
+        "view_count": 459313,
+        "like_count": 7511,
+        "comment_count": 92,
+        "content_language": "ru",
+        "language_source": "api_video_language",
+        "tags": [],
+        "description_snippet": "Раскрась картинку хотя бы тремя цветами так, чтобы любая точка на границе одного цвета лежала на границе всех цветов сразу. С гладкими фигурами это невозможно, "
+      },
+      "matched_videos_in_discovery": 1,
+      "metrics": {
+        "views_to_subs_ratio": 724.47,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 12.28,
+        "avg_views_per_day_since_pub": 37403.3,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 14,
+        "format_scope_note": "computed on 14 recent shorts uploads",
+        "median_recent_views": 36260,
+        "max_recent_views": 553515,
+        "avg_recent_views": 99031.1,
+        "successful_recent_uploads_count": 2,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.399,
+        "consistency_score": 0.461,
+        "recent_upload_frequency_per_week": 3.5,
+        "recent_strategy_start_date": "2026-11-25",
+        "possible_niche_pivot": true,
+        "niche_pivot_note": "Channel created 2019-10-14, but observed uploads start 2026-11-25 (2598 days later) — possible pivot or dormant revival."
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Нарисуй такую коробку — и войдёшь в историю математики",
+          "views": 4008,
+          "duration_seconds": 44,
+          "published_at": "2026-12-21T06:00:38Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Сколько раз повернётся этот круг?",
+          "views": 17686,
+          "duration_seconds": 57,
+          "published_at": "2026-12-16T10:15:39Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Можно ли спрятать планеты внутри многогранников?",
+          "views": 83,
+          "duration_seconds": 57,
+          "published_at": "2026-12-14T07:51:03Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Можно ли превратить номер телефона в нули и единицы?",
+          "views": 37151,
+          "duration_seconds": 50,
+          "published_at": "2026-12-13T09:29:10Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Бесконечный мир внутри круга. Возможно, мы в нём живём",
+          "views": 652,
+          "duration_seconds": 1071,
+          "published_at": "2026-12-12T13:30:40Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "Головоломка для художника, которая кажется невозможной",
+          "views": 459313,
+          "duration_seconds": 61,
+          "published_at": "2026-12-09T06:15:59Z",
+          "format_estimate": "shorts"
+        }
+      ],
+      "classification": "emerging_breakout_channel",
+      "classification_reason": "Strong early traction (2 high-performing recent uploads; views/subs ratio 724.47).",
+      "deterministic_score": {
+        "deterministic_total": 49.3,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 30.0,
+          "breakout_max": 30.0,
+          "recent_performance": 12.9,
+          "recent_performance_max": 20.0,
+          "repeatability": 6.4,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "Shorts status inferred from duration only (no native API flag)"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.078,
+        "recurring_title_phrases": [
+          "можно ли"
+        ],
+        "duration_stddev_seconds": 255.6,
+        "duration_cv": 2.221,
+        "duration_consistency": "wide",
+        "high_cadence_young_channel": false,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 0.7,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 5.5,
+        "verdict_code": "needs_validation",
+        "verdict_ru": "Средне — требуется дополнительный анализ",
+        "verdict_en": "Moderate — needs additional validation",
+        "green_flags": [
+          "Early breakout traction on a small channel",
+          "Disproportionate reach (724x views-to-subscribers)"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    },
+    {
+      "channel": {
+        "channel_id": "UC6EwON5q2l22vAxsUoeApPw",
+        "title": "What If Lab",
+        "handle": "@whatiflab765",
+        "url": "https://www.youtube.com/@whatiflab765",
+        "published_at": "2026-10-30T13:22:06.271062Z",
+        "channel_age_days": 51,
+        "subscriber_count": 39900,
+        "subscriber_count_hidden": false,
+        "subscriber_count_bounds": [
+          39900,
+          39999
+        ],
+        "subscriber_count_is_rounded": true,
+        "public_video_count": 104,
+        "total_channel_views": 17681122,
+        "country": "UA",
+        "default_language": null,
+        "description_snippet": "Добро пожаловать в What If Lab — лабораторию школьных «что если…» 🧪 Что если вместо алгебры будет Brawl Stars? Что если ты видишь на минуту вперёд? Что если от твоего друга всегда воняет? Здесь мы берём обычную школу и…"
+      },
+      "best_video": {
+        "video_id": "dTc461HJwhI",
+        "url": "https://www.youtube.com/shorts/dTc461HJwhI",
+        "title": "Что, если исчезнет буква А? 😱 #shorts",
+        "published_at": "2026-12-19T15:08:37Z",
+        "duration_seconds": 132,
+        "format_estimate": "shorts",
+        "format_confidence": "medium",
+        "view_count": 976025,
+        "like_count": 17565,
+        "comment_count": 2277,
+        "content_language": "ru",
+        "language_source": "api_audio_language",
+        "tags": [
+          "что если",
+          "что если исчезнет буква",
+          "буква а",
+          "мир без буквы а",
+          "исчезла буква а",
+          "рулетка"
+        ],
+        "description_snippet": "Рулетка выбрала букву А — и она исчезла из мира! 🎡 Мама стала «мм», каша — «кш», кот обиделся и ушёл из дома, а двойку больше нельзя поставить… 😂 Но кто сможет "
+      },
+      "matched_videos_in_discovery": 3,
+      "metrics": {
+        "views_to_subs_ratio": 24.46,
+        "views_to_subs_ratio_note": null,
+        "video_age_days": 1.91,
+        "avg_views_per_day_since_pub": 511007.9,
+        "avg_views_per_day_note": "Lifetime average since publication, not live velocity."
+      },
+      "repeatability": {
+        "recent_uploads_analyzed": 9,
+        "format_scope_note": "computed on 9 recent shorts uploads",
+        "median_recent_views": 66057,
+        "max_recent_views": 976025,
+        "avg_recent_views": 228782.1,
+        "successful_recent_uploads_count": 3,
+        "success_view_threshold": 100000,
+        "top_video_view_share": 0.474,
+        "consistency_score": 0.506,
+        "recent_upload_frequency_per_week": 10.91,
+        "recent_strategy_start_date": "2026-12-16",
+        "possible_niche_pivot": false,
+        "niche_pivot_note": null
+      },
+      "recent_sample_videos": [
+        {
+          "title": "Что, если исчезнет буква К? 😱 #shorts",
+          "views": 14695,
+          "duration_seconds": 133,
+          "published_at": "2026-12-21T11:56:10Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "НАС 35 000! 🎉 Спасибо каждому и с Новым годом! #shorts",
+          "views": 29426,
+          "duration_seconds": 76,
+          "published_at": "2026-12-20T12:04:01Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Русского школьника отправили в Корею и Англию. Где он сломается?",
+          "views": 22954,
+          "duration_seconds": 1018,
+          "published_at": "2026-12-20T11:00:30Z",
+          "format_estimate": "long"
+        },
+        {
+          "title": "Что, если исчезнет буква Р? 😱 #shorts",
+          "views": 674598,
+          "duration_seconds": 128,
+          "published_at": "2026-12-20T06:50:12Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Что, если исчезнет буква А? 😱 #shorts",
+          "views": 976025,
+          "duration_seconds": 132,
+          "published_at": "2026-12-19T15:08:37Z",
+          "format_estimate": "shorts"
+        },
+        {
+          "title": "Я проснулся в теле Деда Мороза 31 декабря",
+          "views": 5802,
+          "duration_seconds": 665,
+          "published_at": "2026-12-19T11:13:07Z",
+          "format_estimate": "long"
+        }
+      ],
+      "classification": "repeatable_high_performing_format",
+      "classification_reason": "3 of 9 recent uploads hit >= 100,000 views (median 66,057, top video share 47%).",
+      "deterministic_score": {
+        "deterministic_total": 39.5,
+        "deterministic_max": 65.0,
+        "breakdown": {
+          "breakout_performance": 13.1,
+          "breakout_max": 30.0,
+          "recent_performance": 17.0,
+          "recent_performance_max": 20.0,
+          "repeatability": 9.4,
+          "repeatability_max": 15.0
+        },
+        "data_confidence": "High",
+        "confidence_notes": [
+          "subscriber count rounded to 3 significant figures by YouTube"
+        ],
+        "note": "Deterministic score (0-65) measures observed channel traction only, not probability of success."
+      },
+      "pipeline_signals": {
+        "title_template_score": 0.094,
+        "recurring_title_phrases": [
+          "если исчезнет",
+          "исчезнет буква",
+          "проснулся теле"
+        ],
+        "duration_stddev_seconds": 322.6,
+        "duration_cv": 0.917,
+        "duration_consistency": "wide",
+        "high_cadence_young_channel": true,
+        "clip_or_vlog_signals": [],
+        "is_likely_clip_or_vlog": false,
+        "pipeline_signal_score": 3.3,
+        "note": "Metadata-only structural fingerprint; indicators of templated production, not proof of AI or code."
+      },
+      "entry_signal": {
+        "entry_rating_10": 5.2,
+        "verdict_code": "needs_validation",
+        "verdict_ru": "Средне — требуется дополнительный анализ",
+        "verdict_en": "Moderate — needs additional validation",
+        "green_flags": [
+          "Repeatable format across multiple recent uploads",
+          "Young channel (51 days old) gaining rapid traction",
+          "3 of 9 recent uploads passed the view benchmark"
+        ],
+        "red_flags": [],
+        "note": "Deterministic entry indicator based on observed traction and metadata; combine with LLM automation & competition review before launching."
+      },
+      "historical_delta": null
+    }
+  ],
+  "relaxation_suggestions": [
+    "Relax content language filter (many creators leave API language tags unset; 244 excluded).",
+    "Increase max subscribers from 100,000 to 300,000 (57 candidates excluded).",
+    "Lower minimum views from 100,000 to 50,000 (27 candidates excluded)."
+  ],
+  "api_error": null,
+  "warnings": [],
+  "limitations": [
+    "YouTube Data API v3 has no native isShort boolean; Shorts are inferred from duration <= 180s and #shorts cues.",
+    "Public subscriberCount is rounded down to 3 significant figures by YouTube; hidden counts are never treated as zero.",
+    "Public videoCount includes public Shorts and long-form uploads, excluding private/unlisted videos.",
+    "avg_views_per_day_since_pub is lifetime average since publication, not instantaneous live velocity.",
+    "Metadata-only automation analysis is qualitative and cannot prove AI or code usage without media inspection."
+  ]
+}
