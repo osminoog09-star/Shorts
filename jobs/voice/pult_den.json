@@ -1,0 +1,5 @@
+{"job_id":"pult_den","speaker":"voice_fn","voice_id":"m1lash-voice-fn-v1","language":"ru","utterances":[
+ {"id":"d1","text":"Пап, какую?","rate":1.0,"asr_text_aliases":["Пап, какую","Пап какую?"]},
+ {"id":"d2","text":"Пап. Это пульт от люстры.","rate":1.0,"asr_text_aliases":["Пап, это пульт от люстры.","Пап это пульт от люстры"]},
+ {"id":"d3","text":"Как было?","rate":1.0,"asr_text_aliases":["Как было"]}
+]}
