@@ -1,18 +1,13 @@
 {
- "as_of": "2026-12-17",
- "built": "2026-12-20T13:34:28.229254+00:00",
+ "as_of": "2026-12-18",
+ "built": "2026-12-21T16:58:37.904906+00:00",
  "engaged_views": true,
  "pace": {
-  "subs_per_day": 1.14,
-  "shorts_views_per_day": 3297,
+  "subs_per_day": 1.57,
+  "shorts_views_per_day": 3943,
   "long_hours_per_day": 0.0
  },
  "shorts_daily_90": [
-  {
-   "day": "2026-09-19",
-   "views": 0,
-   "all": 0
-  },
   {
    "day": "2026-09-20",
    "views": 0,
@@ -457,6 +452,11 @@
    "day": "2026-12-17",
    "views": 8010,
    "all": 15222
+  },
+  {
+   "day": "2026-12-18",
+   "views": 5828,
+   "all": 11220
   }
  ],
  "tiers": [
@@ -469,22 +469,22 @@
     "target": 500,
     "unit": "подп.",
     "pct": 18.4,
-    "eta_days": 357,
-    "eta_date": "2027-12-12",
+    "eta_days": 260,
+    "eta_date": "2027-09-07",
     "need": "нужно ~14/день, чтобы за месяц"
    },
    "uploads": {
-    "current": 46,
+    "current": 47,
     "target": 3,
     "ok": true
    },
    "paths": [
     {
      "name": "3 млн просмотров Shorts / 90 дн",
-     "current": 61124,
+     "current": 66952,
      "target": 3000000,
      "unit": "просм.",
-     "pct": 2.0,
+     "pct": 2.2,
      "eta_days": null,
      "eta_date": null,
      "need": "нужно ≈33 334 в день"
@@ -512,17 +512,17 @@
     "target": 1000,
     "unit": "подп.",
     "pct": 9.2,
-    "eta_days": 795,
-    "eta_date": "2029-02-22",
+    "eta_days": 578,
+    "eta_date": "2028-07-21",
     "need": "нужно ~31/день, чтобы за месяц"
    },
    "paths": [
     {
      "name": "10 млн просмотров Shorts / 90 дн",
-     "current": 61124,
+     "current": 66952,
      "target": 10000000,
      "unit": "просм.",
-     "pct": 0.6,
+     "pct": 0.7,
      "eta_days": null,
      "eta_date": null,
      "need": "нужно ≈111 112 в день"

@@ -1,44 +1,47 @@
 {
   "start": "2026-12-11",
-  "end": "2026-12-19",
+  "end": "2026-12-20",
   "videos": {
-    "P8CfNntCQpo": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
+    "zutL5XPzmpc": {
+      "video": "zutL5XPzmpc",
+      "views": 3,
+      "engagedViews": 1,
+      "averageViewPercentage": 42.32,
+      "averageViewDuration": 13,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
     },
     "1ldFdDE9ocg": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
-    "zutL5XPzmpc": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
+      "video": "1ldFdDE9ocg",
+      "views": 1,
+      "engagedViews": 0,
+      "averageViewPercentage": 0,
+      "averageViewDuration": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
     },
     "qMIlX68ClIo": {
+      "video": "qMIlX68ClIo",
+      "views": 0,
+      "engagedViews": 0,
+      "averageViewPercentage": 0,
+      "averageViewDuration": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
+    "P8CfNntCQpo": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -66,8 +69,8 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-20",
-  "fetched_at": "2026-12-20T13:33:45.104359+00:00",
+  "snapshot_date": "2026-12-21",
+  "fetched_at": "2026-12-21T16:57:54.082595+00:00",
   "inventory": [
     {
       "video_id": "P8CfNntCQpo",
@@ -148,7 +151,7 @@
   },
   "deep": {
     "start": "2026-12-11",
-    "end": "2026-12-19",
+    "end": "2026-12-20",
     "retention": {
       "P8CfNntCQpo": [],
       "1ldFdDE9ocg": [],
@@ -159,8 +162,19 @@
     "sharing": [],
     "countries": [],
     "age_gender": [],
-    "devices": [],
-    "subs_daily": [],
+    "devices": [
+      {
+        "deviceType": "DESKTOP",
+        "views": 4
+      }
+    ],
+    "subs_daily": [
+      {
+        "day": "2026-12-18",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    ],
     "errors": {
       "subscribed_status": 400
     }
