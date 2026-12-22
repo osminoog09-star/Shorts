@@ -1,17 +1,183 @@
 {
-  "status": "partial",
-  "updated_at": "2026-12-22T13:59:13.522490Z",
-  "last_attempt_at": "2026-12-22T13:59:13.522490Z",
-  "feeds_ok": 6,
-  "feeds_failed": 1,
-  "errors": [
-    {
-      "source": "NASA News",
-      "error_type": "ValueError"
-    }
-  ],
+  "status": "success",
+  "updated_at": "2026-12-22T23:05:13.439924Z",
+  "last_attempt_at": "2026-12-22T23:05:13.439924Z",
+  "feeds_ok": 7,
+  "feeds_failed": 0,
+  "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "aac9ac2416e8adc283",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T22:30:19Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b4cd195f2183a05037",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-22T22:28:49Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "32735b7ec05b5da999",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-22T21:57:06Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d65a5b447cc5d71c7c",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-22T21:13:30Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a13fa100bb54b4081f",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T20:54:28Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5ba9d45ee51988b741",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-22T20:43:51Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f05c85e3c5b7cc31a3",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T20:30:45Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8e794b3c946a116384",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-22T20:29:55Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "bc00551f48e646dd88",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "category": "ai",
+      "source": "MIT AI",
+      "published_at": "2026-12-22T20:15:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "fb38a45e5bf937bfb5",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T19:55:05Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "649f4c9ce0404bf60b",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-22T19:43:10Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7aa50cd8b2bfff7d5c",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T19:30:18Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "71c683c4ef2f7c32c3",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T17:20:26Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4f28525cabac4d26b0",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-22T16:41:50Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6d2aa140b855ce62a3",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-22T15:57:10Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "83f1cdf14155f95e98",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-22T15:45:15Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d5fbd19cef1d8536dd",
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T15:22:25Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "9b477168eaddfa0822",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-22T15:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "47245b4c3d628f47ba",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T14:12:21Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "fd11a2c641581e401d",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -76,6 +242,15 @@
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
+      "id": "bad74d8359e6338c01",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-21T22:06:50Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
       "id": "d6a857fefe9d04c76d",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -112,12 +287,30 @@
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
+      "id": "ffc0746352c3f1befd",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-21T21:27:20Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
       "id": "32295bde6758c43119",
       "title": "When AI can outthink us, what still makes humans special?",
       "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-21T21:08:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "23ded68d04fc4ae6b5",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-21T21:05:16Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
@@ -532,204 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-18T21:06:44Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "712927d025db74dd1f",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T20:48:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f7a0e2eee2b39cf8f7",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-18T20:48:26Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6f4687eb996688edbc",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "category": "space",
-      "source": "NASA Technology",
-      "published_at": "2026-12-18T20:21:49Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a61e93944664ea591f",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T19:40:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "52ebae2a3a561380b9",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T19:22:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8938ba185c47231cdb",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T18:41:54Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7006916e2d14286c23",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T17:59:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0b36b43c7ba8af461b",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T17:45:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "28e33c19c210119c51",
-      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
-      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-      "category": "robotics",
-      "source": "IEEE Spectrum Robotics",
-      "published_at": "2026-12-18T17:30:01Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1afaa5f070ef643bd4",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T17:23:52Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "280f9e69dd10cc38d7",
-      "title": "Space Station Festivities",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T17:10:13Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fac4abea06e12d06f2",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T17:00:22Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6ccbd78e87bbc27d93",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T17:00:17Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "079f19b76519cc9c95",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T16:33:45Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "74bd76d907156f1c52",
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-12-18T16:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "89e5ed66400dbe2321",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-18T16:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a06b89879a69ae479e",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T15:47:52Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "657c5aabdd0e1f0646",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "category": "space",
-      "source": "NASA Technology",
-      "published_at": "2026-12-18T15:42:24Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7130fc2768d7a5fb6e",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T15:27:54Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "4412bb3a4c6d6a1655",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T15:26:35Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "eea2c8231eba3bf3da",
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T15:23:15Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8b299a6c2de048f1c5",
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T15:22:51Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
