@@ -28,7 +28,11 @@ def mix():
     rep = []
     for l in P["lines"]:
         src = W/"v"/f"{l['id']}_{l['take']}.wav"; o = W/"v"/f"{l['id']}.f32"
-        af = f"atrim={l['a']}:{l['b']},asetpts=PTS-STARTPTS,atempo={l['rate']},aresample={SR}," \
+        z, zr = sf.read(src); a, b = l["a"], l["b"]; f8 = int(.008*zr)
+        parts = [z[int(a*zr):int(l["cut"][0]*zr)], z[int(l["cut"][1]*zr):int(b*zr)]] if l.get("cut") else [z[int(a*zr):int(b*zr)]]
+        for y in parts: y[:f8] *= np.linspace(0, 1, f8); y[-f8:] *= np.linspace(1, 0, f8)
+        src = W/"v"/f"{l['id']}_cut.wav"; sf.write(src, np.concatenate(parts), zr, subtype="FLOAT")
+        af = f"atempo={l['rate']},aresample={SR}," \
              "highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.1:g=3,treble=g=1.5:f=8000," \
              "acompressor=threshold=-24dB:ratio=3.2:attack=4:release=90:makeup=2"
         sh("ffmpeg", "-v", "error", "-y", "-i", src, "-af", af, "-ac", "1", "-f", "f32le", o)
