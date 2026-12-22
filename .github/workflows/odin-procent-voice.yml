@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 80
     strategy:
       fail-fast: false
-      matrix: { shard: [0, 1, 2, 3] }
+      matrix: { shard: [2, 3] }
     env:
       SHARD: ${{ matrix.shard }}
       HF_HOME: ${{ github.workspace }}/.hf-public-models

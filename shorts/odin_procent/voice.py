@@ -24,7 +24,9 @@ def synth():
     torch.set_num_threads(os.cpu_count() or 2)
     lines = nl.validate(); ref = json.loads((nl.ROOT/"registry.json").read_bytes())["reference"]
     asr = WhisperModel(os.environ["WHISPER_LOCAL_PATH"], device="cpu", compute_type="int8")
-    model = Qwen3TTSModel.from_pretrained(os.environ["QWEN_LOCAL_PATH"], device_map="cpu", dtype=torch.bfloat16,
+    # на процессорах без bf16 bfloat16 эмулируется и считается в 5-10 раз дольше
+    dt = torch.bfloat16 if "bf16" in Path("/proc/cpuinfo").read_text() else torch.float32; print("dtype", dt, flush=True)
+    model = Qwen3TTSModel.from_pretrained(os.environ["QWEN_LOCAL_PATH"], device_map="cpu", dtype=dt,
                                           attn_implementation="eager", local_files_only=True)
     prompts, rows = {}, []
     for i, l in enumerate(lines):
