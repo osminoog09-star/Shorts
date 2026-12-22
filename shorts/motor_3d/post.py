@@ -19,9 +19,10 @@ if only:
     for i in only:
         n=next(k for k,(a,b) in enumerate(ch) if a<=i<b); c=cv2.VideoCapture(f'seg/c{n}.mp4'); c.set(cv2.CAP_PROP_POS_FRAMES,i-ch[n][0]); im=c.read()[1]; cv2.imwrite(f'pv_{i}.jpg',comp(grade(im,tau(i/30)),i)) 
     sys.exit()
-ff=subprocess.Popen(f'ffmpeg -y -v error -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 {out}'.split(),stdin=subprocess.PIPE); i=0
+dup=set(json.load(open('dup.json')))   # frames whose shutter crosses a camera cut: hold the previous clean frame
+ff=subprocess.Popen(f'ffmpeg -y -v error -f rawvideo -pix_fmt bgr24 -s {W}x{H} -r 30 -i - -c:v libx264 -crf 20 -maxrate 12M -bufsize 24M -preset fast -pix_fmt yuv420p -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 {out}'.split(),stdin=subprocess.PIPE); i=0
 for n,(a,b) in enumerate(ch):
     c=cv2.VideoCapture(f'seg/c{n}.mp4'); assert i==a
     while i<b:
-        ok,im=c.read(); assert ok,(n,i); ff.stdin.write(comp(grade(im,tau(i/30)),i).tobytes()); i+=1
+        ok,im=c.read(); assert ok,(n,i); im=last if i in dup else im; last=im; ff.stdin.write(comp(grade(im,tau(i/30)),i).tobytes()); i+=1
 assert i==N; ff.stdin.close(); assert ff.wait()==0; print('ok',i)
