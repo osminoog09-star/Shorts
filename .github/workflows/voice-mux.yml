@@ -24,7 +24,7 @@ jobs:
           set -euo pipefail
           [[ "$MUX" =~ ^[a-z][a-z0-9_]{2,48}$ && "$VJ" =~ ^[a-z][a-z0-9_]{2,48}$ && "$REF" =~ ^[A-Za-z0-9_/.-]*$ ]] || { echo '::error::bad id'; exit 1; }
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q pillow numpy
+          pip install -q pillow numpy faster-whisper==1.2.1
           B="$(python -c "import json;print(json.load(open('jobs/mux/$MUX.json'))['body'])")"
           if [ -n "$REF" ]; then git fetch -q --depth 1 origin "$REF"; mkdir -p "$(dirname "$B")"; git show "FETCH_HEAD:$(basename "$B")" > "$B"; fi
           ls -la "$B"
@@ -48,6 +48,13 @@ jobs:
           ffmpeg -hide_banner -i "$F" -af ebur128=peak=true -f null - 2>&1 | tail -12 | tee "$Q/loudness.txt"
           # loudness per second (numbers only) to check voice against engine and music
           ffmpeg -hide_banner -i "$F" -af ebur128 -f null - 2>&1 | grep -oE "t: *[0-9.]+ .* M: *-?[0-9.]+" | awk 'NR%5==0' > "$Q/momentary.txt" || true
+          # final mix ASR: is every word still heard over engine and music, and in sync with captions (text only)
+          HF_HUB_DISABLE_TELEMETRY=1 python - "$F" "$Q/final_asr.json" <<'PY'
+          import json, sys
+          from faster_whisper import WhisperModel
+          segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(sys.argv[1], language="ru", beam_size=5, word_timestamps=True, condition_on_previous_text=False)
+          json.dump([[w.word.strip(), round(w.start, 2), round(w.end, 2), round(w.probability, 2)] for s in segs for w in s.words], open(sys.argv[2], "w"), ensure_ascii=False)
+          PY
           cp "$O/mux_report.json" "$Q/"; sha256sum "$F" | tee "$Q/sha.txt"
           python scripts/drive_private_upload.py --folder "${MUX}_review_${{ github.run_number }}" "$F" "$Q/check.json" "$Q/mux_report.json"
           python -c "import json;r=json.load(open('drive_review_receipt.json'));print(r['folder_url']);print(r['files'][0]['url'])" | tee "$Q/drive_folder.txt"

@@ -37,5 +37,6 @@
    "id": "m8",
    "at": 45.59
   }
- ]
+ ],
+ "master_af": "volume=3dB,aresample=192000,alimiter=limit=0.62:attack=3:release=60:level=false,aresample=48000"
 }
