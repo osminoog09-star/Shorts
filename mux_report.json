@@ -1,0 +1,103 @@
+{
+  "out": "motor_iznutri_denis.mp4",
+  "body": "videos/motor_3d_body.mp4",
+  "lines": [
+    {
+      "id": "m1",
+      "at": 0.25,
+      "text": "У тебя под капотом гремит сто взрывов в секунду! А ты спокойно едешь за хлебом.",
+      "asr_text": "У тебя под капотом гримит 100 взрывов в секунду, а ты спокойно идешь за хлебом.",
+      "asr_similarity": 0.9351,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m1.wav"
+    },
+    {
+      "id": "m2",
+      "at": 6.25,
+      "text": "Давай разберём этот мотор! Внизу коленвал, на нём шатуны... и четыре поршня.",
+      "asr_text": "Давай разберем этот мотор. Внизу коленвал, на нем шатунный и четыре поршня.",
+      "asr_similarity": 0.9859,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m2.wav"
+    },
+    {
+      "id": "m3",
+      "at": 12.01,
+      "text": "Сверху головка: шестнадцать клапанов, свечи и два распредвала. А теперь... режем пополам!",
+      "asr_text": "Сверху головка 16 клапанов, свечи и два распредвала. А теперь режем пополам.",
+      "asr_similarity": 0.9161,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m3.wav"
+    },
+    {
+      "id": "m4",
+      "at": 18.77,
+      "text": "Первый такт — впуск. Поршень летит вниз и засасывает воздух с бензином.",
+      "asr_text": "Первый такт впуск. Поршин летит вниз и засасывает воздух с бензином.",
+      "asr_similarity": 0.9774,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m4.wav"
+    },
+    {
+      "id": "m5",
+      "at": 24.03,
+      "text": "Второй — сжатие. Поршень давит эту смесь раз в десять! И тут... искра!",
+      "asr_text": "Второе сжатие. Поршин давит эту смесь раз в 10 и тут искра.",
+      "asr_similarity": 0.8908,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m5.wav"
+    },
+    {
+      "id": "m6",
+      "at": 29.66,
+      "text": "Бах! Рабочий ход! Только этот удар и толкает машину. Остальные три такта катаются за его счёт.",
+      "asr_text": "Бах, рабочий ход, только этот удар и толкает машину. Остальные три такта катаются за его счет.",
+      "asr_similarity": 1.0,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m6.wav"
+    },
+    {
+      "id": "m7",
+      "at": 37.25,
+      "text": "Четвёртый — выпуск. Дым в трубу, и всё по новой! А цилиндры стреляют по очереди: один, три, четыре, два!",
+      "asr_text": "четвертый выпуск. Дым в трубу и все по новой. А цилиндры стреляют по очереди. 1, 3, 4, 2.",
+      "asr_similarity": 0.8864,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m7.wav"
+    },
+    {
+      "id": "m8",
+      "at": 45.59,
+      "text": "Поэтому мотор и крутится так ровно. Спасибо, что досмотрел! Ставь лайк и подпишись!",
+      "asr_text": "Поэтому мотор и крутится так ровно. Спасибо что досмотрел, ставь лайк и подпишись.",
+      "asr_similarity": 1.0,
+      "speaker": "denis",
+      "voice_id": "denis-qwen3tts-reference-v1",
+      "engine": "qwen3-tts-local",
+      "rate": 1.0,
+      "source_file": "audio/m8.wav"
+    }
+  ],
+  "owner_hearing": "pending"
+}
