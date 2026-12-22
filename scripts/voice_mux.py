@@ -48,7 +48,7 @@ cmd = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", fc, "-map", "0
        *(["-c:v", "copy"] if cfg.get("copy_video") else
          ["-c:v", "libx264", "-preset", "slow", "-crf", str(cfg.get("crf", 23)), "-pix_fmt", "yuv420p",
           "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]),
-       "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(dst)]
+       "-c:a", "aac", "-b:a", cfg.get("audio_bitrate", "192k"), "-ar", "48000", "-movflags", "+faststart", str(dst)]
 subprocess.run(cmd, check=True)
 (out / "mux_report.json").write_text(json.dumps({"out": dst.name, "body": cfg["body"], "lines": report,
                                                  "owner_hearing": "pending"}, ensure_ascii=False, indent=2), encoding="utf-8")
