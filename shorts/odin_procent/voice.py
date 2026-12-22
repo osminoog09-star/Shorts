@@ -1,6 +1,6 @@
 """Озвучка «Один процент» пятью голосами студии (приватный набор Northlight, только чтение).
 fetch -> synth -> save. WAV уходят только в приватный Drive; в ветку qa/odin_procent - одни числа."""
-import json, os, re, sys, hashlib
+import json, os, re, sys, time, hashlib
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(R/"scripts"))
 import northlight_tts as nl
@@ -11,7 +11,9 @@ NUM = Path(os.environ["RUNNER_TEMP"])/"odin_numbers"
 
 def fetch():
     nl.fetch(vp.approved()["voice_out_folder_id"], BUNDLE, {"sha256": SHA})
-    (nl.ROOT/"lines.json").write_bytes((HERE/"lines.json").read_bytes()); nl.validate()
+    L = json.loads((HERE/"lines.json").read_bytes()); k = os.environ.get("SHARD", "")
+    if k: L = L[int(k)::4]
+    (nl.ROOT/"lines.json").write_text(json.dumps(L, ensure_ascii=False), encoding="utf-8"); nl.validate()
 
 def synth():
     import torch, numpy as np, soundfile as sf, librosa
@@ -30,10 +32,11 @@ def synth():
         if v not in prompts:
             prompts[v] = model.create_voice_clone_prompt(ref_audio=str(nl.ROOT/(v+".wav")), ref_text=ref, x_vector_only_mode=False)
         for t in range(l["takes"]):
-            torch.manual_seed(2200+i*100+t)
+            torch.manual_seed(2200+int(l['id'][1:])*100+t); t0 = time.time()
             with torch.inference_mode():
                 w, sr = model.generate_voice_clone(text=l["text"], language="Russian", voice_clone_prompt=prompts[v],
                     max_new_tokens=max(60, min(300, 30+len(l["text"])*2)), temperature=.9, top_p=.95, repetition_penalty=1.05)
+            print(l['id'], t, 'gen', round(time.time()-t0), 's', flush=True)
             w = np.asarray(w[0], dtype=np.float32); p = nl.OUT/f"{l['id']}_{t}.wav"; sf.write(p, w, sr, subtype="PCM_16")
             segs, _ = asr.transcribe(str(p), language="ru", beam_size=4, condition_on_previous_text=False, word_timestamps=True)
             words = [[x.word.strip(), round(x.start, 2), round(x.end, 2)] for s in segs for x in (s.words or [])]
@@ -51,7 +54,7 @@ def synth():
 
 def save():
     tok = vp.refresh_access_token(os.environ)
-    fid = nl.make_folder(vp.approved()["voice_out_folder_id"], "odin_procent_audio", tok)
+    fid = nl.make_folder(vp.approved()["voice_out_folder_id"], "odin_procent_audio_"+os.environ.get("SHARD", "all"), tok)
     ids = {}
     for p in sorted(nl.OUT.glob("*.wav")): vp.upload_file(fid, p, tok)
     (NUM/"voice_folder.txt").write_text(fid)

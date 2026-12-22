@@ -1,0 +1,58 @@
+name: Odin procent · mix (PRIVATE result)
+# Готовый MP4 - только приватный Drive. В ветку qa/odin_procent_mix - отчёт и ссылка. YouTube не трогает.
+on:
+  push:
+    branches: ['claude/odin-procent']
+    paths: ['shorts/odin_procent/plan.json']
+permissions:
+  contents: write
+concurrency:
+  group: odin-procent-mix
+  cancel-in-progress: true
+jobs:
+  mix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { HF_HUB_DISABLE_TELEMETRY: '1' }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            tools/voice
+            shorts/odin_procent
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q numpy soundfile 'faster-whisper==1.2.1'
+      - name: Fetch chosen takes
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: python shorts/odin_procent/mix.py fetch
+      - name: Mix
+        run: python shorts/odin_procent/mix.py mix
+      - name: Upload to private Drive
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          python scripts/drive_private_upload.py --folder "odin_procent_review_${{ github.run_number }}" "$RUNNER_TEMP/odin_mix/M1lash_Odin_procent.mp4"
+          cp drive_review_receipt.json "$RUNNER_TEMP/odin_mix/qa/"
+      - name: Push report
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir "$RUNNER_TEMP/q" && cd "$RUNNER_TEMP/q" && git init -q && git checkout -q -b qa/odin_procent_mix
+          cp "$RUNNER_TEMP"/odin_mix/qa/* . && git add .
+          git -c user.name=qa-bot -c user.email=qa-bot@users.noreply.github.com commit -qm "odin_procent mix ${{ github.run_id }}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" qa/odin_procent_mix
+      - if: always()
+        run: rm -rf -- "$RUNNER_TEMP/odin_mix"

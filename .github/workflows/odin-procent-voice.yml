@@ -7,13 +7,17 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: odin-procent-voice
+  group: odin-procent-voice-${{ github.sha }}
   cancel-in-progress: false
 jobs:
   synthesize:
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3] }
     env:
+      SHARD: ${{ matrix.shard }}
       HF_HOME: ${{ github.workspace }}/.hf-public-models
       HF_HUB_DISABLE_TELEMETRY: '1'
       DO_NOT_TRACK: '1'
@@ -102,9 +106,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir "$RUNNER_TEMP/q" && cd "$RUNNER_TEMP/q" && git init -q && git checkout -q -b qa/odin_procent
+          mkdir "$RUNNER_TEMP/q" && cd "$RUNNER_TEMP/q" && git init -q && git checkout -q -b qa/odin_procent_s${SHARD}
           cp "$RUNNER_TEMP"/odin_numbers/* . && git add .
           git -c user.name=qa-bot -c user.email=qa-bot@users.noreply.github.com commit -qm "odin_procent takes ${{ github.run_id }}"
-          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" qa/odin_procent
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" qa/odin_procent_s${SHARD}_s${SHARD}
       - if: always()
         run: rm -rf -- "$RUNNER_TEMP/northlight-private"
