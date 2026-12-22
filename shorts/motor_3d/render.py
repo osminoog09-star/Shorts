@@ -101,7 +101,7 @@ def gasset(g,cyc,t,op):
         for q,v in zip(e,(a,b,c_)): q.color=(*v,1)
         em.inputs['Strength'].default_value=st; al.inputs['To Min'].default_value=a0*op; al.inputs['To Max'].default_value=a1*op; nz.inputs['W'].default_value=t*sp; mp.inputs['Location'].default_value=(0,0,-t*sp*.5)
     H=((.55,.022,.001),(1.,.13,.006),(1.,.47,.07)); C_=((.16,.010,.002),(.42,.035,.004),(.80,.12,.012)); G=((.035,.036,.040),(.10,.10,.11),(.26,.26,.28)); B0=((.012,.05,.16),(.04,.16,.50),(.16,.42,.95)); B1=((.05,.02,.30),(.16,.07,.80),(.50,.36,1.))
-    if cyc<180: k=ss(45,175,cyc); q=[lerp(x,y,k) for x,y in zip(H,C_)]; c3(*q,2.2+7*math.exp(-cyc/22)-.9*k,.62-.25*k,.97-.22*k,2.6)
+    if cyc<180: k=ss(45,175,cyc); q=[lerp(x,y,k) for x,y in zip(H,C_)]; c3(*q,2.2+20*math.exp(-cyc/16)-.9*k,.62-.25*k,.97-.22*k,2.6)
     elif cyc<360: k=ss(180,245,cyc); q=[lerp(x,y,k) for x,y in zip(C_,G)]; c3(*q,1.3-.3*k,.30,.72-.12*k,1.2)
     elif cyc<540: k=ss(362,430,cyc); c3(*B0,1.0,.05*k,.42*k,1.1)
     else: k=ss(560,715,cyc); q=[lerp(x,y,k) for x,y in zip(B0,B1)]; c3(*q,1.+1.2*k,.05+.40*k,.42+.45*k,1.1+k*.5)
@@ -119,6 +119,15 @@ def area(name,sx,sy,pw,colr):
 top=area('top',9,5,1500,(1,.96,.90)); keyL=area('key',4,7,1500,(1,.93,.84)); rimL=area('rim',1.6,9,1500,(.62,.78,1)); fill=area('fill',8,8,620,(.75,.86,1)); warm=area('warm',1.4,8,650,(1,.62,.34))
 def aim(o,p,q): o.location=p; o.rotation_euler=(Vector(q)-Vector(p)).to_track_quat('-Z','Y').to_euler()
 FX=bpy.data.lights.new('fx','POINT'); FX.color=(1,.50,.18); FX.shadow_soft_size=.18; FXo=bpy.data.objects.new('fx',FX); col.objects.link(FXo)
+# spark arc
+import random
+m=bpy.data.materials.new('arc'); m.use_nodes=True; n=m.node_tree.nodes; l=m.node_tree.links; n.clear(); out=N(n,'ShaderNodeOutputMaterial'); AE=N(n,'ShaderNodeEmission'); AE.inputs['Color'].default_value=(.55,.72,1,1); l.new(AE.outputs[0],out.inputs[0])
+ac=bpy.data.curves.new('arc','CURVE'); ac.dimensions='3D'; ac.bevel_depth=.0065; ac.bevel_resolution=1; ac.materials.append(m); ARC=bpy.data.objects.new('arc',ac); col.objects.link(ARC); ARC.visible_shadow=False
+def arcs(f):
+    rn=random.Random(f); ac.splines.clear()
+    for b_ in range(4):
+        p0=Vector((-1.56,rn.uniform(-.02,.02),2.225)); ang=rn.uniform(-1.1,1.1) if b_ else 0; L_=rn.uniform(.05,.13) if b_ else .07; q=ac.splines.new('POLY'); q.points.add(6)
+        for i in range(7): u=i/6; q.points[i].co=(p0.x,p0.y+math.sin(ang)*L_*u+rn.uniform(-.012,.012)*(0<i<6),p0.z-math.cos(ang)*L_*u*.8+rn.uniform(-.010,.010),1); q.points[i].radius=(1-.6*u)*(1.3 if b_==0 else .6)
 # slicing plane
 m=bpy.data.materials.new('laser'); m.use_nodes=True; n=m.node_tree.nodes; l=m.node_tree.links; n.clear(); out=N(n,'ShaderNodeOutputMaterial'); em=N(n,'ShaderNodeEmission'); em.inputs['Color'].default_value=(1,.16,.04,1); tr=N(n,'ShaderNodeBsdfTransparent'); ms=N(n,'ShaderNodeMixShader'); co=N(n,'ShaderNodeTexCoord'); br=N(n,'ShaderNodeTexBrick'); br.offset=0; br.inputs['Scale'].default_value=1; br.inputs['Brick Width'].default_value=.4; br.inputs['Row Height'].default_value=.4; br.inputs['Mortar Size'].default_value=.006; br.inputs['Color1'].default_value=(.010,)*3+(1,); br.inputs['Color2'].default_value=(.010,)*3+(1,); br.inputs['Mortar'].default_value=(.42,)*3+(1,); l.new(co.outputs['Object'],br.inputs['Vector']); l.new(br.outputs['Color'],ms.inputs[0]); l.new(tr.outputs[0],ms.inputs[1]); l.new(em.outputs[0],ms.inputs[2]); l.new(ms.outputs[0],out.inputs[0])
 sm_=bpy.data.meshes.new('laser'); sm_.from_pydata([(-3.8,-2.8,0),(3.8,-2.8,0),(3.8,2.8,0),(-3.8,2.8,0)],[],[(0,1,2,3)]); sm_.materials.append(m); SLo=bpy.data.objects.new('laser',sm_); SLo.rotation_euler=(0,math.pi/2,0); col.objects.link(SLo); SLo.visible_shadow=False
@@ -171,6 +180,9 @@ for f in range(*A.frames):
         if not o.hide_render: gasmesh(o.data,md,-138+92*i,a['crowns'][i]); gasset(g,a['cyc'][i],t+i,op)
     fl=a['flash']; FX.energy=fl[0]*.016; FXo.location=[x*S for x in fl[1:4]]; FXo.hide_render=fl[0]<=0
     if md=='x' and fl[0]>0: FXo.location.x=-1.60
+    sp=md=='x' and fl[0]>0 and a['cyc'][0]>600; ARC.hide_render=not sp; FX.color=(.45,.62,1) if sp else (1,.50,.18)
+    if sp: arcs(f); k_=min(1,fl[0]/2800); AE.inputs['Strength'].default_value=25+120*k_; FX.energy=60+260*k_; FXo.location=(-1.62,0,2.2)
+    elif md=='x': FX.energy*=2.2
     SLo.hide_render=a['slice'] is None
     if a['slice']: SLo.location=(a['slice'][0]*S,0,1.1); em.inputs['Strength'].default_value=3.5*a['slice'][1]
     FL.location.z=a['floor']*S; key(cam,M4(a['cam']),M4(b['cam']),f)

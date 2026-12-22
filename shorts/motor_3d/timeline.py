@@ -1,5 +1,6 @@
 import json,re,difflib
-M=json.load(open('manifest.json')); U={u['id']:u for u in M['utterances']}
+M=json.load(open('manifest.json')); U={u['id']:u for u in M['utterances']}; RATE=1.12  # same atempo goes to jobs/mux voice_af
+for u in U.values(): u['words']=[[w,a/RATE,b/RATE] for w,a,b in u['words']]
 nz=lambda w:re.sub(r'[^а-яa-z0-9]','',w.lower().replace('ё','е'))
 gap={'m1':.25,'m2':.30,'m3':.28,'m4':.42,'m5':.28,'m6':.42,'m7':.30,'m8':.38}
 W={}; at={}; t=0.; subs=[]
@@ -18,7 +19,7 @@ for i in range(1,9):
     ch=[];cur=[]
     for w in W[k]:
         cur.append(w)
-        if w[0][-1] in '.!:?…' or len(' '.join(c[0] for c in cur))>=19: ch.append(cur);cur=[]
+        if w[0][-1] in '.!:?…' or len(w[0])>2 and len(' '.join(c[0] for c in cur))>=19: ch.append(cur);cur=[]
     if cur: ch.append(cur)
     c2=[]
     for c in ch:
@@ -34,7 +35,8 @@ o=[];n=[]
 for a,b in C:
     if n and b<=n[-1]+.04: print('squeeze',a,b); b=n[-1]+.04
     o.append(a);n.append(round(b,3))
-json.dump(dict(o=o,n=n),open('web/warp.json','w')); json.dump(subs,open('web/subs.json','w'),ensure_ascii=False)
+from scipy.interpolate import PchipInterpolator
+g=[i/20 for i in range(int(END*20)+1)]+[END]; g=sorted(set(g)); q=PchipInterpolator(n,o)(g); json.dump(dict(n=[round(x,3) for x in g],o=[round(float(x),4) for x in q]),open('web/warp.json','w')); json.dump(subs,open('web/subs.json','w'),ensure_ascii=False)
 json.dump(dict(at=at,N=N,W=W),open('tl.json','w'),ensure_ascii=False)
 import numpy as np
 cost=lambda x: 3.2 if x<4.4 or x>40.15 else 2.6 if x<16.4 else 1.05 if x<34.5 else 1.9

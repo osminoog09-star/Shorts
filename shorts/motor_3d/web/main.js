@@ -82,7 +82,7 @@ const V=window.VO={hook:.25,hook2:3.95,ex1:7.0,ex2:10.55,cut:14.7,s1:17.6,s2:22.
 const TX=await(await fetch('subs.json')).json();
 const key4=(t,k)=>{let i=0;while(i<k.length-1&&t>=k[i+1][0])i++;if(i==k.length-1)return k[i].slice(1);if(t<k[0][0])return k[0].slice(1);const e=ez(k[i][0],k[i+1][0],t);return k[i].slice(1).map((v,j)=>mix(v,k[i+1][j+1],e))};
 // crank angle over time
-const FAST=720; // deg/s
+const FAST=1250; // deg/s
 function theta(t){const S1=17.6;
  if(t<4.4)return t*FAST; let a=4.4*FAST;
  if(t<6){const u=t-4.4;const v=FAST*(u-u*u/3.2);return a+v} a+=FAST*.8; // slow to stop at 6
