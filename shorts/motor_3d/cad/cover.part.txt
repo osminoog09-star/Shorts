@@ -1,0 +1,42 @@
+partdown 2
+part "Клапанная крышка" {
+  material "A380 aluminium" (density: 0.00271 g/mm3)
+  color "#d8431f"
+  made by cast then coat
+  // Two humps over the cams and a valley for the coils
+  sketch hump_plan on yz { outline = polygon([[-89, 330.4], [-89, 352], [-74, 372], [-38, 372], [-25, 358], [25, 358], [38, 372], [74, 372], [89, 352], [89, 330.4]], corner: [0.5, 10, 8, 8, 6, 6, 8, 8, 10, 0.5]) }
+  hump = extrude(hump_plan, 396, both: true)
+  ends = fillet(edges(hump.start + hump.end, hump.side(outline.edge[2]) + hump.side(outline.edge[6])), 5)
+  hollow = shell(open: hump.bottom, wall: 4.5)
+  // Bolted flange
+  sketch flange_plan on xy(330.4) { outline = round((rect(404, 186, corner: 12) + repeat(circle(d: 21), at: [[-184, -98], [-92, -98], [0, -98], [92, -98], [184, -98], [-184, 98], [-92, 98], [0, 98], [92, 98], [184, 98]])), 2) - rect(384, 166, corner: 8) }
+  flange_rim = extrude(flange_plan, 8)
+  // Coil wells
+  sketch coil_plan on xy(359) { outline = repeat(circle(d: 26), at: [[-138, 0], [-46, 0], [46, 0], [138, 0]]) }
+  coil_wells = cut(coil_plan, depth: 12)
+  // Cooling ribs on the exhaust hump
+  sketch groove_plan on xy(373) { outline = repeat(rect(70, 3.2, corner: 1.5), at: [[-150, -46], [-150, -53], [-150, -60], [-150, -67], [150, -46], [150, -53], [150, -60], [150, -67], [-150, 46], [-150, 53], [-150, 60], [-150, 67], [150, 46], [150, 53], [150, 60], [150, 67]]) }
+  grooves = cut(groove_plan, depth: 3)
+  // Name on the exhaust side
+  sketch name_plan on xy(371) { outline = text("M1LASH", height: 24, font: bold, at: [-4, -68], align: center) }
+  name_letters = extrude(name_plan, 3.4)
+  sketch type_plan on xy(371) { outline = text("DOHC 16V", height: 18, font: bold, at: [-20, 47], align: center) }
+  type_letters = extrude(type_plan, 3)
+  // Cam openings in the front wall
+  sketch nose_plan on yz(-190) { outline = circle(d: 27, center: [55.33, 330.06]) + circle(d: 27, center: [-55.33, 330.06]) }
+  noses = cut(nose_plan, depth: 40)
+  // Oil filler neck
+  sketch neck_plan on xy(370) { outline = circle(d: 40, center: [82, 56]) }
+  neck = extrude(neck_plan, 10)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_a_1 = place(origin: [-184, -98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_a_2 = place(origin: [-92, -98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_a_3 = place(origin: [0, -98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_a_4 = place(origin: [92, -98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_a_5 = place(origin: [184, -98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_b_1 = place(origin: [-184, 98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_b_2 = place(origin: [-92, 98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_b_3 = place(origin: [0, 98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_b_4 = place(origin: [92, 98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolt_b_5 = place(origin: [184, 98, 338.4], z: [0, 0, 1], x: [1, 0, 0])
+}

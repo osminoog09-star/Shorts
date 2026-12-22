@@ -1,0 +1,27 @@
+partdown 2
+part "Поршень" {
+  material "2618 aluminium" (density: 0.00276 g/mm3)
+  color "#d5d9dd"
+  made by forge then machine
+  // Crown and skirt
+  sketch crown_plan on xy(-28) { outline = circle(d: 79.4) }
+  crown = extrude(crown_plan, 60)
+  crown_edge = chamfer(edges(crown.top, crown.sides), 1)
+  // Ring grooves
+  sketch ring_plan on xz { outline = rect(4, 2.2, center: [38.5, 25]) + rect(4, 2.2, center: [38.5, 18.5]) + rect(4, 3, center: [38.5, 11.5]) }
+  ring_grooves = cut(ring_plan, axis: y)
+  // Slipper skirt
+  sketch slipper_plan on xy(6) { outline = rect(20, 90, center: [38, 0]) + rect(20, 90, center: [-38, 0]) }
+  slipper = cut(slipper_plan, depth: 40)
+  // Hollow underside with pin bosses
+  sketch under_plan on xy(23) { outline = circle(d: 67) - rect(24, 34, center: [25, 0], corner: 6) - rect(24, 34, center: [-25, 0], corner: 6) }
+  under = cut(under_plan, depth: 60)
+  // Wrist pin bore
+  sketch pin_plan on yz { outline = circle(d: 21) }
+  pin_bore = cut(pin_plan)
+  // Valve reliefs
+  sketch relief_plan on xy(32) { outline = repeat(circle(d: 29), at: [[-16, 17], [16, 17], [-16, -17], [16, -17]]) }
+  reliefs = cut(relief_plan, depth: 1.6)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame pin = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+}

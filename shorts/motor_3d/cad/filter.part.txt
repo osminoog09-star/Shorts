@@ -1,0 +1,13 @@
+partdown 2
+part "Масляный фильтр" {
+  material "1018 steel"
+  color "#1f5fd0"
+  bought
+  // Spin-on can
+  sketch can_plan on xz(102.5) { outline = circle(d: 76, center: [118, 18]) }
+  can = extrude(can_plan, 88)
+  dome = fillet(edges(can.front, can.sides), 9)
+  sketch flute_plan on xz(200) { outline = circle(d: 90, center: [118, 18]) - ngon(14, across: 73.5, center: [118, 18]) }
+  flutes = cut(flute_plan, depth: 32)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,23 @@
+partdown 2
+part "Выпускной коллектор" {
+  material "304 stainless"
+  color "#b98a5a"
+  made by bend then weld
+  // Port flanges
+  sketch flange_plan on xz(88.5) { outline = repeat(slot(from: [-22.5, 0], to: [22.5, 0], width: 44), at: [[-138, 262], [-46, 262], [46, 262], [138, 262]]) }
+  flanges = extrude(flange_plan, 9)
+  // Primary pipes, equal in style
+  pipe_1 = tube(along: [[-138, -90, 262], [-138, -172, 254], [-22, -177, 130], [-22, -177, 78]], d: 38, bend: 34)
+  pipe_2 = tube(along: [[-46, -90, 262], [-46, -141, 256], [-22, -141, 150], [-22, -141, 78]], d: 38, bend: 28)
+  pipe_3 = tube(along: [[46, -90, 262], [46, -141, 256], [16, -141, 150], [16, -141, 78]], d: 38, bend: 28)
+  pipe_4 = tube(along: [[138, -90, 262], [138, -172, 254], [16, -177, 130], [16, -177, 78]], d: 38, bend: 34)
+  // Collector
+  sketch top_plan on xy(92) { outline = rect(82, 82, center: [-3, -159], corner: 20) }
+  sketch low_plan on xy(20) { outline = rect(56, 56, center: [-3, -159], corner: 27.5) }
+  collector = loft([low_plan, top_plan])
+  sketch out_plan on xy(20) { outline = circle(d: 56, center: [-3, -159]) }
+  outlet = extrude(out_plan, 50, down: true)
+  sketch ring_plan on xy(-30) { outline = circle(d: 92, center: [-3, -159]) }
+  out_flange = extrude(ring_plan, 10, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,59 @@
+name: Cycles render · silent 3D frames by chunks
+# Generic path-traced render (Blender bpy, CPU). Project folder holds render.py + chunks.json ([[a,b],…]).
+# Silent video only: no voice, no films, no secrets. Each chunk goes to branch render/<job>/<n>; delete them after assembly.
+on:
+  workflow_dispatch:
+    inputs:
+      project: { description: 'folder with render.py and chunks.json, e.g. shorts/motor_3d', required: true, type: string }
+      job: { description: 'job id for branch names', required: true, type: string }
+      spp: { description: 'samples per pixel', default: '32', type: string }
+      scale: { description: 'percent of 1080x1920', default: '75', type: string }
+      only: { description: 'JSON list of chunk numbers, empty = all', default: '', type: string }
+permissions:
+  contents: write
+concurrency:
+  group: cycles-render-${{ inputs.job }}
+  cancel-in-progress: true
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { list: '${{ steps.p.outputs.list }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env: { P: '${{ inputs.project }}', ONLY: '${{ inputs.only }}' }
+        run: |
+          python3 -c "
+          import json,os
+          n=len(json.load(open(os.environ['P']+'/chunks.json'))); o=os.environ['ONLY'].strip()
+          print('list='+json.dumps(json.loads(o) if o else list(range(n))))" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { n: '${{ fromJSON(needs.plan.outputs.list) }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: Install Blender module and FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3
+          pip install -q bpy==5.3.1
+      - name: Render chunk
+        env: { P: '${{ inputs.project }}', N: '${{ matrix.n }}', SPP: '${{ inputs.spp }}', SC: '${{ inputs.scale }}', JOB: '${{ inputs.job }}', GH_TOKEN: '${{ github.token }}' }
+        run: |
+          set -euo pipefail
+          read A B < <(python3 -c "import json;print(*json.load(open('$P/chunks.json'))[$N])")
+          python -W ignore "$P/render.py" --state "$P/state.json.gz" --frames "$A" "$B" --out "$RUNNER_TEMP/f" --spp "$SPP" --scale "$SC" | grep FRAME
+          test "$(ls "$RUNNER_TEMP/f" | wc -l)" -eq "$((B-A))"
+          mkdir "$RUNNER_TEMP/o"; cd "$RUNNER_TEMP/o"
+          ffmpeg -v error -framerate 30 -start_number "$A" -i "$RUNNER_TEMP/f/f%05d.jpg" -c:v libx264 -preset slow -crf 13 -pix_fmt yuv420p "c$N.mp4"
+          git init -q && git checkout -q -b "render/$JOB/$N" && git add .
+          git -c user.name=render-bot -c user.email=render-bot@users.noreply.github.com commit -qm "Render $JOB chunk $N frames $A-$B"
+          for i in 1 2 3 4; do git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "render/$JOB/$N" && exit 0; sleep $((i*7)); done; exit 1

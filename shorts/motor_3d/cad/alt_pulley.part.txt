@@ -1,0 +1,15 @@
+partdown 2
+part "Шкив генератора" {
+  material "1018 steel"
+  color "#3f444a"
+  made by turn
+  // Ribbed pulley round its own axis
+  sketch half on xz { outline = polygon([[-250, 0], [-250, 28], [-245, 28], [-243.5, 24], [-242, 28], [-240.5, 24], [-239, 28], [-237.5, 24], [-236, 28], [-234.5, 24], [-233, 28], [-228, 28], [-228, 0]]) }
+  pulley = revolve(half, axis: x)
+  sketch window_plan on yz(-227) { outline = spin(circle(d: 9, center: [15, 0]), count: 5) }
+  windows = cut(window_plan)
+  sketch axle_bore on yz(-227) { outline = circle(d: 18) }
+  bore = cut(axle_bore, depth: 24)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame axle = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+}

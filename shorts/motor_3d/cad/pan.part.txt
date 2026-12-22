@@ -1,0 +1,17 @@
+partdown 2
+part "Поддон" {
+  material "A380 aluminium" (density: 0.00271 g/mm3)
+  color "#5e646b"
+  made by cast
+  // Shallow tray
+  sketch tray_plan on xy(-45.5) { outline = rect(392, 188, corner: 14) }
+  tray = extrude(tray_plan, 46, down: true, draft: 6 deg)
+  // Deep sump
+  sketch sump_plan on xy(-60) { outline = rect(190, 172, center: [90, 0], corner: 18) }
+  sump = extrude(sump_plan, 78, down: true, draft: 5 deg)
+  hollow = shell(open: tray.top, wall: 5)
+  // Rail
+  sketch rail_plan on xy(-54) { outline = rect(400, 204, corner: 8) - rect(376, 172, corner: 10) }
+  rail = extrude(rail_plan, 8.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

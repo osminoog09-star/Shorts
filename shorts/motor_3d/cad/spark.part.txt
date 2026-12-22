@@ -1,0 +1,17 @@
+partdown 2
+part "Свеча" {
+  material "Alumina" (density: 0.0039 g/mm3)
+  color "#f2f2ee"
+  bought
+  // Shell, hex and insulator
+  sketch thread_plan on xy(226) { outline = circle(d: 9.6) }
+  threaded_end = extrude(thread_plan, 26)
+  sketch hex_plan on xy(250.5) { outline = ngon(6, across: 16) }
+  hex = extrude(hex_plan, 11)
+  sketch half on xz { outline = polygon([[0, 261], [6.5, 261], [6, 288], [4, 292], [4, 299.5], [0, 299.5]]) }
+  insulator = revolve(half, axis: y)
+  sketch tip_plan on xy(221.5) { outline = circle(d: 2.4) }
+  tip = extrude(tip_plan, 5)
+  strap = tube(along: [[4, 0, 227], [4, 0, 219], [-1, 0, 219]], d: 1.5, bend: 1.5)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

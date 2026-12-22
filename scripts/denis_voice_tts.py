@@ -72,6 +72,18 @@ def job_config(job_path: Path) -> tuple[str, list[dict]]:
     return job_id, lines
 
 
+def cpu_dtype_name(cpuinfo: str = "/proc/cpuinfo") -> str:
+    """bfloat16 without AVX512-BF16/AMX is emulated and 20-30x slower (run 49019974682: 89 min for 299 chars)."""
+    try:
+        flags = Path(cpuinfo).read_text(encoding="utf-8", errors="ignore")
+    except OSError:
+        return "bfloat16"
+    return "bfloat16" if "avx512_bf16" in flags or "amx_bf16" in flags else "float32"
+
+
+TAKES_BUDGET_S = 50 * 60  # extra takes stop here, the base take of every line is always made
+
+
 def job_takes(job_path: Path) -> int:
     """Optional "takes": 1..5 — several seeds per line; the liveliest take that passes ASR and tempo is kept."""
     takes = json.loads(job_path.read_text(encoding="utf-8")).get("takes", 1)
@@ -180,12 +192,14 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
 
     device = os.environ.get("M1LASH_TTS_DEVICE", "cpu")  # ПК Дениса: cuda (scripts/pc/local_jobs.py), CI: cpu
     if device == "cpu":
-        torch.set_num_threads(2)
+        torch.set_num_threads(max(2, min(4, os.cpu_count() or 2)))
         torch.set_num_interop_threads(1)
     started = time.monotonic()
+    dtype = torch.bfloat16 if device != "cpu" else getattr(torch, cpu_dtype_name())
+    print("DEVICE", device, "dtype", dtype, "threads", torch.get_num_threads(), flush=True)
     try:
         model = Qwen3TTSModel.from_pretrained(
-            str(model_dir), device_map=device, dtype=torch.bfloat16,
+            str(model_dir), device_map=device, dtype=dtype,
             attn_implementation="eager", local_files_only=True
         )
     except Exception as exc:
@@ -205,22 +219,6 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
     args = inference_args(params, job)
     print("INFERENCE temperature=", args.get("temperature"), "top_p=", args.get("top_p"), flush=True)
     takes = job_takes(job)
-    for i, u in ((i, u) for i, u in enumerate(lines) if takes > 1):
-        # extra takes: same text and reference, other seeds; take 0 below keeps the historical seed
-        for k in range(1, takes):
-            _thermal_guard(u["id"])
-            torch.manual_seed(733 + i + 100 * k)
-            audio, sample_rate = model.generate_voice_clone(
-                text=u["text"], language=LANGS[lang], voice_clone_prompt=prompt,
-                max_new_tokens=int(args.get("max_new_tokens", 400)),
-                temperature=float(args.get("temperature", 0.55)), top_p=float(args.get("top_p", 0.85)),
-                repetition_penalty=float(args.get("repetition_penalty", 1.05)))
-            arr = np.asarray(audio[0], dtype=np.float32)
-            if arr.ndim == 1 and np.isfinite(arr).all() and len(arr) >= sample_rate // 2:
-                raw = out_audio / f"{u['id']}.unrate.wav"
-                sf.write(str(raw), arr, sample_rate, subtype="PCM_16")
-                encode_rate(raw, out_audio / f"{u['id']}.take{k}.wav", float(u["rate"]))
-                print("TAKE", u["id"], k, round(len(arr) / sample_rate, 2), "s", flush=True)
     for i, u in enumerate(lines):
         _thermal_guard(u["id"])
         print("SYNTHESIZE", u["id"], "length_chars", len(u["text"]), flush=True)
@@ -254,6 +252,25 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
             "asr_text_aliases": u.get("asr_text_aliases", []),
         })
         print("WAV_GENERATED", u["id"], wav.stat().st_size, "bytes", flush=True)
+    for k in range(1, takes):
+        # extra takes: same text and reference, other seeds; take 0 above keeps the historical seed
+        for i, u in enumerate(lines):
+            if time.monotonic() - started > TAKES_BUDGET_S:
+                print("TAKES_BUDGET reached at take", k, u["id"], flush=True)
+                break
+            _thermal_guard(u["id"])
+            torch.manual_seed(733 + i + 100 * k)
+            audio, sample_rate = model.generate_voice_clone(
+                text=u["text"], language=LANGS[lang], voice_clone_prompt=prompt,
+                max_new_tokens=min(int(args.get("max_new_tokens", 400)), 40 + int(2.2 * len(u["text"]))),
+                temperature=float(args.get("temperature", 0.55)), top_p=float(args.get("top_p", 0.85)),
+                repetition_penalty=float(args.get("repetition_penalty", 1.05)))
+            arr = np.asarray(audio[0], dtype=np.float32)
+            if arr.ndim == 1 and np.isfinite(arr).all() and len(arr) >= sample_rate // 2:
+                raw = out_audio / f"{u['id']}.unrate.wav"
+                sf.write(str(raw), arr, sample_rate, subtype="PCM_16")
+                encode_rate(raw, out_audio / f"{u['id']}.take{k}.wav", float(u["rate"]))
+                print("TAKE", u["id"], k, round(len(arr) / sample_rate, 2), "s at", round(time.monotonic() - started), flush=True)
     del model, prompt
     gc.collect()
     # Do not load Whisper while 1.7B Qwen weights occupy runner RAM.

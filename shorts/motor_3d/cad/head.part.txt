@@ -1,0 +1,58 @@
+partdown 2
+part "Головка блока" {
+  material "A356 aluminium" (density: 0.00268 g/mm3)
+  color "#c3c8cd"
+  made by cast then machine
+  // Casting, wider at the top for the cams
+  sketch body_plan on yz { outline = polygon([[-66, 214.6], [66, 214.6], [84, 246], [84, 330], [-84, 330], [-84, 246]], corner: [2, 2, 8, 1, 1, 8]) }
+  body = extrude(body_plan, 400, both: true)
+  // Flange rail under the cam cover
+  sketch rail_plan on xy(320) { outline = round(rect(400, 182, corner: 10) + repeat(circle(d: 21), at: [[-184, -98], [-92, -98], [0, -98], [92, -98], [184, -98], [-184, 98], [-92, 98], [0, 98], [92, 98], [184, 98]]), 2) }
+  rail = extrude(rail_plan, 10)
+  // Cooling fins and casting ribs on the sides
+  sketch fin_plan on yz(-184) { outline = polygon([[-70, 214.6], [70, 214.6], [88, 246], [88, 322], [-88, 322], [-88, 246]], corner: 3) }
+  fin = extrude(fin_plan, 6, both: true)
+  fins = repeat(fin, count: 5, by: [92, 0, 0])
+  // Cam room between the bearing webs
+  sketch room_mid on xy(331) { outline = repeat(rect(78, 162, corner: 4), at: [[-92, 0], [0, 0], [92, 0]]) + rect(47, 162, center: [-168.5, 0], corner: 4) + rect(47, 162, center: [168.5, 0], corner: 4) - repeat(circle(d: 34), at: [[-138, 0], [-46, 0], [46, 0], [138, 0]]) }
+  room = cut(room_mid, depth: 33)
+  // Cam bearings
+  sketch cam_plan on yz { outline = circle(d: 26, center: [55.33, 330.06]) + circle(d: 26, center: [-55.33, 330.06]) }
+  cam_bearings = cut(cam_plan)
+  // Pent roof chamber
+  sketch roof_plan on yz(-138) { outline = polygon([[0, 227.8], [38, 214], [38, 210], [-38, 210], [-38, 214]]) }
+  roof = cut(roof_plan, depth: 62, both: true)
+  // Spark plug well
+  sketch well_plan on xy(331) { outline = circle(d: 24, center: [-138, 0]) }
+  well = cut(well_plan, depth: 81)
+  sketch plug_plan on xy(331) { outline = circle(d: 10, center: [-138, 0]) }
+  plug_hole = cut(plug_plan, depth: 130)
+  // Valve seat, port, stem bore and bucket bore
+  sketch seat_plan on place(origin: [-154, 17.37, 225.76], z: [0, 0.34202, 0.93969], x: [1, 0, 0]) { outline = circle(d: 28.6) }
+  seat = cut(seat_plan, depth: 7)
+  port = cut(along: [[-154, 16, 222], [-154, 26.3, 250.2], [-154, 90, 264]], d: 23, bend: 16)
+  sketch stem_plan on place(origin: [-154, 50.2, 315.97], z: [0, 0.34202, 0.93969], x: [1, 0, 0]) { outline = circle(d: 6.4) }
+  stem_bore = cut(stem_plan, depth: 80)
+  sketch bucket_plan on place(origin: [-154, 54.31, 327.24], z: [0, 0.34202, 0.93969], x: [1, 0, 0]) { outline = circle(d: 28.6) }
+  bucket_bore = cut(bucket_plan, depth: 66)
+  set_two = repeat(seat + port + stem_bore + bucket_bore, count: 2, by: [32, 0, 0])
+  set_ex = mirror(seat + port + stem_bore + bucket_bore + set_two, across: xz)
+  all_four = repeat(roof + well + plug_hole + seat + port + stem_bore + bucket_bore + set_two + set_ex, count: 4, by: [92, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame in_a_1 = place(origin: [-154, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_a_2 = place(origin: [-62, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_a_3 = place(origin: [30, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_a_4 = place(origin: [122, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_b_1 = place(origin: [-122, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_b_2 = place(origin: [-30, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_b_3 = place(origin: [62, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame in_b_4 = place(origin: [154, 16, 222], z: [0, 0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_a_1 = place(origin: [-154, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_a_2 = place(origin: [-62, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_a_3 = place(origin: [30, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_a_4 = place(origin: [122, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_b_1 = place(origin: [-122, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_b_2 = place(origin: [-30, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_b_3 = place(origin: [62, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+  frame ex_b_4 = place(origin: [154, -16, 222], z: [0, -0.34202, 0.93969], x: [1, 0, 0])
+}

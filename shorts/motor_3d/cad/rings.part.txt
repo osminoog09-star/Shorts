@@ -1,0 +1,13 @@
+partdown 2
+part "Кольца и палец" {
+  material "1018 steel"
+  color "#4a4f55"
+  made by machine
+  // Three rings
+  sketch ring_plan on xz { outline = rect(3.2, 1.8, center: [38.2, 25]) + rect(3.2, 1.8, center: [38.2, 18.5]) + rect(3.2, 2.6, center: [38.2, 11.5]) }
+  ring_set = revolve(ring_plan, axis: y)
+  // Wrist pin
+  sketch pin_plan on yz { outline = circle(d: 21) - circle(d: 12) }
+  wrist = extrude(pin_plan, 56, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

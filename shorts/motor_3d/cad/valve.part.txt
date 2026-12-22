@@ -1,0 +1,10 @@
+partdown 2
+part "Клапан" {
+  material "304 stainless"
+  color "#b9bec4"
+  made by forge then machine
+  // Head, tulip and stem
+  sketch half on xz { outline = path([0, 0], line([14, 0]), line([14, 1.6]), line([11.6, 4]), arc([3, 22], radius: 24, way: cw), line([3, 96]), line([0, 96])) }
+  valve = revolve(half, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

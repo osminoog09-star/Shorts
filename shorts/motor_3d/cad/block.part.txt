@@ -1,0 +1,66 @@
+partdown 2
+part "Блок цилиндров" {
+  material "A356 aluminium" (density: 0.00268 g/mm3)
+  color "#aab0b6"
+  made by cast then machine
+  param bore: length = 80 in 70..84 "Диаметр цилиндра"
+  // Outer casting, narrow at the deck and wide round the crank
+  sketch body_plan on yz { outline = polygon([[-58, 214], [58, 214], [58, 78], [91, 24], [91, -45], [-91, -45], [-91, 24], [-58, 78]], corner: [2, 2, 14, 14, 2, 2, 14, 14]) }
+  body = extrude(body_plan, 400, both: true)
+  // Stiffening ribs in line with the main bearings
+  sketch rib_a on yz(-184) { outline = polygon([[-63, 200], [63, 200], [63, 79], [96, 25], [96, -45], [-96, -45], [-96, 25], [-63, 79]], corner: [4, 4, 12, 12, 1, 1, 12, 12]) }
+  rib_first = extrude(rib_a, 7, both: true)
+  ribs = repeat(rib_first, count: 5, by: [92, 0, 0])
+  // Long side rib ties the vertical ribs together
+  sketch waist on xy(112) { outline = rect(396, 125, corner: 3) }
+  waist_rib = extrude(waist, 6)
+  // Rail for the oil pan
+  sketch rail_plan on xy(-45) { outline = rect(400, 204, corner: 8) }
+  rail = extrude(rail_plan, 9)
+  // Deck rail for the head
+  sketch deck_plan on xy(204) { outline = rect(400, 126, corner: 5) }
+  deck = extrude(deck_plan, 10)
+  // Bell housing flange
+  sketch bell_plan on yz(188) { outline = (circle(d: 296) & rect(400, 300, center: [0, 105])) + rect(204, 60, center: [0, -15]) }
+  bell = extrude(bell_plan, 12)
+  // Oil filter seat
+  sketch filter_plan on xz(88) { outline = circle(d: 70, center: [118, 18]) }
+  filter_seat = extrude(filter_plan, 14)
+  // Engine mount pads
+  sketch mount_plan on xz(56) { outline = rect(56, 44, center: [-60, 158], corner: 6) }
+  mount = extrude(mount_plan, 20)
+  mount_taps = hole(mount.front, at: [[-78, 146], [-42, 146], [-78, 170], [-42, 170]], d: 8, depth: 16)
+  // Water jacket round the cylinders
+  sketch jacket_plan on xy(202) { outline = repeat(circle(d: 108), at: [[-138, 0], [-46, 0], [46, 0], [138, 0]]) - repeat(circle(d: 94), at: [[-138, 0], [-46, 0], [46, 0], [138, 0]]) }
+  jacket = cut(jacket_plan, depth: 82)
+  // Room for the crank and rods
+  sketch bay_plan on yz(-138) { outline = circle(r: 81) + rect(162, 60, center: [0, -30]) }
+  bay = cut(bay_plan, depth: 74, both: true)
+  bays = repeat(bay, count: 4, by: [92, 0, 0])
+  // Cylinders
+  sketch bore_plan on xy(214) { outline = repeat(circle(d: bore), at: [[-138, 0], [-46, 0], [46, 0], [138, 0]]) }
+  bores = cut(bore_plan, depth: 160)
+  // Main bearings
+  sketch main_plan on yz { outline = circle(d: 57) }
+  mains = cut(main_plan)
+  // Rear seal seat
+  sketch seal_plan on yz(201) { outline = circle(d: 92) }
+  seal_seat = cut(seal_plan, depth: 7)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame crank_axis = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame bore_1 = place(origin: [-138, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame bore_2 = place(origin: [-46, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame bore_3 = place(origin: [46, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame bore_4 = place(origin: [138, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cam_in = place(origin: [0, 55.33, 330.06], z: [1, 0, 0], x: [0, 0, 1])
+  frame cam_ex = place(origin: [0, -55.33, 330.06], z: [1, 0, 0], x: [0, 0, 1])
+  frame alt_axis = place(origin: [0, 158, 92], z: [1, 0, 0], x: [0, 0, 1])
+  frame plug_1 = place(origin: [-138, -58, 158], z: [0, 0, 1], x: [1, 0, 0])
+  frame plug_2 = place(origin: [-46, -58, 158], z: [0, 0, 1], x: [1, 0, 0])
+  frame plug_3 = place(origin: [46, -58, 158], z: [0, 0, 1], x: [1, 0, 0])
+  frame plug_4 = place(origin: [138, -58, 158], z: [0, 0, 1], x: [1, 0, 0])
+  frame tower_1 = place(origin: [-138, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame tower_2 = place(origin: [-46, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame tower_3 = place(origin: [46, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame tower_4 = place(origin: [138, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

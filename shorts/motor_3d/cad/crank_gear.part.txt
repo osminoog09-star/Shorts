@@ -1,0 +1,24 @@
+partdown 2
+part "Шкив коленвала" {
+  material "1018 steel"
+  color "#3f444a"
+  made by machine
+  // Timing gear
+  sketch gear_plan on yz(-222) { outline = gear(20, module: 2.5) }
+  timing = extrude(gear_plan, 22)
+  sketch guide_plan on yz(-223) { outline = circle(d: 60) }
+  guide_disc = extrude(guide_plan, 2.5)
+  sketch spacer_plan on yz(-229) { outline = circle(d: 46) }
+  spacer = extrude(spacer_plan, 12)
+  // Damper pulley with rib grooves
+  sketch damper_half on xz { outline = polygon([[-250, 0], [-250, 48], [-248, 62], [-245, 62], [-243.5, 58], [-242, 62], [-240.5, 58], [-239, 62], [-237.5, 58], [-236, 62], [-234.5, 58], [-233, 62], [-228, 62], [-228, 0]]) }
+  damper = revolve(damper_half, axis: x)
+  sketch window_plan on yz(-227) { outline = spin(circle(d: 20, center: [36, 0]), count: 6) }
+  windows = cut(window_plan, depth: 26)
+  sketch face_plan on yz(-259) { outline = ngon(6, across: 26) }
+  bolt_head = extrude(face_plan, 10)
+  // Bore on the crank nose
+  sketch nose_bore on yz(-198) { outline = circle(d: 32) }
+  bore = cut(nose_bore, depth: 51)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

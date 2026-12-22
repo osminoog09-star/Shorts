@@ -1,0 +1,15 @@
+partdown 2
+part "Катушка" {
+  material "PA66" (density: 0.0013 g/mm3)
+  color "#24272b"
+  bought
+  // Pencil coil with connector
+  sketch stem_plan on xy(300) { outline = circle(d: 21) }
+  stem = extrude(stem_plan, 60)
+  sketch cap_plan on xy(358.3) { outline = rect(48, 32, corner: 7) }
+  cap = extrude(cap_plan, 16)
+  soft = fillet(edges(cap.top, cap.sides), 3)
+  sketch plug_plan on xy(362) { outline = rect(18, 16, center: [30, 0], corner: 2) }
+  plug = extrude(plug_plan, 10)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

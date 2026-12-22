@@ -1,0 +1,14 @@
+partdown 2
+part "Маховик" {
+  material "1018 steel"
+  color "#71777e"
+  made by machine
+  // Ring gear
+  sketch ring_plan on yz(205) { outline = gear(118, module: 2.3) - circle(d: 20) }
+  ring_gear = extrude(ring_plan, 12)
+  sketch disc_plan on yz(205) { outline = circle(d: 262) - circle(d: 20) }
+  disc = extrude(disc_plan, 24)
+  sketch hole_plan on yz(204) { outline = spin(circle(d: 30, center: [82, 0]), count: 8) + spin(circle(d: 9, center: [32, 0]), count: 6) }
+  holes = cut(hole_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

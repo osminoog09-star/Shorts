@@ -1,0 +1,18 @@
+partdown 2
+part "Шестерня распредвала" {
+  material "6061-T6"
+  color "#d08a2e"
+  made by machine
+  // Toothed rim
+  sketch gear_plan on yz(-222) { outline = gear(40, module: 2.5) - circle(d: 25) }
+  rim = extrude(gear_plan, 18)
+  sketch hub_plan on yz(-227) { outline = circle(d: 34) }
+  hub = extrude(hub_plan, 5)
+  sketch holes_plan on yz(-226) { outline = spin(slot(from: [31 * cos(15 deg), -31 * sin(15 deg)], to: [31 * cos(15 deg), 31 * sin(15 deg)], width: 15), count: 5) }
+  windows = cut(holes_plan)
+  // Center bolt
+  sketch bolt_plan on yz(-232) { outline = ngon(6, across: 17) }
+  bolt_head = extrude(bolt_plan, 10)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame axle = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+}

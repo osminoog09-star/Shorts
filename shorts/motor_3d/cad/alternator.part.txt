@@ -1,0 +1,20 @@
+partdown 2
+part "Генератор" {
+  material "A380 aluminium" (density: 0.00271 g/mm3)
+  color "#b4babf"
+  bought
+  // Housing
+  sketch case_plan on yz(-206) { outline = circle(d: 118, center: [158, 92]) }
+  case = extrude(case_plan, 104)
+  soft = fillet(edges(case.left + case.right, case.sides), 10)
+  // Air slots
+  sketch slot_plan on yz(-196) { outline = move(spin(slot(from: [30, 0], to: [44, 0], width: 7), count: 14), by: [158, 92]) }
+  slots = cut(slot_plan, depth: 12)
+  // Pulley on the belt line
+  sketch axle_plan on yz(-250) { outline = circle(d: 18, center: [158, 92]) }
+  axle = extrude(axle_plan, 50)
+  // Bracket to the block
+  sketch arm_plan on yz(-150) { outline = polygon([[67, 120], [67, 80], [150, 40], [170, 60], [150, 130]], corner: 6) }
+  arm = extrude(arm_plan, 14)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

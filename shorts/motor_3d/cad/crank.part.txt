@@ -1,0 +1,43 @@
+partdown 2
+part "Коленвал" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#8d939a"
+  made by forge then machine
+  param throw: length = 42 in 36..42 "Радиус кривошипа"
+  // Main journals
+  sketch main_plan on yz(-198) { outline = circle(d: 56) }
+  main_a = extrude(main_plan, 32)
+  sketch main_mid on yz(-108) { outline = circle(d: 56) }
+  main_b = extrude(main_mid, 32)
+  mains = repeat(main_b, count: 3, by: [92, 0, 0])
+  sketch main_end on yz(166) { outline = circle(d: 56) }
+  main_e = extrude(main_end, 32)
+  // Crank pins
+  sketch pin_up on yz(-152) { outline = circle(d: 48, center: [0, throw]) }
+  pin_1 = extrude(pin_up, 28)
+  pin_4 = repeat(pin_1, count: 2, by: [276, 0, 0])
+  sketch pin_down on yz(-60) { outline = circle(d: 48, center: [0, -throw]) }
+  pin_2 = extrude(pin_down, 28)
+  pin_3 = repeat(pin_2, count: 2, by: [92, 0, 0])
+  // Webs with counterweights
+  let up = formula(s, is: round(slot(from: [0, 0], to: [0, s * throw], width: 66, end_width: 58) + (circle(r: 65) & rect(130, 60, center: [0, -s * 40])), 5))
+  sketch web_up on yz(-169) { outline = up(1) }
+  web_1 = extrude(web_up, 17.5)
+  webs_1 = repeat(web_1, count: 2, by: [44.5, 0, 0])
+  webs_4 = repeat(web_1 + webs_1, count: 2, by: [276, 0, 0])
+  sketch web_down on yz(-77) { outline = up(-1) }
+  web_2 = extrude(web_down, 17.5)
+  webs_2 = repeat(web_2, count: 2, by: [44.5, 0, 0])
+  webs_3 = repeat(web_2 + webs_2, count: 2, by: [92, 0, 0])
+  // Nose for the pulleys and flange for the flywheel
+  sketch nose_plan on yz(-249) { outline = circle(d: 32) }
+  nose = extrude(nose_plan, 53)
+  sketch tail_plan on yz(196) { outline = circle(d: 88) }
+  tail = extrude(tail_plan, 9)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame axle = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame pin_a = place(origin: [-138, 0, throw], z: [1, 0, 0], x: [0, 0, 1])
+  frame pin_b = place(origin: [-46, 0, -throw], z: [1, 0, 0], x: [0, 0, 1])
+  frame pin_c = place(origin: [46, 0, -throw], z: [1, 0, 0], x: [0, 0, 1])
+  frame pin_d = place(origin: [138, 0, throw], z: [1, 0, 0], x: [0, 0, 1])
+}

@@ -1,0 +1,22 @@
+partdown 2
+part "Впускной коллектор" {
+  material "A356 aluminium" (density: 0.00268 g/mm3)
+  color "#cfd4d9"
+  made by cast
+  // Port flanges
+  sketch flange_plan on xz(-97.5) { outline = repeat(slot(from: [-22.5, 0], to: [22.5, 0], width: 44), at: [[-138, 262], [-46, 262], [46, 262], [138, 262]]) }
+  flanges = extrude(flange_plan, 9)
+  // Runners sweep up to the plenum
+  runner_1 = tube(along: [[-138, 90, 262], [-138, 178, 276], [-138, 196, 372]], d: 40, bend: 46)
+  runners = repeat(runner_1, count: 4, by: [92, 0, 0])
+  // Plenum with throttle neck
+  sketch plenum_half on xz(-200) { outline = polygon([[-186, 380], [186, 380], [186, 422], [170, 432], [-170, 432], [-186, 422]]) }
+  plenum = revolve(plenum_half, axis: x, at: 380)
+  sketch neck_plan on yz(-226) { outline = circle(d: 66, center: [200, 380]) }
+  neck = extrude(neck_plan, 50)
+  sketch mouth_plan on yz(-232) { outline = circle(d: 84, center: [200, 380]) }
+  mouth = extrude(mouth_plan, 10)
+  sketch throat_plan on yz(-190) { outline = circle(d: 56, center: [200, 380]) }
+  throat = cut(throat_plan, depth: 60)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

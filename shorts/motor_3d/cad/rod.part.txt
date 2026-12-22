@@ -1,0 +1,27 @@
+partdown 2
+part "Шатун" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#9aa0a6"
+  made by forge then machine
+  param length: length = 140 in 138..146 "Длина шатуна"
+  // Outline of both eyes and the beam
+  sketch rod_plan on yz { outline = round(circle(r: 32) + rect(70, 34, corner: 4) + circle(r: 16, center: [0, length]) + polygon([[-17, 20], [17, 20], [10.5, length - 8], [-10.5, length - 8]]), 5) }
+  rod = extrude(rod_plan, 23, both: true)
+  // I-beam pockets on both faces
+  sketch pocket_r on yz(11.5) { outline = polygon([[-9.5, 42], [9.5, 42], [5.5, length - 24], [-5.5, length - 24]], corner: 3) }
+  pocket_right = cut(pocket_r, depth: 8)
+  pocket_left = mirror(pocket_right, across: yz)
+  // Bearing bores
+  sketch bore_plan on yz { outline = circle(d: 48.4) + circle(d: 21.2, center: [0, length]) }
+  bores = cut(bore_plan)
+  // Cap split line
+  sketch split_r on yz(11.5) { outline = rect(72, 0.9) }
+  split_right = cut(split_r, depth: 1.2)
+  split_left = mirror(split_right, across: yz)
+  // Cap bolts
+  sketch bolt_plan on xy(-17) { outline = ngon(6, across: 12, center: [0, 29.5]) + ngon(6, across: 12, center: [0, -29.5]) }
+  cap_bolts = extrude(bolt_plan, 7, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame big = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 0, 1])
+  frame small = place(origin: [0, 0, length], z: [1, 0, 0], x: [0, 0, 1])
+}

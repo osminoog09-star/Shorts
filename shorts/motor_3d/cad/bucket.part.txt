@@ -1,0 +1,13 @@
+partdown 2
+part "Толкатель" {
+  material "1018 steel"
+  color "#7d838a"
+  made by machine
+  // Bucket tappet
+  sketch cup_plan on xy(77) { outline = circle(d: 28) }
+  cup = extrude(cup_plan, 23)
+  rim = fillet(edges(cup.top, cup.sides), 1)
+  sketch in_plan on xy(96) { outline = circle(d: 24.5) }
+  inner = cut(in_plan, depth: 30)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "Заглушка" {
+  material "360 brass"
+  color "#c9a13f"
+  bought
+  // Core plug cup, facing -Y
+  sketch cup_plan on xz { outline = circle(d: 36) }
+  cup = extrude(cup_plan, 3)
+  sketch dish_plan on xz(3) { outline = circle(d: 28) }
+  dish = cut(dish_plan, depth: 2)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
