@@ -10,7 +10,7 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from denis_voice_tts import VoiceError, job_config, asr_match
+from denis_voice_tts import VoiceError, job_config, asr_match, pick_take
 from voice_private_io import VoicePrivateError, fetch_refs, approved, verify_refs, upload_result
 
 
@@ -73,6 +73,12 @@ class VoiceTests(unittest.TestCase):
         self.manifest.write_text(json.dumps(self.data))
         self.env = {"GDRIVE_REFRESH_TOKEN":"private-refresh",
                     "YOUTUBE_OAUTH_CLIENT_ID":"client","YOUTUBE_OAUTH_CLIENT_SECRET":"secret"}
+
+    def test_pick_take_prefers_live_among_accurate(self):
+        rows=[{"asr":.99,"cps":14,"f0_std":1.8},{"asr":.95,"cps":15,"f0_std":3.4},
+              {"asr":.70,"cps":14,"f0_std":4.5},{"asr":.99,"cps":14,"f0_std":9.0}]
+        self.assertIs(pick_take(rows),rows[1])
+        self.assertIs(pick_take([rows[2],{"asr":.85,"cps":30,"f0_std":2}])["asr"]==.85,True)
 
     def test_fetch_all_three_private_assets_and_verify_hash(self):
         opener=FakeGoogle(self.files)

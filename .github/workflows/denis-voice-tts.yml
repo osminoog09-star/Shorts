@@ -167,6 +167,18 @@ jobs:
           print('PRIVATE VOICE RESULT:',j['folder_url'])
           print('Uploaded files:',len(j['files']),'(no voice reference, no embedding)')
           PY
+      - name: Publish word timings only (text JSON, no audio) to branch qa/<job>_timing
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -c "import json,sys;sys.exit(0 if json.load(open('$JOB_FILE')).get('timings') is True else 1)" || exit 0
+          rm -rf "$RUNNER_TEMP/tm" && mkdir "$RUNNER_TEMP/tm" && cd "$RUNNER_TEMP/tm"
+          git init -q && git checkout -q -b "qa/${VOICE_JOB_ID}_timing"
+          cp "$VOICE_RESULT_DIR/manifest.json" . && git add manifest.json
+          git -c user.name=qa-bot -c user.email=qa-bot@users.noreply.github.com commit -qm "Timings $VOICE_JOB_ID run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "qa/${VOICE_JOB_ID}_timing"
       - name: Mux voice into a finished body (jobs/mux/<job>.json) → QA → private Drive
         if: success() && hashFiles(format('jobs/mux/{0}.json', env.VOICE_JOB_ID)) != ''
         env:

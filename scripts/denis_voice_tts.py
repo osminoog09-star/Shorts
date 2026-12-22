@@ -72,6 +72,22 @@ def job_config(job_path: Path) -> tuple[str, list[dict]]:
     return job_id, lines
 
 
+def job_takes(job_path: Path) -> int:
+    """Optional "takes": 1..5 — several seeds per line; the liveliest take that passes ASR and tempo is kept."""
+    takes = json.loads(job_path.read_text(encoding="utf-8")).get("takes", 1)
+    if isinstance(takes, bool) or not isinstance(takes, int) or not 1 <= takes <= 5:
+        raise VoiceError("NO-GO: takes от 1 до 5")
+    return takes
+
+
+def pick_take(rows: list[dict]) -> dict:
+    """ASR >= 0.93 and natural tempo first, then the widest pitch movement (capped: over 5 st is a glitch, not acting)."""
+    def key(r):
+        good = r["asr"] >= 0.93 and 7 <= r["cps"] <= 24 and r["f0_std"] <= 5.0
+        return (good, r["f0_std"] if good else r["asr"])
+    return max(rows, key=key)
+
+
 def norm(text: str) -> str:
     text = unicodedata.normalize("NFKC", text).lower().replace("ё", "е")
     return " ".join(re.findall(r"[а-яa-z0-9]+", text))
@@ -188,6 +204,23 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
     utterances = []
     args = inference_args(params, job)
     print("INFERENCE temperature=", args.get("temperature"), "top_p=", args.get("top_p"), flush=True)
+    takes = job_takes(job)
+    for i, u in ((i, u) for i, u in enumerate(lines) if takes > 1):
+        # extra takes: same text and reference, other seeds; take 0 below keeps the historical seed
+        for k in range(1, takes):
+            _thermal_guard(u["id"])
+            torch.manual_seed(733 + i + 100 * k)
+            audio, sample_rate = model.generate_voice_clone(
+                text=u["text"], language=LANGS[lang], voice_clone_prompt=prompt,
+                max_new_tokens=int(args.get("max_new_tokens", 400)),
+                temperature=float(args.get("temperature", 0.55)), top_p=float(args.get("top_p", 0.85)),
+                repetition_penalty=float(args.get("repetition_penalty", 1.05)))
+            arr = np.asarray(audio[0], dtype=np.float32)
+            if arr.ndim == 1 and np.isfinite(arr).all() and len(arr) >= sample_rate // 2:
+                raw = out_audio / f"{u['id']}.unrate.wav"
+                sf.write(str(raw), arr, sample_rate, subtype="PCM_16")
+                encode_rate(raw, out_audio / f"{u['id']}.take{k}.wav", float(u["rate"]))
+                print("TAKE", u["id"], k, round(len(arr) / sample_rate, 2), "s", flush=True)
     for i, u in enumerate(lines):
         _thermal_guard(u["id"])
         print("SYNTHESIZE", u["id"], "length_chars", len(u["text"]), flush=True)
@@ -246,6 +279,29 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
     except Exception as exc:
         raise VoiceError("BLOCKED: faster-whisper small model unavailable (" +
                          type(exc).__name__ + "); pre-download the PUBLIC CTranslate2 snapshot") from exc
+    if takes > 1:
+        import librosa
+        for item in utterances:
+            wav = output / item["source_file"]
+            rows = []
+            for cand in [wav, *sorted(out_audio.glob(item["id"] + ".take*.wav"))]:
+                y, _ = librosa.load(str(cand), sr=16000, mono=True)
+                segs, _ = whisper.transcribe(y, language=lang, beam_size=4, vad_filter=False,
+                                             condition_on_previous_text=False)
+                got = " ".join(s.text.strip() for s in segs)
+                f0, voiced, _ = librosa.pyin(y, fmin=60, fmax=400, sr=16000, frame_length=1024, hop_length=160)
+                f0 = f0[voiced & ~np.isnan(f0)]
+                rows.append({"file": cand, "asr": round(asr_match(item["text"], got, item["asr_text_aliases"])[0], 4),
+                             "cps": round(len(norm(item["text"]).replace(" ", "")) / max(len(y) / 16000, 0.1), 1),
+                             "f0_std": round(float(np.std(12 * np.log2(f0 / np.median(f0)))), 2) if len(f0) > 20 else 0.0})
+            best = pick_take(rows)
+            item["takes"] = [{**x, "file": x["file"].name, "chosen": x is best} for x in rows]
+            print("TAKES", item["id"], json.dumps(item["takes"]), flush=True)
+            if best["file"] != wav:
+                best["file"].replace(wav)
+            for cand in out_audio.glob(item["id"] + ".take*.wav"):
+                cand.unlink()
+            item["sha256"] = hashlib.sha256(wav.read_bytes()).hexdigest()
     for item in utterances:
         wav = output / item["source_file"]
         p = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1",
@@ -255,8 +311,11 @@ def generate(job: Path, assets: Path, model_dir: Path, output: Path) -> dict:
         data = np.frombuffer(p.stdout, dtype=np.float32)
         try:
             segs, _ = whisper.transcribe(data, language=lang, beam_size=4,
-                                         vad_filter=False, condition_on_previous_text=False)
+                                         vad_filter=False, condition_on_previous_text=False, word_timestamps=True)
+            segs = list(segs)
             recognized = " ".join(s.text.strip() for s in segs).strip()
+            item["duration"] = round(len(data) / 16000, 3)
+            item["words"] = [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in (s.words or [])]
         except Exception as exc:
             raise VoiceError("NO-GO: ASR inference failed: " + item["id"]) from exc
         score, matched = asr_match(item["text"], recognized, item.get("asr_text_aliases", []))
