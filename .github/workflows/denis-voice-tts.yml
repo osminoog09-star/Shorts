@@ -46,7 +46,7 @@ jobs:
           set -euo pipefail
           # Single-commit pushes only; fail closed on multi-commit pushes or missing base.
           test "$(git rev-parse HEAD^ )" = "$BEFORE_SHA" || { echo '::error::Automatic voice jobs require one commit per push'; exit 1; }
-          mapfile -t added < <(git diff --name-only --diff-filter=A "$BEFORE_SHA" HEAD -- jobs/voice/)
+          mapfile -t added < <(git diff --no-renames --name-only --diff-filter=A "$BEFORE_SHA" HEAD -- jobs/voice/)
           test "${#added[@]}" -eq 1 || { echo '::error::Expected exactly one newly added voice job; use manual dispatch for edits'; exit 1; }
           [[ "${added[0]}" =~ ^jobs/voice/[a-zA-Z0-9_-]+\.json$ ]] || { echo '::error::Invalid voice job path'; exit 1; }
           printf 'JOB_FILE=%s\n' "${added[0]}" >> "$GITHUB_ENV"
