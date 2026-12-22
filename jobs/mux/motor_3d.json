@@ -3,7 +3,7 @@
  "out": "motor_iznutri_denis",
  "line_lufs": -17,
  "copy_video": true,
- "voice_af": "atempo=1.12,highpass=f=75,equalizer=f=260:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=0.9:g=2.5,treble=g=1.5:f=9000,deesser=i=0.25,acompressor=threshold=-22dB:ratio=2.6:attack=6:release=110:makeup=1.6,aecho=0.92:0.6:13|23:0.05|0.03",
+ "voice_af": "atempo=1.12,highpass=f=75,equalizer=f=260:t=q:w=1:g=-2,equalizer=f=3600:t=q:w=0.9:g=2.5,treble=g=1.5:f=9000,deesser=i=0.25,acompressor=threshold=-22dB:ratio=2.6:attack=6:release=110:makeup=1.6,aecho=0.92:0.6:13|23:0.05|0.03,volume=5dB",
  "lines": [
   {
    "id": "m1",
