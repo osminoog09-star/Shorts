@@ -197,9 +197,55 @@ def upload_result(manifest: Path, result_dir: Path, job_id: str, env: dict, open
     return receipt
 
 
+def fetch_result(manifest: Path, dest: Path, job_id: str, env: dict, opener=urlopen) -> Path:
+    """Read back an already synthesized job from owner-private Drive voice_out/<job_id> (newest folder), SHA-checked."""
+    if not JOB_ID.fullmatch(job_id):
+        raise VoicePrivateError("NO-GO: запрещённый voice job ID")
+    conf = approved(manifest)
+    access = refresh_access_token(env, opener=opener)
+
+    def get(url: str) -> bytes:
+        try:
+            with opener(Request(url, headers={"Authorization": "Bearer " + access}), timeout=100) as res:
+                return res.read(30 * 1024 * 1024)
+        except HTTPError as exc:
+            raise VoicePrivateError(f"BLOCKED: private Drive read HTTP {exc.code}") from None
+        except (URLError, OSError) as exc:
+            raise VoicePrivateError("BLOCKED: private Drive read network error") from exc
+
+    def listing(query: str) -> list[dict]:
+        url = "https://www.googleapis.com/drive/v3/files?" + urlencode(
+            {"q": query + " and trashed=false", "fields": "files(id,name,createdTime)", "orderBy": "createdTime desc", "pageSize": "50"})
+        return json.loads(get(url)).get("files", [])
+
+    folders = [f for f in listing(f"'{conf['voice_out_folder_id']}' in parents and name='{job_id}'") if f["name"] == job_id]
+    if not folders:
+        raise VoicePrivateError("NO-GO: в voice_out нет готового задания " + job_id)
+    files = {f["name"]: f["id"] for f in listing(f"'{folders[0]['id']}' in parents")}
+    if "manifest.json" not in files:
+        raise VoicePrivateError("NO-GO: в папке задания нет manifest.json")
+    media = "https://www.googleapis.com/drive/v3/files/{}?alt=media"
+    raw = get(media.format(files["manifest.json"]))
+    data = json.loads(raw)
+    if data.get("job_id") != job_id or data.get("voice_id") != conf["voice_id"]:
+        raise VoicePrivateError("NO-GO: manifest в Drive не от этого задания")
+    (dest / "audio").mkdir(parents=True, exist_ok=True)
+    (dest / "manifest.json").write_bytes(raw)
+    for item in data.get("utterances", []):
+        name = item.get("source_file", "")
+        if not isinstance(name, str) or not re.fullmatch(r"audio/[a-z][a-z0-9_]{1,48}\.wav", name):
+            raise VoicePrivateError("NO-GO: unsafe TTS WAV path")
+        wav = get(media.format(files.get(name[6:], "missing")))
+        if sha_bytes(wav) != item.get("sha256"):
+            raise VoicePrivateError("NO-GO: SHA256 mismatch " + name)
+        (dest / name).write_bytes(wav)
+    print("VOICE RESULT FETCH PASS", job_id, len(data.get("utterances", [])), "lines, SHA256 verified")
+    return dest
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("command", choices=["fetch", "verify", "upload"])
+    p.add_argument("command", choices=["fetch", "verify", "upload", "fetch-result"])
     p.add_argument("--manifest", type=Path, default=MANIFEST)
     p.add_argument("--dest", type=Path, default=Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "m1lash-denis-ref")
     p.add_argument("--result-dir", type=Path)
@@ -211,6 +257,10 @@ def main() -> int:
             verify_refs(a.manifest, a.dest)
         elif a.command == "verify":
             verify_refs(a.manifest, a.dest)
+        elif a.command == "fetch-result":
+            if not a.result_dir or not a.job_id:
+                raise VoicePrivateError("NO-GO: fetch-result требует --result-dir и --job-id")
+            fetch_result(a.manifest, a.result_dir, a.job_id, dict(os.environ))
         else:
             if not a.result_dir or not a.job_id:
                 raise VoicePrivateError("NO-GO: upload требует --result-dir и --job-id")

@@ -1,0 +1,57 @@
+name: Voice mux · готовый голос Дениса на немое тело (PRIVATE Drive)
+# Без повторного синтеза: берёт реплики задания из приватного Drive voice_out/<voice_job>, сводит по jobs/mux/<mux>.json,
+# QA без звука — ветка qa/<mux>, MP4 с голосом — только приватный Drive. Никакого YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      mux: { description: 'id из jobs/mux/<id>.json', required: true, type: string }
+      voice_job: { description: 'id готового задания jobs/voice/<id>.json', required: true, type: string }
+      body_ref: { description: 'ветка с немым телом (пусто = файл в main)', default: '', type: string }
+permissions:
+  contents: write
+concurrency: { group: 'voice-mux-${{ inputs.mux }}', cancel-in-progress: true }
+jobs:
+  mux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { MUX: '${{ inputs.mux }}', VJ: '${{ inputs.voice_job }}', REF: '${{ inputs.body_ref }}', GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Tools and body
+        run: |
+          set -euo pipefail
+          [[ "$MUX" =~ ^[a-z][a-z0-9_]{2,48}$ && "$VJ" =~ ^[a-z][a-z0-9_]{2,48}$ && "$REF" =~ ^[A-Za-z0-9_/.-]*$ ]] || { echo '::error::bad id'; exit 1; }
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow numpy
+          B="$(python -c "import json;print(json.load(open('jobs/mux/$MUX.json'))['body'])")"
+          if [ -n "$REF" ]; then git fetch -q --depth 1 origin "$REF"; mkdir -p "$(dirname "$B")"; git show "FETCH_HEAD:$(basename "$B")" > "$B"; fi
+          ls -la "$B"
+      - name: Voice from private Drive, mux, QA, private upload
+        env:
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          YOUTUBE_OAUTH_CLIENT_ID: ${{ secrets.YOUTUBE_OAUTH_CLIENT_ID }}
+          YOUTUBE_OAUTH_CLIENT_SECRET: ${{ secrets.YOUTUBE_OAUTH_CLIENT_SECRET }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          set -euo pipefail
+          V="$RUNNER_TEMP/v"; O="$RUNNER_TEMP/mux"; Q="$RUNNER_TEMP/q"; mkdir -p "$Q"
+          python scripts/voice_private_io.py fetch-result --result-dir "$V" --job-id "$VJ"
+          python scripts/voice_mux.py "jobs/mux/$MUX.json" "$V" "$V/manifest.json" "$O"
+          F=$(ls "$O"/*.mp4)
+          ffmpeg -v error -xerror -i "$F" -f null - && echo "DECODE PASS" | tee "$Q/decode.txt"
+          python skills/ext/ffmpeg-skill/scripts/check.py "$F" --platform youtube-shorts --json > "$Q/check.json" || true
+          cat "$Q/check.json"
+          python skills/ext/ffmpeg-skill/scripts/look.py "$F" --tiles 4x3 --width 1600 --safe youtube-shorts -o "$Q/look_sheet.png" || true
+          ffmpeg -hide_banner -i "$F" -af ebur128=peak=true -f null - 2>&1 | tail -12 | tee "$Q/loudness.txt"
+          # loudness per second (numbers only) to check voice against engine and music
+          ffmpeg -hide_banner -i "$F" -af ebur128 -f null - 2>&1 | grep -oE "t: *[0-9.]+ .* M: *-?[0-9.]+" | awk 'NR%5==0' > "$Q/momentary.txt" || true
+          cp "$O/mux_report.json" "$Q/"; sha256sum "$F" | tee "$Q/sha.txt"
+          python scripts/drive_private_upload.py --folder "${MUX}_review_${{ github.run_number }}" "$F" "$Q/check.json" "$Q/mux_report.json"
+          python -c "import json;r=json.load(open('drive_review_receipt.json'));print(r['folder_url']);print(r['files'][0]['url'])" | tee "$Q/drive_folder.txt"
+          rm -rf "$RUNNER_TEMP/qab" && mkdir "$RUNNER_TEMP/qab" && cd "$RUNNER_TEMP/qab"
+          git init -q && git checkout -q -b "qa/$MUX" && cp "$Q"/* . && git add .
+          git -c user.name=qa-bot -c user.email=qa-bot@users.noreply.github.com commit -qm "QA mux $MUX run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "qa/$MUX"

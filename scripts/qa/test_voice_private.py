@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from denis_voice_tts import VoiceError, job_config, asr_match, pick_take
-from voice_private_io import VoicePrivateError, fetch_refs, approved, verify_refs, upload_result
+from voice_private_io import VoicePrivateError, fetch_refs, approved, verify_refs, upload_result, fetch_result
 
 
 class FakeGoogle:
@@ -73,6 +73,21 @@ class VoiceTests(unittest.TestCase):
         self.manifest.write_text(json.dumps(self.data))
         self.env = {"GDRIVE_REFRESH_TOKEN":"private-refresh",
                     "YOUTUBE_OAUTH_CLIENT_ID":"client","YOUTUBE_OAUTH_CLIENT_SECRET":"secret"}
+
+    def test_fetch_result_checks_sha(self):
+        wav=b"RIFF"+b"\x01"*500
+        man={"job_id":"demo_job","voice_id":"denis-qwen3tts-reference-v1",
+             "utterances":[{"id":"m1","source_file":"audio/m1.wav","sha256":hashlib.sha256(wav).hexdigest()}]}
+        def opener(request,timeout=None,bad=False):
+            u=request.full_url
+            if "oauth2" in u: return BytesIO(b'{"access_token":"fake-token"}')
+            if "demo_job" in u: return BytesIO(b'{"files":[{"id":"folder1234567","name":"demo_job"}]}')
+            if "folder1234567" in u: return BytesIO(b'{"files":[{"id":"man","name":"manifest.json"},{"id":"wav","name":"m1.wav"}]}')
+            return BytesIO(json.dumps(man).encode() if "/man?" in u else (b"X" if bad else wav))
+        fetch_result(self.manifest,self.root/"res","demo_job",self.env,opener=opener)
+        self.assertEqual((self.root/"res/audio/m1.wav").read_bytes(),wav)
+        with self.assertRaises(VoicePrivateError):
+            fetch_result(self.manifest,self.root/"bad","demo_job",self.env,opener=lambda r,timeout=None:opener(r,timeout,True))
 
     def test_pick_take_prefers_live_among_accurate(self):
         rows=[{"asr":.99,"cps":14,"f0_std":1.8},{"asr":.95,"cps":15,"f0_std":3.4},

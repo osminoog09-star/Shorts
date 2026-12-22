@@ -9,8 +9,9 @@ def grade(im,t):
     im=cv2.resize(im,(W,H),interpolation=cv2.INTER_LANCZOS4).astype(np.float32); bl=cv2.GaussianBlur(im,(0,0),1.6); im=np.clip(im+(im-bl)*.55,0,255)
     sm=cv2.resize(im,(W//4,H//4),interpolation=cv2.INTER_AREA); hot=np.clip(sm.max(2,keepdims=True)-168,0,90)/90*sm; g=cv2.GaussianBlur(hot,(0,0),9)*.34+cv2.GaussianBlur(hot,(0,0),34)*.40; im=255-(255-im)*(255-np.clip(cv2.resize(g,(W,H)),0,255))/255
     l=im@np.array([.114,.587,.299],np.float32); im=l[...,None]+(im-l[...,None])*1.20; x=np.clip(im,0,255)/255; x=x+.10*(x-.42)*x*(1-x)*4; im=x*255*vig
-    if 26.72<t<27.2:
-        f=np.exp(-(t-26.72)*13)*.5; im=im*(1-f)+np.array([170,226,255],np.float32)*f
+    if 26.73<t<28.2:   # blast: warm light spreading from the chamber, not a grey wash
+        u=t-26.73; f=np.exp(-u*3.2); R_=420+900*u; q=np.exp(-(((xx-W/2)**2+(yy-1015)**2)/(2*R_*R_)))[...,None]*f
+        add=q*np.array([60,150,255],np.float32)*.95; im=255-(255-np.clip(im,0,255))*(255-np.clip(add,0,255))/255; im=im+max(0,.06-u)*8*90
     return im
 def comp(im,i):
     o=cv2.imread(f'ov/{i:05d}.png',cv2.IMREAD_UNCHANGED).astype(np.float32); a=o[...,3:]/255; im=im+G[i%6]; return np.clip(im*(1-a)+o[...,:3]*a,0,255).astype(np.uint8)
