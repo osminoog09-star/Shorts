@@ -1,12 +1,75 @@
 {
   "status": "success",
-  "updated_at": "2026-12-22T23:05:13.439924Z",
-  "last_attempt_at": "2026-12-22T23:05:13.439924Z",
+  "updated_at": "2026-12-23T13:47:02.046327Z",
+  "last_attempt_at": "2026-12-23T13:47:02.046327Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "7caa49f7c800087908",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T12:30:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ad118dc142fcbe4d25",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T12:00:55Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a08bb94bc525a0a4ef",
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T12:00:48Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6b157c7757c3d78cfa",
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "3f473db9be9bde8c76",
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T10:39:56Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ddbbdc7122db77e09d",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-22T23:14:44Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b3ec849ea60b66db55",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-22T22:54:35Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "aac9ac2416e8adc283",
       "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
@@ -662,69 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-18T23:23:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f244e535399f8e0301",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-18T23:22:21Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a6e5a764e5dc6f4a23",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-18T23:04:08Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a24cd2b82a0086e6cd",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T22:55:08Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "459b9f1e320ff2ad34",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-18T22:37:33Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5600f3c41c060f453b",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-18T22:19:44Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fe4cbae8cf99402953",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T21:59:31Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "2e4fa935b2851ec2a1",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T21:06:44Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
