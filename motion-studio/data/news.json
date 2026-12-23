@@ -1,12 +1,201 @@
 {
   "status": "success",
-  "updated_at": "2026-12-23T13:47:02.046327Z",
-  "last_attempt_at": "2026-12-23T13:47:02.046327Z",
+  "updated_at": "2026-12-23T22:55:28.248952Z",
+  "last_attempt_at": "2026-12-23T22:55:28.248952Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "e9de73f7f78de20818",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-23T22:19:38Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "48aa3a61bb19605f08",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T21:00:50Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "00c25e07155cb8e23e",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T19:00:10Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0b064ee74d93b6c6da",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-23T18:51:10Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0c03e5f7c0aca42bce",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T18:30:32Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a7021bb8f8f2d65bc5",
+      "title": "Hundreds of papers include randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T17:50:51Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f3dfeb78785951eb6d",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T17:22:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6cb7df4943869e6cd0",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T17:20:38Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c1b642f09203404f6d",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-23T17:00:09Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "97f29dd5695c59fe0b",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-23T16:43:29Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "80a48f888933360da5",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T16:07:21Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7980afe341d966dd59",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-23T16:02:41Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "427fda9871f4f40890",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T16:01:07Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "75bba19e0a126e8e04",
+      "title": "Christmas in Low Earth Orbit",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-23T15:53:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "de5f740acac3ef3d72",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T15:34:47Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c7b994af807178ba0f",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T15:30:14Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "51a741208226a76587",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T15:13:22Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ed366fd9f88bd5dab9",
+      "title": "The Top 5 Robotics Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+      "category": "robotics",
+      "source": "IEEE Spectrum Robotics",
+      "published_at": "2026-12-23T15:00:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a207e584566699e83c",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T14:41:35Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "88635918003d7bd61e",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "category": "ai",
+      "source": "MIT AI",
+      "published_at": "2026-12-23T14:40:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b5724d4598ae7e62fc",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-23T14:03:21Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "7caa49f7c800087908",
       "title": "Meta is glasslighting me on smart glasses privacy",
@@ -536,195 +725,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-21T14:34:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "330def6cec5a330b5f",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T14:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d38cc4fdf18feafc4e",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T12:00:51Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "07551904032323b22f",
-      "title": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T12:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "07e44abd1b4fe77c22",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T02:03:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1502e7ab6d6947452f",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T01:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3c8ab643b440952f2c",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-20T21:48:42Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "4792c1bb8f4a321ab4",
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-20T21:05:06Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3856b089fcb2acaaa8",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-20T17:26:34Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "e31198c1f048eeac30",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-20T16:10:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c50df3ec948c9e90ed",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-20T12:05:36Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8eb530568dbecf8eab",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-20T11:59:15Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0c3f8b3731467d2c4d",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-19T21:46:30Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "eea2e5520836a5ecc3",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-19T20:43:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "dee0a60b25195ed253",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-19T20:05:57Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a077186f78fc98deae",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-19T15:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b17f2fbfd07a386d2c",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-19T14:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b90502634573b20051",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-19T13:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "24956d640872dca656",
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-19T12:15:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "578d573fc5aad4328d",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-19T03:21:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d28fc1877bc1c49fc8",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-18T23:43:27Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5a4aabd9d1c060c314",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-18T23:23:02Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
