@@ -1,0 +1,139 @@
+{
+  "start": "2026-12-21",
+  "end": "2026-12-22",
+  "videos": {
+    "tSCC7REiKoQ": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "tBpMX87zx48": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "m5n6DNgdD78": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "WDigC7dWdvI": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    }
+  },
+  "unsupported_metrics": [],
+  "channel": "lab_en",
+  "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
+  "snapshot_date": "2026-12-23",
+  "fetched_at": "2026-12-23T14:59:26.314145+00:00",
+  "inventory": [
+    {
+      "video_id": "tSCC7REiKoQ",
+      "title": "8 AM and Already a Line? Another Desk or Another Doctor? | City Clinic",
+      "published_at": "2026-12-22T22:53:35Z",
+      "duration": "PT13S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "99",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "tBpMX87zx48",
+      "title": "Six walls, three chairs… and I forgot the door | City Clinic",
+      "published_at": "2026-12-22T22:07:00Z",
+      "duration": "PT17S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "m5n6DNgdD78",
+      "title": "Can I take the elevator while the game is paused? | City Clinic",
+      "published_at": "2026-12-22T22:06:28Z",
+      "duration": "PT16S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "WDigC7dWdvI",
+      "title": "I zoomed in on the CT scanner and got hooked | City Clinic",
+      "published_at": "2026-12-22T22:05:13Z",
+      "duration": "PT15S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "channel_statistics": {
+    "viewCount": "98",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "1"
+  },
+  "deep": {
+    "start": "2026-12-21",
+    "end": "2026-12-22",
+    "retention": {
+      "tSCC7REiKoQ": []
+    },
+    "subscribed_status": {
+      "tSCC7REiKoQ": []
+    },
+    "sharing": [],
+    "countries": [],
+    "age_gender": [],
+    "devices": [],
+    "subs_daily": [],
+    "errors": {}
+  }
+}

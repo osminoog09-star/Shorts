@@ -4,22 +4,22 @@
   "videos": {
     "yH6Alhu7OnI": {
       "video": "yH6Alhu7OnI",
-      "views": 26333,
-      "engagedViews": 13925,
-      "averageViewPercentage": 91.39,
+      "views": 27339,
+      "engagedViews": 14451,
+      "averageViewPercentage": 91.26,
       "averageViewDuration": 29,
       "subscribersGained": 35,
       "subscribersLost": 1,
-      "likes": 417,
+      "likes": 418,
       "comments": 5,
       "shares": 2,
-      "estimatedMinutesWatched": 7396
+      "estimatedMinutesWatched": 7667
     },
     "2fyUg2NkvP0": {
       "video": "2fyUg2NkvP0",
-      "views": 20888,
-      "engagedViews": 9590,
-      "averageViewPercentage": 112.52,
+      "views": 20889,
+      "engagedViews": 9591,
+      "averageViewPercentage": 112.51,
       "averageViewDuration": 16,
       "subscribersGained": 7,
       "subscribersLost": 0,
@@ -30,16 +30,16 @@
     },
     "pHkopaJbQDs": {
       "video": "pHkopaJbQDs",
-      "views": 1469,
-      "engagedViews": 660,
-      "averageViewPercentage": 82.5,
+      "views": 1495,
+      "engagedViews": 678,
+      "averageViewPercentage": 82.03,
       "averageViewDuration": 20,
       "subscribersGained": 2,
       "subscribersLost": 0,
       "likes": 13,
       "comments": 1,
       "shares": 1,
-      "estimatedMinutesWatched": 249
+      "estimatedMinutesWatched": 255
     },
     "aXtWq15x2iY": {
       "video": "aXtWq15x2iY",
@@ -69,16 +69,16 @@
     },
     "yo-Pr4CayTA": {
       "video": "yo-Pr4CayTA",
-      "views": 1252,
-      "engagedViews": 645,
-      "averageViewPercentage": 64.53,
-      "averageViewDuration": 20,
+      "views": 1254,
+      "engagedViews": 646,
+      "averageViewPercentage": 64.47,
+      "averageViewDuration": 19,
       "subscribersGained": 1,
       "subscribersLost": 0,
       "likes": 12,
       "comments": 0,
       "shares": 0,
-      "estimatedMinutesWatched": 232
+      "estimatedMinutesWatched": 233
     },
     "1xl5gE08WmU": {
       "video": "1xl5gE08WmU",
@@ -95,7 +95,7 @@
     },
     "YuagSX8vNCc": {
       "video": "YuagSX8vNCc",
-      "views": 1154,
+      "views": 1153,
       "engagedViews": 597,
       "averageViewPercentage": 48.36,
       "averageViewDuration": 16,
@@ -121,16 +121,16 @@
     },
     "OIa3Mj_1jRE": {
       "video": "OIa3Mj_1jRE",
-      "views": 29,
-      "engagedViews": 10,
-      "averageViewPercentage": 55.67999999999999,
-      "averageViewDuration": 18,
+      "views": 33,
+      "engagedViews": 12,
+      "averageViewPercentage": 50.51,
+      "averageViewDuration": 16,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 1,
       "comments": 0,
       "shares": 0,
-      "estimatedMinutesWatched": 3
+      "estimatedMinutesWatched": 4
     },
     "06Mv8PL11XE": {
       "video": "06Mv8PL11XE",
@@ -160,7 +160,7 @@
     },
     "kE5AwcjUIGs": {
       "video": "kE5AwcjUIGs",
-      "views": 10,
+      "views": 13,
       "engagedViews": 3,
       "averageViewPercentage": 5.17,
       "averageViewDuration": 1,
@@ -184,6 +184,19 @@
       "shares": 0,
       "estimatedMinutesWatched": 1
     },
+    "rKI4u0nmxGc": {
+      "video": "rKI4u0nmxGc",
+      "views": 5,
+      "engagedViews": 3,
+      "averageViewPercentage": 77.81,
+      "averageViewDuration": 24,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 1
+    },
     "O0b2N1XgsIM": {
       "video": "O0b2N1XgsIM",
       "views": 4,
@@ -197,12 +210,12 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
-    "rKI4u0nmxGc": {
-      "video": "rKI4u0nmxGc",
-      "views": 2,
-      "engagedViews": 1,
-      "averageViewPercentage": 105.93,
-      "averageViewDuration": 33,
+    "A6pjLh4MnBw": {
+      "video": "A6pjLh4MnBw",
+      "views": 1,
+      "engagedViews": 0,
+      "averageViewPercentage": 0,
+      "averageViewDuration": 0,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 0,
@@ -239,6 +252,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-20",
-  "fetched_at": "2026-12-22T15:06:57.711168+00:00",
+  "fetched_at": "2026-12-23T14:59:26.314145+00:00",
   "provisional": true
 }

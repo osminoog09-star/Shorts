@@ -1,0 +1,191 @@
+{
+  "start": "2026-12-21",
+  "end": "2026-12-22",
+  "videos": {
+    "2OMPBqaQTKw": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "0uUt-zIrfP8": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "r8bfd9bkAmU": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "WUYhmsSvOFU": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "4ngu3KUswEU": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "JDD0W3g220E": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    }
+  },
+  "unsupported_metrics": [],
+  "channel": "lab_ru",
+  "channel_id": "UCRg-m8DWzTdtmcukL-6kOoQ",
+  "snapshot_date": "2026-12-23",
+  "fetched_at": "2026-12-23T14:59:26.314145+00:00",
+  "inventory": [
+    {
+      "video_id": "2OMPBqaQTKw",
+      "title": "Восемь утра, а уже очередь! Второе окно или ещё один врач? | City Clinic",
+      "published_at": "2026-12-22T22:04:30Z",
+      "duration": "PT13S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "162",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "0uUt-zIrfP8",
+      "title": "Как прошла операция у пациента № 2? | City Clinic",
+      "published_at": "2026-12-22T22:03:16Z",
+      "duration": "PT17S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "r8bfd9bkAmU",
+      "title": "Посмотри на колёса носилок! 🚑 | City Clinic",
+      "published_at": "2026-12-22T22:02:04Z",
+      "duration": "PT16S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "WUYhmsSvOFU",
+      "title": "Построил зал ожидания и забыл про дверь | City Clinic",
+      "published_at": "2026-12-22T22:00:44Z",
+      "duration": "PT17S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "4ngu3KUswEU",
+      "title": "На третий этаж, пока игра на паузе | City Clinic",
+      "published_at": "2026-12-22T21:57:15Z",
+      "duration": "PT17S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "JDD0W3g220E",
+      "title": "Зачем я приблизил камеру в кабинете КТ? 😅 | City Clinic",
+      "published_at": "2026-12-22T21:53:52Z",
+      "duration": "PT17S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "channel_statistics": {
+    "viewCount": "166",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "1"
+  },
+  "deep": {
+    "start": "2026-12-21",
+    "end": "2026-12-22",
+    "retention": {
+      "2OMPBqaQTKw": []
+    },
+    "subscribed_status": {
+      "2OMPBqaQTKw": []
+    },
+    "sharing": [],
+    "countries": [],
+    "age_gender": [],
+    "devices": [],
+    "subs_daily": [],
+    "errors": {}
+  }
+}
