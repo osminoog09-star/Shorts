@@ -1,12 +1,71 @@
 {
-  "status": "success",
-  "updated_at": "2026-12-23T22:55:28.248952Z",
-  "last_attempt_at": "2026-12-23T22:55:28.248952Z",
-  "feeds_ok": 7,
-  "feeds_failed": 0,
-  "errors": [],
+  "status": "partial",
+  "updated_at": "2026-12-24T13:51:33.643187Z",
+  "last_attempt_at": "2026-12-24T13:51:33.643187Z",
+  "feeds_ok": 6,
+  "feeds_failed": 1,
+  "errors": [
+    {
+      "source": "NASA News",
+      "error_type": "ValueError"
+    }
+  ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "82d3a79dd2bc06d716",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-24T13:08:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b674bae6cf69338374",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-24T13:00:41Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "771bc689e3390b821d",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-24T12:00:10Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "34700f698502ae9673",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-24T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "70b6a6367853d148c5",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-24T10:50:37Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "75f7637f734c045432",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-23T23:10:59Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "e9de73f7f78de20818",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -50,6 +109,15 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-23T18:30:32Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1cc0345fc45a9f5e19",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-23T18:12:10Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
@@ -662,69 +730,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-21T16:54:31Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b7ae0ce2c9fb739e5a",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T16:42:11Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "103d175ecc33b4d177",
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T16:00:33Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fb3ed392f9ffda6902",
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T15:19:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "50cb8b93fdd07ac470",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T15:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "2284c5388eab7a5b64",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T14:52:36Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5d5b229ad01fe96a30",
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T14:41:07Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5a897c624745392118",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T14:34:10Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
