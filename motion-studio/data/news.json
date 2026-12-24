@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "updated_at": "2026-12-24T13:51:33.643187Z",
-  "last_attempt_at": "2026-12-24T13:51:33.643187Z",
+  "updated_at": "2026-12-24T22:53:47.137427Z",
+  "last_attempt_at": "2026-12-24T22:53:47.137427Z",
   "feeds_ok": 6,
   "feeds_failed": 1,
   "errors": [
@@ -12,6 +12,78 @@
   ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "7e12c791861cb19e1b",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T22:32:42Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "de8b1ed54f509748d6",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-24T18:44:38Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "3a72219d3dbc15acd3",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-24T18:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "a5cd8b4c35bb8569eb",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "category": "ai",
+      "source": "MIT AI",
+      "published_at": "2026-12-24T16:40:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7d4a715e87ef99d0d0",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T16:01:28Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "57b6119322c91891dd",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-24T15:00:23Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ffc4db7543a2a95299",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T15:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "2f1792d1573d1c2b27",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "category": "robotics",
+      "source": "IEEE Spectrum Robotics",
+      "published_at": "2026-12-24T14:00:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "82d3a79dd2bc06d716",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -658,78 +730,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-21T19:30:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3949b015f5d0fba345",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T19:11:18Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ca91afae2c586c19c1",
-      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T19:08:04Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "48563e6cfd429872f5",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-21T19:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d750636f42c297e101",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T18:13:37Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "81af4077ca019f9187",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T18:05:35Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "44145d9c26ab8ecac8",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T17:42:29Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8523379bf222734e63",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T17:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3a291070e243696006",
-      "title": "We may have spotted a cluster of the Universe's first stars",
-      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T16:54:31Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
