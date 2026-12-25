@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "updated_at": "2026-12-24T22:53:47.137427Z",
-  "last_attempt_at": "2026-12-24T22:53:47.137427Z",
+  "updated_at": "2026-12-25T13:44:39.638355Z",
+  "last_attempt_at": "2026-12-25T13:44:39.638355Z",
   "feeds_ok": 6,
   "feeds_failed": 1,
   "errors": [
@@ -12,6 +12,24 @@
   ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "ffe6db58d84e6bd301",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-25T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5342842e274e1eb22f",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-25T11:00:28Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "7e12c791861cb19e1b",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -712,24 +730,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-21T20:29:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8beb6d76e9cfa41a0f",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T20:14:47Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6838d88b404768ba94",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T19:30:00Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
