@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "updated_at": "2026-12-25T13:44:39.638355Z",
-  "last_attempt_at": "2026-12-25T13:44:39.638355Z",
+  "updated_at": "2026-12-25T22:53:30.951266Z",
+  "last_attempt_at": "2026-12-25T22:53:30.951266Z",
   "feeds_ok": 6,
   "feeds_failed": 1,
   "errors": [
@@ -12,6 +12,15 @@
   ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "fc92e5c70bc2490257",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "category": "robotics",
+      "source": "IEEE Spectrum Robotics",
+      "published_at": "2026-12-25T17:00:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "ffe6db58d84e6bd301",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -721,15 +730,6 @@
       "category": "space",
       "source": "NASA News",
       "published_at": "2026-12-21T21:05:16Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6bd8d134b36516b1a8",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T20:29:59Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
