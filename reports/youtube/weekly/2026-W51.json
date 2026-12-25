@@ -4,8 +4,8 @@
   "videos": {
     "yH6Alhu7OnI": {
       "video": "yH6Alhu7OnI",
-      "views": 27335,
-      "engagedViews": 14450,
+      "views": 27334,
+      "engagedViews": 14449,
       "averageViewPercentage": 91.26,
       "averageViewDuration": 29,
       "subscribersGained": 35,
@@ -13,7 +13,7 @@
       "likes": 418,
       "comments": 5,
       "shares": 2,
-      "estimatedMinutesWatched": 7666
+      "estimatedMinutesWatched": 7665
     },
     "2fyUg2NkvP0": {
       "video": "2fyUg2NkvP0",
@@ -252,6 +252,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-20",
-  "fetched_at": "2026-12-24T14:56:37.722017+00:00",
+  "fetched_at": "2026-12-25T14:54:23.609667+00:00",
   "provisional": true
 }
