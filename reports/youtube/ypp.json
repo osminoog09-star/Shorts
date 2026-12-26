@@ -1,18 +1,13 @@
 {
- "as_of": "2026-12-22",
- "built": "2026-12-25T14:54:56.734286+00:00",
+ "as_of": "2026-12-23",
+ "built": "2026-12-26T14:18:26.687057+00:00",
  "engaged_views": true,
  "pace": {
-  "subs_per_day": 2.43,
-  "shorts_views_per_day": 7089,
+  "subs_per_day": 3.61,
+  "shorts_views_per_day": 10815,
   "long_hours_per_day": 0.0
  },
  "shorts_daily_90": [
-  {
-   "day": "2026-09-24",
-   "views": 0,
-   "all": 0
-  },
   {
    "day": "2026-09-25",
    "views": 0,
@@ -450,13 +445,18 @@
   },
   {
    "day": "2026-12-21",
-   "views": 15483,
-   "all": 29908
+   "views": 15450,
+   "all": 29808
   },
   {
    "day": "2026-12-22",
    "views": 14173,
    "all": 27198
+  },
+  {
+   "day": "2026-12-23",
+   "views": 30722,
+   "all": 65481
   }
  ],
  "tiers": [
@@ -465,26 +465,26 @@
    "title": "Базовая монетизация (донаты, спонсорство)",
    "subs": {
     "name": "500 подписчиков",
-    "current": 153,
+    "current": 155,
     "target": 500,
     "unit": "подп.",
-    "pct": 30.6,
-    "eta_days": 143,
-    "eta_date": "2027-05-17",
+    "pct": 31.0,
+    "eta_days": 96,
+    "eta_date": "2027-04-01",
     "need": "нужно ~12/день, чтобы за месяц"
    },
    "uploads": {
-    "current": 51,
+    "current": 52,
     "target": 3,
     "ok": true
    },
    "paths": [
     {
      "name": "3 млн просмотров Shorts / 90 дн",
-     "current": 98132,
+     "current": 128821,
      "target": 3000000,
      "unit": "просм.",
-     "pct": 3.3,
+     "pct": 4.3,
      "eta_days": null,
      "eta_date": null,
      "need": "нужно ≈33 334 в день"
@@ -508,21 +508,21 @@
    "title": "Полная (реклама)",
    "subs": {
     "name": "1000 подписчиков",
-    "current": 153,
+    "current": 155,
     "target": 1000,
     "unit": "подп.",
-    "pct": 15.3,
-    "eta_days": 349,
-    "eta_date": "2027-12-09",
+    "pct": 15.5,
+    "eta_days": 235,
+    "eta_date": "2027-08-18",
     "need": "нужно ~29/день, чтобы за месяц"
    },
    "paths": [
     {
      "name": "10 млн просмотров Shorts / 90 дн",
-     "current": 98132,
+     "current": 128821,
      "target": 10000000,
      "unit": "просм.",
-     "pct": 1.0,
+     "pct": 1.3,
      "eta_days": null,
      "eta_date": null,
      "need": "нужно ≈111 112 в день"

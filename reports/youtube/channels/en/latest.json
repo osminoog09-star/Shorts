@@ -1,6 +1,6 @@
 {
   "start": "2026-12-11",
-  "end": "2026-12-24",
+  "end": "2026-12-25",
   "videos": {
     "zutL5XPzmpc": {
       "video": "zutL5XPzmpc",
@@ -41,6 +41,30 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "XvU3vsdp8Es": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "JM6aTfgPGHM": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "P8CfNntCQpo": {
       "views": null,
       "engagedViews": null,
@@ -69,9 +93,37 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-25",
-  "fetched_at": "2026-12-25T14:54:23.609667+00:00",
+  "snapshot_date": "2026-12-26",
+  "fetched_at": "2026-12-26T14:17:48.849823+00:00",
   "inventory": [
+    {
+      "video_id": "XvU3vsdp8Es",
+      "title": "Where Does This Draco Lizard Hide Its Wings? #Ad",
+      "published_at": "2026-12-26T00:55:11Z",
+      "duration": "PT24S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "4",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "JM6aTfgPGHM",
+      "title": "Why Does This Tiny BOXABL Home Need Two Doors? #Ad",
+      "published_at": "2026-12-26T00:43:43Z",
+      "duration": "PT17S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "P8CfNntCQpo",
       "title": "Can AI give you access to what people learn at Harvard and MIT? | Mo Gawdat",
@@ -135,7 +187,7 @@
       "duration": "PT9M12S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "0",
+        "viewCount": "1",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -147,12 +199,14 @@
     "viewCount": "4",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "5"
+    "videoCount": "7"
   },
   "deep": {
     "start": "2026-12-11",
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "retention": {
+      "XvU3vsdp8Es": [],
+      "JM6aTfgPGHM": [],
       "P8CfNntCQpo": [],
       "1ldFdDE9ocg": [],
       "zutL5XPzmpc": [],
