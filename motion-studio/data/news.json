@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "updated_at": "2026-12-25T22:53:30.951266Z",
-  "last_attempt_at": "2026-12-25T22:53:30.951266Z",
+  "updated_at": "2026-12-26T13:00:22.609057Z",
+  "last_attempt_at": "2026-12-26T13:00:22.609057Z",
   "feeds_ok": 6,
   "feeds_failed": 1,
   "errors": [
@@ -12,6 +12,15 @@
   ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "fb66b7d2b18afd1718",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-25T23:25:29Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "fc92e5c70bc2490257",
       "title": "Video Friday: Happy Robot Holidays 2026!",
@@ -721,15 +730,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-21T21:08:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "23ded68d04fc4ae6b5",
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-21T21:05:16Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
