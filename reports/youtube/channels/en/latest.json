@@ -1,6 +1,6 @@
 {
   "start": "2026-12-11",
-  "end": "2026-12-25",
+  "end": "2026-12-26",
   "videos": {
     "zutL5XPzmpc": {
       "video": "zutL5XPzmpc",
@@ -40,6 +40,18 @@
       "comments": 0,
       "shares": 0,
       "estimatedMinutesWatched": 0
+    },
+    "5d0gxhScy2s": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
     },
     "XvU3vsdp8Es": {
       "views": null,
@@ -93,9 +105,23 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-26",
-  "fetched_at": "2026-12-26T14:17:48.849823+00:00",
+  "snapshot_date": "2026-12-27",
+  "fetched_at": "2026-12-27T14:41:34.456814+00:00",
   "inventory": [
+    {
+      "video_id": "5d0gxhScy2s",
+      "title": "#Ad | Real estate agents, try this instead of “When are you free?”",
+      "published_at": "2026-12-27T10:28:32Z",
+      "duration": "PT29S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "XvU3vsdp8Es",
       "title": "Where Does This Draco Lizard Hide Its Wings? #Ad",
@@ -196,15 +222,16 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "4",
+    "viewCount": "9",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "7"
+    "videoCount": "5"
   },
   "deep": {
     "start": "2026-12-11",
-    "end": "2026-12-25",
+    "end": "2026-12-26",
     "retention": {
+      "5d0gxhScy2s": [],
       "XvU3vsdp8Es": [],
       "JM6aTfgPGHM": [],
       "P8CfNntCQpo": [],
