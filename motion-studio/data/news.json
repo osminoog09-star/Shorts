@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "updated_at": "2026-12-27T13:14:55.345916Z",
-  "last_attempt_at": "2026-12-27T13:14:55.345916Z",
+  "updated_at": "2026-12-27T22:15:22.918845Z",
+  "last_attempt_at": "2026-12-27T22:15:22.918845Z",
   "feeds_ok": 6,
   "feeds_failed": 1,
   "errors": [
@@ -12,6 +12,33 @@
   ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "30bce7bad3c21c42ea",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-27T22:15:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5677e413727ce4aacd",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-27T19:32:22Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "feac6f0f4d6c1a5298",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-27T17:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "0f9f14b037ed8a615b",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -703,33 +730,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-21T21:55:48Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3ecd191bae41a4bdba",
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T21:44:38Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "66b63f25964e89ff22",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T21:35:40Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "94e30b55b412fe5a14",
-      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-21T21:31:05Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
