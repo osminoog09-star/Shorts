@@ -1,6 +1,6 @@
 {
   "start": "2026-12-21",
-  "end": "2026-12-26",
+  "end": "2026-12-27",
   "videos": {
     "tSCC7REiKoQ": {
       "video": "tSCC7REiKoQ",
@@ -15,6 +15,19 @@
       "shares": 0,
       "estimatedMinutesWatched": 3
     },
+    "tBpMX87zx48": {
+      "video": "tBpMX87zx48",
+      "views": 37,
+      "engagedViews": 6,
+      "averageViewPercentage": 244.44,
+      "averageViewDuration": 41,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 4
+    },
     "WDigC7dWdvI": {
       "video": "WDigC7dWdvI",
       "views": 11,
@@ -27,18 +40,6 @@
       "comments": 0,
       "shares": 0,
       "estimatedMinutesWatched": 0
-    },
-    "tBpMX87zx48": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
     },
     "m5n6DNgdD78": {
       "views": null,
@@ -56,8 +57,8 @@
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2026-12-27",
-  "fetched_at": "2026-12-27T14:41:34.456814+00:00",
+  "snapshot_date": "2026-12-28",
+  "fetched_at": "2026-12-28T17:57:00.373580+00:00",
   "inventory": [
     {
       "video_id": "tBpMX87zx48",
@@ -66,7 +67,7 @@
       "duration": "PT17S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "51",
+        "viewCount": "52",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -80,7 +81,7 @@
       "duration": "PT16S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "2",
+        "viewCount": "3",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -94,7 +95,7 @@
       "duration": "PT15S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "19",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -108,7 +109,7 @@
       "duration": "PT13S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "103",
+        "viewCount": "104",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -117,14 +118,14 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "173",
+    "viewCount": "177",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
     "videoCount": "4"
   },
   "deep": {
     "start": "2026-12-21",
-    "end": "2026-12-26",
+    "end": "2026-12-27",
     "retention": {
       "tBpMX87zx48": [],
       "m5n6DNgdD78": [],
@@ -638,19 +639,19 @@
     "devices": [
       {
         "deviceType": "DESKTOP",
-        "views": 6
+        "views": 7
       },
       {
         "deviceType": "MOBILE",
-        "views": 94
+        "views": 127
       },
       {
         "deviceType": "TABLET",
-        "views": 12
+        "views": 13
       },
       {
         "deviceType": "TV",
-        "views": 2
+        "views": 4
       }
     ],
     "subs_daily": [
@@ -666,6 +667,11 @@
       },
       {
         "day": "2026-12-24",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-25",
         "subscribersGained": 0,
         "subscribersLost": 0
       }

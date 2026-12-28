@@ -1,7 +1,20 @@
 {
   "start": "2026-12-11",
-  "end": "2026-12-26",
+  "end": "2026-12-27",
   "videos": {
+    "XvU3vsdp8Es": {
+      "video": "XvU3vsdp8Es",
+      "views": 3,
+      "engagedViews": 1,
+      "averageViewPercentage": 97.92,
+      "averageViewDuration": 23,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
     "zutL5XPzmpc": {
       "video": "zutL5XPzmpc",
       "views": 3,
@@ -28,6 +41,19 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
+    "pCrWFtayaqo": {
+      "video": "pCrWFtayaqo",
+      "views": 1,
+      "engagedViews": 0,
+      "averageViewPercentage": 0,
+      "averageViewDuration": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "estimatedMinutesWatched": 0
+    },
     "qMIlX68ClIo": {
       "video": "qMIlX68ClIo",
       "views": 0,
@@ -41,7 +67,7 @@
       "shares": 0,
       "estimatedMinutesWatched": 0
     },
-    "5d0gxhScy2s": {
+    "uVin-IDnFt0": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -53,7 +79,19 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "XvU3vsdp8Es": {
+    "6zvXq1iJjKQ": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "5d0gxhScy2s": {
       "views": null,
       "engagedViews": null,
       "averageViewPercentage": null,
@@ -88,26 +126,42 @@
       "comments": null,
       "shares": null,
       "estimatedMinutesWatched": null
-    },
-    "pCrWFtayaqo": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
     }
   },
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-27",
-  "fetched_at": "2026-12-27T14:41:34.456814+00:00",
+  "snapshot_date": "2026-12-28",
+  "fetched_at": "2026-12-28T17:57:00.373580+00:00",
   "inventory": [
+    {
+      "video_id": "uVin-IDnFt0",
+      "title": "#Ad | He Built Day One in an Apartment Full of Samples",
+      "published_at": "2026-12-27T23:25:50Z",
+      "duration": "PT24S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "6zvXq1iJjKQ",
+      "title": "#Ad | One bad day. What about the other 13? #GreenEdge",
+      "published_at": "2026-12-27T23:13:26Z",
+      "duration": "PT30S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "5d0gxhScy2s",
       "title": "#Ad | Real estate agents, try this instead of “When are you free?”",
@@ -129,7 +183,7 @@
       "duration": "PT24S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "5",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -222,15 +276,17 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "9",
+    "viewCount": "10",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "5"
+    "videoCount": "10"
   },
   "deep": {
     "start": "2026-12-11",
-    "end": "2026-12-26",
+    "end": "2026-12-27",
     "retention": {
+      "uVin-IDnFt0": [],
+      "6zvXq1iJjKQ": [],
       "5d0gxhScy2s": [],
       "XvU3vsdp8Es": [],
       "JM6aTfgPGHM": [],
@@ -247,11 +303,24 @@
       {
         "deviceType": "DESKTOP",
         "views": 4
+      },
+      {
+        "deviceType": "MOBILE",
+        "views": 3
+      },
+      {
+        "deviceType": "TABLET",
+        "views": 1
       }
     ],
     "subs_daily": [
       {
         "day": "2026-12-18",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-25",
         "subscribersGained": 0,
         "subscribersLost": 0
       }
