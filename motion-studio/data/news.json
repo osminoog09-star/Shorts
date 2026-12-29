@@ -1,17 +1,66 @@
 {
-  "status": "partial",
-  "updated_at": "2026-12-29T01:53:12.338930Z",
-  "last_attempt_at": "2026-12-29T01:53:12.338930Z",
-  "feeds_ok": 6,
-  "feeds_failed": 1,
-  "errors": [
-    {
-      "source": "NASA News",
-      "error_type": "ValueError"
-    }
-  ],
+  "status": "success",
+  "updated_at": "2026-12-29T14:59:19.469577Z",
+  "last_attempt_at": "2026-12-29T14:59:19.469577Z",
+  "feeds_ok": 7,
+  "feeds_failed": 0,
+  "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "410813efb31a7a331c",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-29T13:57:14Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "37b7c787d55b20ed8b",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-29T13:00:18Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b693adb911cd1e4fee",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-29T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4ba18e54e15e3f2b18",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-29T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "197790bfb527e37fb0",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-29T12:00:15Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "5f7be6b405c87c77a5",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-29T11:11:29Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "107c36ddee9dc6cb57",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -37,6 +86,15 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-28T21:06:04Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "01733e69ea2847a027",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-28T20:58:44Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
@@ -82,6 +140,15 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-28T15:13:05Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ce054c200a0b2cd3da",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-28T15:13:01Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
@@ -658,78 +725,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-22T20:43:51Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f05c85e3c5b7cc31a3",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T20:30:45Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "8e794b3c946a116384",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-22T20:29:55Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "bc00551f48e646dd88",
-      "title": "MIT community members elected to the National Academy of Inventors for 2026",
-      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-12-22T20:15:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fb38a45e5bf937bfb5",
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T19:55:05Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "649f4c9ce0404bf60b",
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-22T19:43:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7aa50cd8b2bfff7d5c",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T19:30:18Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "71c683c4ef2f7c32c3",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T17:20:26Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "4f28525cabac4d26b0",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-22T16:41:50Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
