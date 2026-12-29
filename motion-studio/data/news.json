@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "updated_at": "2026-12-28T16:37:27.045708Z",
-  "last_attempt_at": "2026-12-28T16:37:27.045708Z",
+  "updated_at": "2026-12-29T01:53:12.338930Z",
+  "last_attempt_at": "2026-12-29T01:53:12.338930Z",
   "feeds_ok": 6,
   "feeds_failed": 1,
   "errors": [
@@ -12,6 +12,60 @@
   ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "107c36ddee9dc6cb57",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-28T22:30:28Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "018aafb49a16e42e38",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-28T21:27:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "f348a95526f80240fe",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-28T21:06:04Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "54e26f838491972df5",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-28T20:33:01Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "b6d56cd2c3f3a451dc",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-28T19:35:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "03a243751a206fe90f",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-28T17:05:07Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "cff45173d5416087eb",
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -676,60 +730,6 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-22T16:41:50Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6d2aa140b855ce62a3",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-22T15:57:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "83f1cdf14155f95e98",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-22T15:45:15Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d5fbd19cef1d8536dd",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T15:22:25Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "9b477168eaddfa0822",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-22T15:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "47245b4c3d628f47ba",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T14:12:21Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "fd11a2c641581e401d",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-22T13:33:18Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
