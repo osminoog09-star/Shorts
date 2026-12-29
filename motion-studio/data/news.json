@@ -1,12 +1,89 @@
 {
-  "status": "success",
-  "updated_at": "2026-12-29T14:59:19.469577Z",
-  "last_attempt_at": "2026-12-29T14:59:19.469577Z",
-  "feeds_ok": 7,
-  "feeds_failed": 0,
-  "errors": [],
+  "status": "partial",
+  "updated_at": "2026-12-29T23:36:45.876937Z",
+  "last_attempt_at": "2026-12-29T23:36:45.876937Z",
+  "feeds_ok": 6,
+  "feeds_failed": 1,
+  "errors": [
+    {
+      "source": "NASA Technology",
+      "error_type": "HTTPError"
+    }
+  ],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "2db4cf3b9fa8c8377e",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-29T23:23:56Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "cf2888090249b79cc1",
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-29T21:05:59Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "27fc28df53624caf40",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-29T20:41:40Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "aedbdae572fdea415c",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-29T20:15:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "c72f9d0df8ea6cc2eb",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-29T18:10:01Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "21022bb6a336fa501d",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-29T16:05:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "9029bbdd3760f7fef0",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-29T15:45:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d59606c37cba17f4e8",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-29T15:23:02Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "410813efb31a7a331c",
       "title": "PlayStation has been training AI on your personal data for months",
@@ -653,78 +730,6 @@
       "category": "ai",
       "source": "The Verge AI",
       "published_at": "2026-12-23T10:39:56Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ddbbdc7122db77e09d",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T23:14:44Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b3ec849ea60b66db55",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-22T22:54:35Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "aac9ac2416e8adc283",
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T22:30:19Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b4cd195f2183a05037",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-22T22:28:49Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "32735b7ec05b5da999",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-22T21:57:06Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "d65a5b447cc5d71c7c",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-22T21:13:30Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a13fa100bb54b4081f",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-22T20:54:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5ba9d45ee51988b741",
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-22T20:43:51Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
