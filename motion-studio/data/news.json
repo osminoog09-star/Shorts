@@ -1,12 +1,84 @@
 {
   "status": "success",
-  "updated_at": "2026-12-30T14:17:55.220483Z",
-  "last_attempt_at": "2026-12-30T14:17:55.220483Z",
+  "updated_at": "2026-12-30T23:37:49.256129Z",
+  "last_attempt_at": "2026-12-30T23:37:49.256129Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "4eaa315f1edc2f78f4",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-30T21:07:58Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "ef13f578d656179c02",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-30T20:20:27Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "868c8629587b9d9c32",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-30T20:12:33Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "7f54bf699954e80879",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-30T19:21:39Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "e8f330877bcfaa6066",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-30T19:07:59Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "4e965e7dd870f6d8fc",
+      "title": "Snowy Chicago",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-30T16:33:12Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "abdceff32b3e1f275a",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-30T15:27:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "8fc32d8966601f43d3",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-30T14:28:47Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "43df610a2608fcd6f8",
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
@@ -536,195 +608,6 @@
       "category": "ai",
       "source": "The Verge AI",
       "published_at": "2026-12-24T10:50:37Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "75f7637f734c045432",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T23:10:59Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "e9de73f7f78de20818",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-23T22:19:38Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "48aa3a61bb19605f08",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T21:00:50Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "00c25e07155cb8e23e",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T19:00:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0b064ee74d93b6c6da",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-23T18:51:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "0c03e5f7c0aca42bce",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T18:30:32Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "1cc0345fc45a9f5e19",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-23T18:12:10Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a7021bb8f8f2d65bc5",
-      "title": "Hundreds of papers include randomly generated data",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T17:50:51Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "f3dfeb78785951eb6d",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T17:22:03Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6cb7df4943869e6cd0",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T17:20:38Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c1b642f09203404f6d",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-23T17:00:09Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "97f29dd5695c59fe0b",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-23T16:43:29Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "80a48f888933360da5",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-23T16:07:21Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7980afe341d966dd59",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-23T16:02:41Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "427fda9871f4f40890",
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T16:01:07Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "75bba19e0a126e8e04",
-      "title": "Christmas in Low Earth Orbit",
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "category": "space",
-      "source": "NASA News",
-      "published_at": "2026-12-23T15:53:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "de5f740acac3ef3d72",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T15:34:47Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "c7b994af807178ba0f",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T15:30:14Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "51a741208226a76587",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-23T15:13:22Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ed366fd9f88bd5dab9",
-      "title": "The Top 5 Robotics Stories of 2026",
-      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
-      "category": "robotics",
-      "source": "IEEE Spectrum Robotics",
-      "published_at": "2026-12-23T15:00:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a207e584566699e83c",
-      "title": "Slate starts truck production, says deliveries will start in 2026",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T14:41:35Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
