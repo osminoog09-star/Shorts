@@ -1,6 +1,6 @@
 {
   "start": "2026-12-28",
-  "end": "2026-12-28",
+  "end": "2026-12-29",
   "videos": {
     "hSimIhC8L7w": {
       "views": null,
@@ -90,8 +90,8 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-29",
-  "fetched_at": "2026-12-29T15:51:58.076685+00:00",
+  "snapshot_date": "2026-12-30",
+  "fetched_at": "2026-12-30T15:19:12.968940+00:00",
   "inventory": [
     {
       "video_id": "hSimIhC8L7w",
@@ -193,14 +193,14 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "12",
+    "viewCount": "0",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
     "videoCount": "1"
   },
   "deep": {
     "start": "2026-12-28",
-    "end": "2026-12-28",
+    "end": "2026-12-29",
     "retention": {
       "UZU0KEDH1es": []
     },
