@@ -1,17 +1,66 @@
 {
-  "status": "partial",
-  "updated_at": "2026-12-29T23:36:45.876937Z",
-  "last_attempt_at": "2026-12-29T23:36:45.876937Z",
-  "feeds_ok": 6,
-  "feeds_failed": 1,
-  "errors": [
-    {
-      "source": "NASA Technology",
-      "error_type": "HTTPError"
-    }
-  ],
+  "status": "success",
+  "updated_at": "2026-12-30T14:17:55.220483Z",
+  "last_attempt_at": "2026-12-30T14:17:55.220483Z",
+  "feeds_ok": 7,
+  "feeds_failed": 0,
+  "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "43df610a2608fcd6f8",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-30T13:00:27Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "d59403fd4f355a2614",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-30T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "da75935d44115504ef",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2026-12-30T12:00:04Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "0663f045dc6f9026c9",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-30T12:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "883136570bdb24c819",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-30T11:00:48Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6786eb116754e9ca52",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-30T00:02:26Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "2db4cf3b9fa8c8377e",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -19,6 +68,15 @@
       "category": "ai",
       "source": "TechCrunch AI",
       "published_at": "2026-12-29T23:23:56Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "1e753c59111cefed56",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2026-12-29T22:44:41Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     },
     {
@@ -667,69 +725,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-23T14:41:35Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "88635918003d7bd61e",
-      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-12-23T14:40:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "b5724d4598ae7e62fc",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-23T14:03:21Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7caa49f7c800087908",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-23T12:30:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ad118dc142fcbe4d25",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T12:00:55Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a08bb94bc525a0a4ef",
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-23T12:00:48Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "6b157c7757c3d78cfa",
-      "title": "No human in the loop",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-23T12:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3f473db9be9bde8c76",
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-23T10:39:56Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
