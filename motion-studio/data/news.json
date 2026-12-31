@@ -1,12 +1,48 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T14:30:20.621686Z",
-  "last_attempt_at": "2026-12-31T14:30:20.621686Z",
+  "updated_at": "2026-12-31T23:36:31.416856Z",
+  "last_attempt_at": "2026-12-31T23:36:31.416856Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "3e567ddae446f2b870",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-31T19:27:58Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "6d27551caca933060f",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-31T18:30:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "50dd9c0c8210964bf6",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "category": "ai",
+      "source": "MIT AI",
+      "published_at": "2026-12-31T16:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "868d8377dc25b4ec45",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2026-12-31T15:38:20Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "697064f7e36e1e377d",
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -518,69 +554,6 @@
       "category": "technology",
       "source": "Ars Technica",
       "published_at": "2026-12-25T11:00:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7e12c791861cb19e1b",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T22:32:42Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "de8b1ed54f509748d6",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-24T18:44:38Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "3a72219d3dbc15acd3",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-24T18:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "a5cd8b4c35bb8569eb",
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "category": "ai",
-      "source": "MIT AI",
-      "published_at": "2026-12-24T16:40:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "7d4a715e87ef99d0d0",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T16:01:28Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "57b6119322c91891dd",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-24T15:00:23Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ffc4db7543a2a95299",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T15:00:00Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
