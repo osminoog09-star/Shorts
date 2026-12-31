@@ -1,10 +1,10 @@
 {
   "start": "2026-12-21",
-  "end": "2026-12-29",
+  "end": "2026-12-30",
   "videos": {
     "tSCC7REiKoQ": {
       "video": "tSCC7REiKoQ",
-      "views": 103,
+      "views": 104,
       "engagedViews": 17,
       "averageViewPercentage": 56.15,
       "averageViewDuration": 7,
@@ -43,10 +43,10 @@
     },
     "m5n6DNgdD78": {
       "video": "m5n6DNgdD78",
-      "views": 3,
-      "engagedViews": 1,
-      "averageViewPercentage": 139.25,
-      "averageViewDuration": 22,
+      "views": 4,
+      "engagedViews": 2,
+      "averageViewPercentage": 113.38,
+      "averageViewDuration": 18,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 0,
@@ -58,8 +58,8 @@
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2026-12-30",
-  "fetched_at": "2026-12-30T15:19:12.968940+00:00",
+  "snapshot_date": "2026-12-31",
+  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
   "inventory": [
     {
       "video_id": "tBpMX87zx48",
@@ -96,7 +96,7 @@
       "duration": "PT15S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "23",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -119,14 +119,14 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "181",
+    "viewCount": "183",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
     "videoCount": "4"
   },
   "deep": {
     "start": "2026-12-21",
-    "end": "2026-12-29",
+    "end": "2026-12-30",
     "retention": {
       "tBpMX87zx48": [],
       "m5n6DNgdD78": [],
@@ -644,7 +644,7 @@
       },
       {
         "deviceType": "MOBILE",
-        "views": 143
+        "views": 145
       },
       {
         "deviceType": "TABLET",
@@ -683,6 +683,11 @@
       },
       {
         "day": "2026-12-27",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-28",
         "subscribersGained": 0,
         "subscribersLost": 0
       }

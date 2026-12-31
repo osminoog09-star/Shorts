@@ -1,0 +1,228 @@
+{
+  "start": "2026-12-28",
+  "end": "2026-12-30",
+  "videos": {
+    "QApXtltauK0": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "hSimIhC8L7w": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "pRQjqDfQ760": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "AC4UWQcRuR4": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "Pgv3lZBS9Gs": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "DS-ospoX220": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "UZU0KEDH1es": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    }
+  },
+  "unsupported_metrics": [],
+  "channel": "en",
+  "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
+  "snapshot_date": "2026-12-31",
+  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
+  "inventory": [
+    {
+      "video_id": "QApXtltauK0",
+      "title": "How Did a Galaxy Phone See Craters in a Hallway?",
+      "published_at": "2026-12-30T16:00:03Z",
+      "duration": "PT33S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "hSimIhC8L7w",
+      "title": "I Called It Out. Then the Tennis Ball Dipped.",
+      "published_at": "2026-12-29T10:09:12Z",
+      "duration": "PT32S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "pRQjqDfQ760",
+      "title": "He Missed a Meteor While Reading “Look Up!”",
+      "published_at": "2026-12-29T10:07:13Z",
+      "duration": "PT30S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "AC4UWQcRuR4",
+      "title": "Steam Finished Downloading. Why Am I Still Waiting?",
+      "published_at": "2026-12-29T10:04:49Z",
+      "duration": "PT34S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "Pgv3lZBS9Gs",
+      "title": "Who Promised Mom I’d Do the Dishes?",
+      "published_at": "2026-12-29T10:02:58Z",
+      "duration": "PT32S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "DS-ospoX220",
+      "title": "How to Video Call Last Year on New Year’s Day",
+      "published_at": "2026-12-29T09:52:14Z",
+      "duration": "PT34S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "UZU0KEDH1es",
+      "title": "Dad, Why Is My Netflix Full of Fish?",
+      "published_at": "2026-12-29T09:41:50Z",
+      "duration": "PT28S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    }
+  ],
+  "channel_statistics": {
+    "viewCount": "1",
+    "subscriberCount": "0",
+    "hiddenSubscriberCount": false,
+    "videoCount": "2"
+  },
+  "deep": {
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "retention": {
+      "QApXtltauK0": [],
+      "UZU0KEDH1es": []
+    },
+    "sharing": [],
+    "countries": [],
+    "age_gender": [],
+    "devices": [
+      {
+        "deviceType": "MOBILE",
+        "views": 1
+      }
+    ],
+    "subs_daily": [
+      {
+        "day": "2026-12-28",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    ],
+    "errors": {
+      "subscribed_status": 400
+    }
+  }
+}

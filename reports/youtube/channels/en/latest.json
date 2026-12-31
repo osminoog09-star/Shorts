@@ -1,7 +1,19 @@
 {
   "start": "2026-12-28",
-  "end": "2026-12-29",
+  "end": "2026-12-30",
   "videos": {
+    "QApXtltauK0": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "hSimIhC8L7w": {
       "views": null,
       "engagedViews": null,
@@ -50,18 +62,6 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "QApXtltauK0": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
     "DS-ospoX220": {
       "views": null,
       "engagedViews": null,
@@ -90,9 +90,23 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-30",
-  "fetched_at": "2026-12-30T15:19:12.968940+00:00",
+  "snapshot_date": "2026-12-31",
+  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
   "inventory": [
+    {
+      "video_id": "QApXtltauK0",
+      "title": "How Did a Galaxy Phone See Craters in a Hallway?",
+      "published_at": "2026-12-30T16:00:03Z",
+      "duration": "PT33S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "1",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "hSimIhC8L7w",
       "title": "I Called It Out. Then the Tennis Ball Dipped.",
@@ -150,20 +164,6 @@
       }
     },
     {
-      "video_id": "QApXtltauK0",
-      "title": "How Did a Galaxy Phone See Craters in a Hallway?",
-      "published_at": "2026-12-29T09:58:37Z",
-      "duration": "PT33S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
       "video_id": "DS-ospoX220",
       "title": "How to Video Call Last Year on New Year’s Day",
       "published_at": "2026-12-29T09:52:14Z",
@@ -193,25 +193,36 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "0",
+    "viewCount": "1",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "1"
+    "videoCount": "2"
   },
   "deep": {
     "start": "2026-12-28",
-    "end": "2026-12-29",
+    "end": "2026-12-30",
     "retention": {
-      "UZU0KEDH1es": []
-    },
-    "subscribed_status": {
+      "QApXtltauK0": [],
       "UZU0KEDH1es": []
     },
     "sharing": [],
     "countries": [],
     "age_gender": [],
-    "devices": [],
-    "subs_daily": [],
-    "errors": {}
+    "devices": [
+      {
+        "deviceType": "MOBILE",
+        "views": 1
+      }
+    ],
+    "subs_daily": [
+      {
+        "day": "2026-12-28",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      }
+    ],
+    "errors": {
+      "subscribed_status": 400
+    }
   }
 }

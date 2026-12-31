@@ -4,8 +4,8 @@
   "videos": {
     "wR-96awcLH4": {
       "video": "wR-96awcLH4",
-      "views": 53248,
-      "engagedViews": 28017,
+      "views": 53250,
+      "engagedViews": 28018,
       "averageViewPercentage": 93.1,
       "averageViewDuration": 21,
       "subscribersGained": 30,
@@ -17,7 +17,7 @@
     },
     "5mk0HQh1IKE": {
       "video": "5mk0HQh1IKE",
-      "views": 47760,
+      "views": 47756,
       "engagedViews": 22490,
       "averageViewPercentage": 105.12000000000002,
       "averageViewDuration": 18,
@@ -43,8 +43,8 @@
     },
     "yty0xMWClqs": {
       "video": "yty0xMWClqs",
-      "views": 28169,
-      "engagedViews": 14510,
+      "views": 28089,
+      "engagedViews": 14470,
       "averageViewPercentage": 108.95000000000002,
       "averageViewDuration": 20,
       "subscribersGained": 9,
@@ -52,7 +52,7 @@
       "likes": 71,
       "comments": 3,
       "shares": 1,
-      "estimatedMinutesWatched": 5227
+      "estimatedMinutesWatched": 5214
     },
     "SJ8kQE_92nk": {
       "video": "SJ8kQE_92nk",
@@ -655,6 +655,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-27",
-  "fetched_at": "2026-12-30T15:19:12.968940+00:00",
+  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
   "provisional": true
 }
