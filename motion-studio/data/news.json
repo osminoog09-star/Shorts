@@ -1,12 +1,57 @@
 {
   "status": "success",
-  "updated_at": "2026-12-31T23:36:31.416856Z",
-  "last_attempt_at": "2026-12-31T23:36:31.416856Z",
+  "updated_at": "2027-01-01T14:56:41.221426Z",
+  "last_attempt_at": "2027-01-01T14:56:41.221426Z",
   "feeds_ok": 7,
   "feeds_failed": 0,
   "errors": [],
   "scope": "source headlines only; articles, primary statements and claims need independent verification",
   "items": [
+    {
+      "id": "c661db02f408c7a173",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2027-01-01T14:11:07Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "739a2bee4202420332",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "category": "ai",
+      "source": "The Verge AI",
+      "published_at": "2027-01-01T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "64cff4f5d0de3b2e0b",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2027-01-01T13:00:00Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "edf7b9567d1f174029",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "category": "technology",
+      "source": "Ars Technica",
+      "published_at": "2027-01-01T12:00:59Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
+    {
+      "id": "dfdce0165ba5a48d15",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "category": "space",
+      "source": "NASA News",
+      "published_at": "2027-01-01T03:02:03Z",
+      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
+    },
     {
       "id": "3e567ddae446f2b870",
       "title": "AI is coming up with math that even experts find strange",
@@ -536,24 +581,6 @@
       "category": "robotics",
       "source": "IEEE Spectrum Robotics",
       "published_at": "2026-12-25T17:00:02Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "ffe6db58d84e6bd301",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "category": "ai",
-      "source": "The Verge AI",
-      "published_at": "2026-12-25T12:00:00Z",
-      "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
-    },
-    {
-      "id": "5342842e274e1eb22f",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "category": "technology",
-      "source": "Ars Technica",
-      "published_at": "2026-12-25T11:00:28Z",
       "status": "SOURCE_TITLE_NOT_FACT_CHECKED"
     }
   ]
