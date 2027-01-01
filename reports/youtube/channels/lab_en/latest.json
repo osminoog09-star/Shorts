@@ -1,6 +1,6 @@
 {
   "start": "2026-12-21",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "videos": {
     "tSCC7REiKoQ": {
       "video": "tSCC7REiKoQ",
@@ -30,10 +30,10 @@
     },
     "WDigC7dWdvI": {
       "video": "WDigC7dWdvI",
-      "views": 19,
-      "engagedViews": 4,
-      "averageViewPercentage": 68.17,
-      "averageViewDuration": 10,
+      "views": 22,
+      "engagedViews": 6,
+      "averageViewPercentage": 55.25,
+      "averageViewDuration": 8,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 0,
@@ -53,14 +53,92 @@
       "comments": 0,
       "shares": 0,
       "estimatedMinutesWatched": 0
+    },
+    "xo4gZ5R2kDk": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "M7EIZstwKiY": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
+    "0dLbEjwlIR8": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
     }
   },
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2026-12-31",
-  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
+  "snapshot_date": "2027-01-01",
+  "fetched_at": "2027-01-01T15:54:57.409784+00:00",
   "inventory": [
+    {
+      "video_id": "xo4gZ5R2kDk",
+      "title": "One Minute Late, Ten Days Early? | City Clinic",
+      "published_at": "2027-01-01T02:08:09Z",
+      "duration": "PT36S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "M7EIZstwKiY",
+      "title": "The Bed Is Ready. Where’s the Nurse? | City Clinic",
+      "published_at": "2027-01-01T02:06:42Z",
+      "duration": "PT35S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "video_id": "0dLbEjwlIR8",
+      "title": "Happy New Year 2027! Midnight at City Clinic",
+      "published_at": "2027-01-01T02:05:15Z",
+      "duration": "PT32S",
+      "privacy": "private",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "tBpMX87zx48",
       "title": "Six walls, three chairs… and I forgot the door | City Clinic",
@@ -82,7 +160,7 @@
       "duration": "PT16S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "5",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -126,7 +204,7 @@
   },
   "deep": {
     "start": "2026-12-21",
-    "end": "2026-12-30",
+    "end": "2026-12-31",
     "retention": {
       "tBpMX87zx48": [],
       "m5n6DNgdD78": [],
@@ -640,11 +718,11 @@
     "devices": [
       {
         "deviceType": "DESKTOP",
-        "views": 11
+        "views": 12
       },
       {
         "deviceType": "MOBILE",
-        "views": 145
+        "views": 147
       },
       {
         "deviceType": "TABLET",
@@ -688,6 +766,11 @@
       },
       {
         "day": "2026-12-28",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-29",
         "subscribersGained": 0,
         "subscribersLost": 0
       }

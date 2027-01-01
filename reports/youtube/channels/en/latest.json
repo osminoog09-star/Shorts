@@ -1,7 +1,19 @@
 {
   "start": "2026-12-28",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "videos": {
+    "DS-ospoX220": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
+    },
     "QApXtltauK0": {
       "views": null,
       "engagedViews": null,
@@ -62,18 +74,6 @@
       "shares": null,
       "estimatedMinutesWatched": null
     },
-    "DS-ospoX220": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
-    },
     "UZU0KEDH1es": {
       "views": null,
       "engagedViews": null,
@@ -90,9 +90,23 @@
   "unsupported_metrics": [],
   "channel": "en",
   "channel_id": "UC-ttUN3PMW5tM4xtpRTCFyw",
-  "snapshot_date": "2026-12-31",
-  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
+  "snapshot_date": "2027-01-01",
+  "fetched_at": "2027-01-01T15:54:57.409784+00:00",
   "inventory": [
+    {
+      "video_id": "DS-ospoX220",
+      "title": "How to Video Call Last Year on New Year’s Day",
+      "published_at": "2026-12-31T16:00:35Z",
+      "duration": "PT34S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "QApXtltauK0",
       "title": "How Did a Galaxy Phone See Craters in a Hallway?",
@@ -164,20 +178,6 @@
       }
     },
     {
-      "video_id": "DS-ospoX220",
-      "title": "How to Video Call Last Year on New Year’s Day",
-      "published_at": "2026-12-29T09:52:14Z",
-      "duration": "PT34S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
       "video_id": "UZU0KEDH1es",
       "title": "Dad, Why Is My Netflix Full of Fish?",
       "published_at": "2026-12-29T09:41:50Z",
@@ -196,12 +196,13 @@
     "viewCount": "1",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "2"
+    "videoCount": "3"
   },
   "deep": {
     "start": "2026-12-28",
-    "end": "2026-12-30",
+    "end": "2026-12-31",
     "retention": {
+      "DS-ospoX220": [],
       "QApXtltauK0": [],
       "UZU0KEDH1es": []
     },
@@ -210,6 +211,10 @@
     "age_gender": [],
     "devices": [
       {
+        "deviceType": "DESKTOP",
+        "views": 1
+      },
+      {
         "deviceType": "MOBILE",
         "views": 1
       }
@@ -217,6 +222,11 @@
     "subs_daily": [
       {
         "day": "2026-12-28",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-29",
         "subscribersGained": 0,
         "subscribersLost": 0
       }

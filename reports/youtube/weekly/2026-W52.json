@@ -4,9 +4,9 @@
   "videos": {
     "wR-96awcLH4": {
       "video": "wR-96awcLH4",
-      "views": 53250,
-      "engagedViews": 28018,
-      "averageViewPercentage": 93.1,
+      "views": 53246,
+      "engagedViews": 28016,
+      "averageViewPercentage": 93.11,
       "averageViewDuration": 21,
       "subscribersGained": 30,
       "subscribersLost": 0,
@@ -17,7 +17,7 @@
     },
     "5mk0HQh1IKE": {
       "video": "5mk0HQh1IKE",
-      "views": 47756,
+      "views": 47752,
       "engagedViews": 22490,
       "averageViewPercentage": 105.12000000000002,
       "averageViewDuration": 18,
@@ -30,22 +30,22 @@
     },
     "qz_k4uJKlxQ": {
       "video": "qz_k4uJKlxQ",
-      "views": 33492,
-      "engagedViews": 15451,
-      "averageViewPercentage": 104.29000000000002,
+      "views": 33484,
+      "engagedViews": 15448,
+      "averageViewPercentage": 104.3,
       "averageViewDuration": 17,
       "subscribersGained": 16,
       "subscribersLost": 1,
       "likes": 197,
       "comments": 0,
       "shares": 1,
-      "estimatedMinutesWatched": 4882
+      "estimatedMinutesWatched": 4881
     },
     "yty0xMWClqs": {
       "video": "yty0xMWClqs",
       "views": 28089,
       "engagedViews": 14470,
-      "averageViewPercentage": 108.95000000000002,
+      "averageViewPercentage": 108.98,
       "averageViewDuration": 20,
       "subscribersGained": 9,
       "subscribersLost": 0,
@@ -56,16 +56,16 @@
     },
     "SJ8kQE_92nk": {
       "video": "SJ8kQE_92nk",
-      "views": 19032,
-      "engagedViews": 8358,
-      "averageViewPercentage": 113.73,
+      "views": 19012,
+      "engagedViews": 8347,
+      "averageViewPercentage": 113.75999999999999,
       "averageViewDuration": 19,
       "subscribersGained": 13,
       "subscribersLost": 1,
       "likes": 110,
       "comments": 1,
       "shares": 2,
-      "estimatedMinutesWatched": 2967
+      "estimatedMinutesWatched": 2964
     },
     "FDjW3Hx-C_o": {
       "video": "FDjW3Hx-C_o",
@@ -82,7 +82,7 @@
     },
     "yH6Alhu7OnI": {
       "video": "yH6Alhu7OnI",
-      "views": 332,
+      "views": 331,
       "engagedViews": 176,
       "averageViewPercentage": 82.4,
       "averageViewDuration": 26,
@@ -655,6 +655,6 @@
   },
   "unsupported_metrics": [],
   "requested_end": "2026-12-27",
-  "fetched_at": "2026-12-31T15:29:01.666671+00:00",
+  "fetched_at": "2027-01-01T15:54:57.409784+00:00",
   "provisional": true
 }
