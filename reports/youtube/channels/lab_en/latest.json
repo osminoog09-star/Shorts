@@ -1,6 +1,6 @@
 {
   "start": "2026-12-21",
-  "end": "2026-12-31",
+  "end": "2027-01-01",
   "videos": {
     "tSCC7REiKoQ": {
       "video": "tSCC7REiKoQ",
@@ -30,10 +30,10 @@
     },
     "WDigC7dWdvI": {
       "video": "WDigC7dWdvI",
-      "views": 22,
-      "engagedViews": 6,
-      "averageViewPercentage": 55.25,
-      "averageViewDuration": 8,
+      "views": 23,
+      "engagedViews": 7,
+      "averageViewPercentage": 48.74,
+      "averageViewDuration": 7,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 0,
@@ -53,6 +53,18 @@
       "comments": 0,
       "shares": 0,
       "estimatedMinutesWatched": 0
+    },
+    "0dLbEjwlIR8": {
+      "views": null,
+      "engagedViews": null,
+      "averageViewPercentage": null,
+      "averageViewDuration": null,
+      "subscribersGained": null,
+      "subscribersLost": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "estimatedMinutesWatched": null
     },
     "xo4gZ5R2kDk": {
       "views": null,
@@ -77,26 +89,28 @@
       "comments": null,
       "shares": null,
       "estimatedMinutesWatched": null
-    },
-    "0dLbEjwlIR8": {
-      "views": null,
-      "engagedViews": null,
-      "averageViewPercentage": null,
-      "averageViewDuration": null,
-      "subscribersGained": null,
-      "subscribersLost": null,
-      "likes": null,
-      "comments": null,
-      "shares": null,
-      "estimatedMinutesWatched": null
     }
   },
   "unsupported_metrics": [],
   "channel": "lab_en",
   "channel_id": "UCEWqu8wNiXiZiY1ibpBUSSw",
-  "snapshot_date": "2027-01-01",
-  "fetched_at": "2027-01-01T15:54:57.409784+00:00",
+  "snapshot_date": "2027-01-02",
+  "fetched_at": "2027-01-02T14:40:08.122250+00:00",
   "inventory": [
+    {
+      "video_id": "0dLbEjwlIR8",
+      "title": "Happy New Year 2027! Midnight at City Clinic",
+      "published_at": "2027-01-01T17:00:06Z",
+      "duration": "PT32S",
+      "privacy": "public",
+      "statistics": {
+        "viewCount": "58",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "video_id": "xo4gZ5R2kDk",
       "title": "One Minute Late, Ten Days Early? | City Clinic",
@@ -116,20 +130,6 @@
       "title": "The Bed Is Ready. Where’s the Nurse? | City Clinic",
       "published_at": "2027-01-01T02:06:42Z",
       "duration": "PT35S",
-      "privacy": "private",
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "dislikeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "video_id": "0dLbEjwlIR8",
-      "title": "Happy New Year 2027! Midnight at City Clinic",
-      "published_at": "2027-01-01T02:05:15Z",
-      "duration": "PT32S",
       "privacy": "private",
       "statistics": {
         "viewCount": "0",
@@ -160,7 +160,7 @@
       "duration": "PT16S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "6",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -174,7 +174,7 @@
       "duration": "PT15S",
       "privacy": "public",
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "24",
         "likeCount": "0",
         "dislikeCount": "0",
         "favoriteCount": "0",
@@ -197,15 +197,16 @@
     }
   ],
   "channel_statistics": {
-    "viewCount": "183",
+    "viewCount": "241",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "4"
+    "videoCount": "5"
   },
   "deep": {
     "start": "2026-12-21",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "retention": {
+      "0dLbEjwlIR8": [],
       "tBpMX87zx48": [],
       "m5n6DNgdD78": [],
       "WDigC7dWdvI": [],
@@ -726,7 +727,7 @@
       },
       {
         "deviceType": "TABLET",
-        "views": 19
+        "views": 20
       },
       {
         "deviceType": "TV",
@@ -771,6 +772,11 @@
       },
       {
         "day": "2026-12-29",
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      {
+        "day": "2026-12-30",
         "subscribersGained": 0,
         "subscribersLost": 0
       }
